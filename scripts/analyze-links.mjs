@@ -37,7 +37,7 @@ const isAsset = (h) => /\.(png|svg|jpg|jpeg|webp|ico|xml|txt|json|css|js|woff2?|
 
 // Pages we treat as "prose" for opportunity scanning + weak-link flags.
 const CONTENT = new Set([
-  '/start/', '/basics/', '/gender/', '/orientation/', '/dysphoria/', '/transition/',
+  '/start/', '/basics/', '/gender/', '/orientation/', '/dysphoria/', '/nonbinary/', '/transition/',
   '/hrt-effects/', '/hrt-medications/', '/fertility/', '/puberty-blockers/', '/voice/',
   '/presentation/', '/hair-removal/', '/surgery/', '/legal-change/', '/coming-out/',
   '/allies/', '/safety/', '/guidelines/', '/support/', '/about/', '/legal/', '/learn/',
@@ -56,6 +56,7 @@ const PAGE_KEYWORDS = {
   '/voice/': ['声の手術', '音声外科'],
   '/puberty-blockers/': ['思春期ブロッカー'],
   '/hrt-medications/': ['自己投薬', 'フラホル', '個人輸入'],
+  '/nonbinary/': ['Xジェンダー'],
   '/glossary/': [],
 };
 
