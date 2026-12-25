@@ -139,13 +139,13 @@ const faqLd = {
       </p>
 
       <h3>申立てから戸籍の書き換えまでの流れ</h3>
-      <ul class="assure-list assure-list-plain">
-        <li><strong>1. 住所地の家庭裁判所へ申立て</strong>：<Cite src={['courts', 'laws-kaji', 'tkc-uda-5gou']}>書類一式と印紙・郵便料を提出します（相手方はおらず非公開）</Cite>。</li>
-        <li><strong>2. 書面審理と事実の調査</strong>：<Cite src={['courts', 'laws-kaji', 'mcclinic-sex-change']}>提出書類をもとに調査が行われ、追加書類の提出や調査官の調査・面談がある裁判所もあります</Cite>。<Cite src="laws-kaji">期日の呼出しに連続2回出頭しないと取下げとみなされることがあるため、連絡には必ず対応してください</Cite>。</li>
-        <li><strong>3. 審判の告知と確定</strong>：<Cite src={['laws-kaji', 'tkc-uda-5gou']}>変更を認める審判には第三者からの即時抗告がないため、本人に告知された時点で確定します</Cite>。<Cite src={['laws-kaji', 'laws-minso-hiyou']}>却下時は告知から2週間以内に審判をした家庭裁判所へ抗告状を出して高裁に即時抗告できます（収入印紙1,200円分）</Cite>。</li>
-        <li><strong>4. 裁判所の嘱託による戸籍記載</strong>：<Cite src={['laws-kaji', 'laws-koseki']}>認容後は書記官が本籍地の市区町村長へ戸籍記載を嘱託するため本人の届出は不要です。親の戸籍など同じ戸籍に他の記載者（除籍者を含む）がいるときは、単独の新戸籍が編製され元の戸籍から除籍されます</Cite>。</li>
-        <li><strong>5. 審判後の扱いと名前の変更</strong>：<Cite src="laws-15-111">審判後は法令上ほかの性別に変わったものとみなされます（成年の子との親子関係など審判前の身分関係・権利義務には影響しません）</Cite>。<Cite src="ouka-matsuoka-nonbinary">戸籍上の性別は父母との続柄欄（「長男」「長女」など）に記載されています</Cite>。<Cite src={['courts-2', 'laws-koseki']}>下の名前（名）は自動で変わらないため、名も変えるには別途「名の変更許可」（名および名の振り仮名）を得て市区町村へ届け出ます</Cite>。</li>
-      </ul>
+      <ol class="filing-steps">
+        <li><strong>住所地の家庭裁判所へ申立て</strong>：<Cite src={['courts', 'laws-kaji', 'tkc-uda-5gou']}>書類一式と印紙・郵便料を提出します（相手方はおらず非公開）</Cite>。</li>
+        <li><strong>書面審理と事実の調査</strong>：<Cite src={['courts', 'laws-kaji', 'mcclinic-sex-change']}>提出書類をもとに調査が行われ、追加書類の提出や調査官の調査・面談がある裁判所もあります</Cite>。<Cite src="laws-kaji">期日の呼出しに連続2回出頭しないと取下げとみなされることがあるため、連絡には必ず対応してください</Cite>。</li>
+        <li><strong>審判の告知と確定</strong>：<Cite src={['laws-kaji', 'tkc-uda-5gou']}>変更を認める審判には第三者からの即時抗告がないため、本人に告知された時点で確定します</Cite>。<Cite src={['laws-kaji', 'laws-minso-hiyou']}>却下時は告知から2週間以内に審判をした家庭裁判所へ抗告状を出して高裁に即時抗告できます（収入印紙1,200円分）</Cite>。</li>
+        <li><strong>裁判所の嘱託による戸籍記載</strong>：<Cite src={['laws-kaji', 'laws-koseki']}>認容後は書記官が本籍地の市区町村長へ戸籍記載を嘱託するため本人の届出は不要です。親の戸籍など同じ戸籍に他の記載者（除籍者を含む）がいるときは、単独の新戸籍が編製され元の戸籍から除籍されます</Cite>。</li>
+        <li><strong>審判後の扱いと名前の変更</strong>：<Cite src="laws-15-111">審判後は法令上ほかの性別に変わったものとみなされます（成年の子との親子関係など審判前の身分関係・権利義務には影響しません）</Cite>。<Cite src="ouka-matsuoka-nonbinary">戸籍上の性別は父母との続柄欄（「長男」「長女」など）に記載されています</Cite>。<Cite src={['courts-2', 'laws-koseki']}>下の名前（名）は自動で変わらないため、名も変えるには別途「名の変更許可」（名および名の振り仮名）を得て市区町村へ届け出ます</Cite>。</li>
+      </ol>
     </section>
 
     <section aria-labelledby="after">
@@ -191,3 +191,20 @@ const faqLd = {
     <References route="/legal-change/" />
   </article>
 </BaseLayout>
+
+<style>
+  .filing-steps {
+    margin: 8px 0 18px;
+    padding-inline-start: 1.7em;
+  }
+
+  .filing-steps li {
+    margin-block-end: 9px;
+    line-height: 1.7;
+  }
+
+  .filing-steps li::marker {
+    color: var(--accent);
+    font-weight: 700;
+  }
+</style>
