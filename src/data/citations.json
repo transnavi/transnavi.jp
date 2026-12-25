@@ -1476,6 +1476,13 @@
       "publisher": "法務省 日本法令外国語訳データベースシステム",
       "lang": "ja",
       "id": "japaneselawtranslation"
+    },
+    {
+      "title": "性的指向及びジェンダーアイデンティティの多様性に関する国民の理解の増進に関する基本的な計画",
+      "url": "https://www8.cao.go.jp/rikaizoshin/kihon/index.html",
+      "publisher": "内閣府",
+      "lang": "ja",
+      "id": "cao-rikaizoshin-kihon"
     }
   ],
   "/flags/": [
