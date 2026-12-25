@@ -1607,5 +1607,182 @@
       "lang": "ja",
       "id": "tokyorainbowpride"
     }
+  ],
+  "/templates/": [
+    {
+      "title": "性同一性障害や性的指向・性自認に係る、児童生徒に対するきめ細かな対応等の実施について（教職員向け）",
+      "url": "https://www.mext.go.jp/b_menu/houdou/28/04/__icsFiles/afieldfile/2016/04/01/1369211_01.pdf",
+      "publisher": "文部科学省初等中等教育局児童生徒課",
+      "lang": "ja",
+      "id": "mext-2016-pdf"
+    },
+    {
+      "title": "性同一性障害に係る児童生徒に対するきめ細かな対応の実施等について",
+      "url": "https://www.mext.go.jp/b_menu/houdou/27/04/1357468.htm",
+      "publisher": "文部科学省（初等中等教育局児童生徒課）",
+      "lang": "ja",
+      "id": "mext"
+    },
+    {
+      "title": "性別不合に関する診断と治療のガイドライン（第5版）",
+      "url": "https://www.jspn.or.jp/uploads/uploads/files/activity/gid_guideline_no6_20251119.pdf",
+      "publisher": "日本精神神経学会・日本GI（性別不合）学会",
+      "lang": "ja",
+      "id": "jspn-5-pdf"
+    },
+    {
+      "title": "東京大学における性的指向と性自認の多様性に関する行動ガイドライン",
+      "url": "https://www.u-tokyo.ac.jp/content/400286863.pdf",
+      "publisher": "東京大学",
+      "lang": "ja",
+      "id": "utokyo-2026-guide"
+    },
+    {
+      "title": "通称名を使用する学生のみなさんへ",
+      "url": "https://www.u-tokyo.ac.jp/content/400232078.pdf",
+      "publisher": "東京大学",
+      "lang": "ja",
+      "id": "utokyo-2026-card"
+    },
+    {
+      "title": "多様な人材が活躍できる職場環境に関する企業事例 ～性的マイノリティに関する取組事例～",
+      "url": "https://www.mhlw.go.jp/content/001513395.pdf",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-casebook"
+    },
+    {
+      "title": "多様な人材が活躍できる職場環境に向けて ～性の多様性に関して知っておきたいこと～【関連法及び職場における取組編】",
+      "url": "https://www.mhlw.go.jp/content/001699930.pdf",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-hr-2025"
+    },
+    {
+      "title": "新たな履歴書の様式例（性別欄は任意記載）",
+      "url": "https://www.mhlw.go.jp/content/11601000/000769679.pdf",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-rirekisho"
+    },
+    {
+      "title": "裁判例結果詳細（令和3(行ヒ)285 行政措置要求判定取消、国家賠償請求事件）",
+      "url": "https://www.courts.go.jp/hanrei/92191/detail2/index.html",
+      "publisher": "裁判所",
+      "lang": "ja",
+      "id": "sc-2023-toilet"
+    },
+    {
+      "title": "マイナンバーカードの健康保険証利用についてよくある質問",
+      "url": "https://www.mhlw.go.jp/stf/newpage_40406.html",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-myna-faq"
+    },
+    {
+      "title": "資格確認書について（マイナ保険証を使わない場合の受診方法）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_45470.html",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-shikaku"
+    },
+    {
+      "title": "通称名記載及び旧姓併記の取扱い",
+      "url": "https://www.kyoukaikenpo.or.jp/g2/cat298/",
+      "publisher": "全国健康保険協会（協会けんぽ）",
+      "lang": "ja",
+      "id": "kyoukaikenpo-name"
+    },
+    {
+      "title": "職員のための性自認及び性的指向に関するハンドブック",
+      "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/2278_r1handbook",
+      "publisher": "東京都総務局人権部",
+      "lang": "ja",
+      "id": "tokyo-sogi-handbook"
+    },
+    {
+      "title": "GID治療・ジェンダーサポート外来",
+      "url": "https://gid.amore-clinic.jp/",
+      "publisher": "AMORE CLINIC（アモーレクリニック）",
+      "lang": "ja",
+      "id": "amore-gid"
+    },
+    {
+      "title": "性別不合に関する診断と治療のガイドライン（第5版）",
+      "url": "https://www.jspn.or.jp/modules/advocacy/index.php?content_id=23",
+      "publisher": "日本精神神経学会（JSPN）",
+      "lang": "ja",
+      "id": "jspn-guideline"
+    },
+    {
+      "title": "ジェンダー医療センター",
+      "url": "https://www.hosp.tohoku.ac.jp/departments/d3339/",
+      "publisher": "東北大学病院",
+      "lang": "ja",
+      "id": "tohoku-gender"
+    },
+    {
+      "title": "性同一性障害の相談",
+      "url": "https://www.umeoka-lc.or.jp/gid/",
+      "publisher": "梅岡レディースクリニック",
+      "lang": "ja",
+      "id": "umeoka-gid"
+    },
+    {
+      "title": "名の変更許可（家事事件の手続案内）",
+      "url": "https://www.courts.go.jp/saiban/syurui/syurui_kazi/kazi_06_20/index.html",
+      "publisher": "裁判所（最高裁判所）",
+      "lang": "ja",
+      "id": "courts-2"
+    },
+    {
+      "title": "戸籍",
+      "url": "https://www.moj.go.jp/MINJI/koseki.html",
+      "publisher": "法務省民事局",
+      "lang": "ja",
+      "id": "moj-koseki"
+    },
+    {
+      "title": "氏名・届出印の変更",
+      "url": "https://www.smbc.co.jp/kojin/otetsuduki/henko/shimei/",
+      "publisher": "三井住友銀行",
+      "lang": "ja",
+      "id": "smbc-name"
+    },
+    {
+      "title": "氏名・印鑑の変更",
+      "url": "https://www.mizuhobank.co.jp/tetsuduki/shimei_henko/index.html",
+      "publisher": "みずほ銀行",
+      "lang": "ja",
+      "id": "mizuho-name"
+    },
+    {
+      "title": "氏名変更",
+      "url": "https://www.bk.mufg.jp/tsukau/tetsuduki/name/index.html",
+      "publisher": "三菱UFJ銀行",
+      "lang": "ja",
+      "id": "mufg-name"
+    },
+    {
+      "title": "事業主が職場における優越的な関係を背景とした言動に起因する問題に関して雇用管理上講ずべき措置等についての指針（令和2年厚生労働省告示第5号）",
+      "url": "https://www.mhlw.go.jp/content/11900000/000584512.pdf",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-pawahara-kokuji"
+    },
+    {
+      "title": "性的指向及びジェンダーアイデンティティの多様性に関する国民の理解の増進に関する基本的な計画",
+      "url": "https://www8.cao.go.jp/rikaizoshin/kihon/pdf/honbun.pdf",
+      "publisher": "内閣府",
+      "lang": "ja",
+      "id": "cao-rikaizoshin-plan"
+    },
+    {
+      "title": "性的指向・ジェンダーアイデンティティ（性自認）を理由とする偏見や差別をなくしましょう",
+      "url": "https://www.moj.go.jp/JINKEN/jinken04_00126.html",
+      "publisher": "法務省（人権擁護局）",
+      "lang": "ja",
+      "id": "moj"
+    }
   ]
 }

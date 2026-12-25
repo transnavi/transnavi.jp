@@ -46,6 +46,7 @@ export const GET: APIRoute = async ({ site }) => {
     '/everyday/',
     '/pronouns/',
     '/school/',
+    '/templates/',
     '/relationships/',
     '/safety/',
     '/puberty-blockers/',
