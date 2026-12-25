@@ -39,7 +39,7 @@ const isAsset = (h) => /\.(png|svg|jpg|jpeg|webp|ico|xml|txt|json|css|js|woff2?|
 const CONTENT = new Set([
   '/start/', '/basics/', '/gender/', '/orientation/', '/dysphoria/', '/transition/',
   '/hrt-effects/', '/hrt-medications/', '/fertility/', '/puberty-blockers/', '/voice/',
-  '/presentation/', '/hair-removal/', '/surgery/', '/legal-change/', '/coming-out/',
+  '/presentation/', '/hair-removal/', '/surgery/', '/legal-change/', '/after-change/', '/coming-out/',
   '/allies/', '/safety/', '/guidelines/', '/support/', '/about/', '/legal/', '/learn/',
 ]);
 // Distinctive phrases that, when found in another page's prose without a link to
@@ -52,6 +52,7 @@ const PAGE_KEYWORDS = {
   '/fertility/': ['妊孕性', '凍結保存'],
   '/surgery/': ['性別適合手術', '移行のための手術'],
   '/legal-change/': ['戸籍', '改名', '特例法'],
+  '/after-change/': ['変更後の手続き', '名義変更'],
   '/safety/': ['安全とこころ', 'アウティング'],
   '/voice/': ['声の手術', '音声外科'],
   '/puberty-blockers/': ['思春期ブロッカー'],

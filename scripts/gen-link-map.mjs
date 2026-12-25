@@ -41,6 +41,7 @@ const NODES = {
   '/pronouns/': { label: '一人称と呼ばれ方', group: 'society' },
   '/school/': { label: '学校でのこと', group: 'society' },
   '/legal-change/': { label: '戸籍と名前', group: 'society' },
+  '/after-change/': { label: '変更後の手続き', group: 'society' },
   '/flags/': { label: 'フラッグ', group: 'society' },
   '/pride/': { label: '記念日', group: 'society' },
   '/history/': { label: 'トランスジェンダーの歴史', group: 'reference' },

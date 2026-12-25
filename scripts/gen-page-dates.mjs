@@ -8,7 +8,7 @@ import fs from 'node:fs';
 const ROUTES = [
   '/start/', '/faq/', '/myths/', '/basics/', '/gender/', '/orientation/', '/intersex/', '/dysphoria/', '/transition/',
   '/hrt-effects/', '/hrt-medications/', '/fertility/', '/puberty-blockers/', '/voice/',
-  '/presentation/', '/hair-removal/', '/surgery/', '/cost/', '/legal-change/', '/coming-out/',
+  '/presentation/', '/hair-removal/', '/surgery/', '/cost/', '/legal-change/', '/after-change/', '/coming-out/',
   '/everyday/', '/pronouns/', '/relationships/', '/allies/', '/parents/', '/safety/', '/guidelines/', '/detransition/', '/reference/', '/about/', '/legal/', '/data/',
 ];
 

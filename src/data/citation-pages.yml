@@ -56,6 +56,63 @@
   - lgbtetc-3042
   - harima-koseki-2026
   - harima-koseki-yearly
+/after-change/:
+  - osaka-ishi
+  - osaka-kango
+  - osaka-name
+  - courts-2
+  - moj-furigana
+  - nagoya-fc
+  - osaka-koseki
+  - moj-renkei
+  - mhlw-seibetsu
+  - osaka-juminhyo
+  - kumamoto-police
+  - okayama-police
+  - osaka-asahi-myna
+  - bunkyo-myna
+  - osaka-hirano-myna
+  - jpki-period
+  - mhlw-faq
+  - mhlw-myna
+  - mhlw-shikaku
+  - mhlw-kakuninsho
+  - toli-kenpo
+  - osaka-kokuho-name
+  - mhlw-tsusho
+  - osaka-kokuho
+  - kyokai-ippan
+  - kyokai-senpo
+  - nenkin-marriage
+  - osaka-nenkin
+  - nenkin-myna
+  - okayama-police-fee
+  - npa-manual
+  - okayama-reissue
+  - mofa-top
+  - mofa-online
+  - mofa-paper
+  - mofa-fee-page
+  - mofa-fee-pdf
+  - zenginkyo
+  - mizuho
+  - docomo-owner
+  - docomo-rename
+  - au-name
+  - softbank-overview
+  - softbank-name
+  - kobe-u
+  - jasso
+  - jasso-koza
+  - mext-2016-pdf
+  - tokyo-hellowork
+  - mhlw-cases
+  - mhlw-license-notes
+  - mhlw-license-online
+  - sssc
+  - sssc-detail
+  - laws-ishi-shikorei
+  - laws-kango-shikorei
 /safety/:
   - who-icd11
   - ncbi-expecting-rejection-understanding
