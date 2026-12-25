@@ -1,6 +1,8 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Mascot from '../components/Mascot.astro';
+import Cite from '../components/Cite.astro';
+import References from '../components/References.astro';
 
 // Verified national hotlines (free, anonymous). Numbers/hours confirmed 2026-12-25.
 const hotlines = [
@@ -63,7 +65,7 @@ const steps = [
   title="誰に相談できる？ - とらんすナビ"
   description="相談先にはいくつかの段階があります。身近で安全なところから考えられます。カミングアウトは義務ではありません。"
 >
-  <article class="article-shell">
+  <article class="article-shell prose">
     <div class="eyebrow">相談先</div>
     <Mascot name="support-heart" />
     <h1>誰に相談できる？</h1>
@@ -116,6 +118,145 @@ const steps = [
       オンラインで、同じような人とゆるくつながれる場所もあります。とらんすナビの<a href="https://discord.gg/S8NJGeS3Da" target="_blank" rel="noreferrer">Discord（おしゃべりの場）</a>は、見るだけでも、書き込んでも大丈夫です。あなたのペースでどうぞ。
     </p>
 
+    <section aria-labelledby="text-support">
+      <h2 id="text-support">文字で相談できる窓口（LINE・チャット・メール）</h2>
+      <p>
+        声に出して話すのがこわいときや、家族に聞かれそうで電話できないときは、LINE、Webチャット、メールフォームから文字で相談できます。<Cite src={['lifelink-sos-kiyaku', 'sogie-tsunaniji', 'mhlw-sns', 'childline-chat', 'moj-soudan']}>公的機関や支援団体の窓口の多くは相談料が無料です</Cite>。通信費は自分の負担になります（2026年12月時点の公式案内）。
+      </p>
+
+      <table tabindex="0" aria-labelledby="text-support">
+        <thead>
+          <tr>
+            <th scope="col">窓口</th>
+            <th scope="col">手段</th>
+            <th scope="col">受付時間</th>
+            <th scope="col">対象・内容</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><a href="https://sogie-j.org/tsunaniji/" target="_blank" rel="noreferrer">つながるにじいろonライン</a></th>
+            <td><Cite src={['sogie-tsunaniji', 'mitaka-sogi']}>LINE（<code>@662uwyvf</code>）</Cite></td>
+            <td><Cite src={['sogie-tsunaniji', 'mitaka-sogi']}>毎日17:00〜22:00</Cite></td>
+            <td><Cite src="sogie-tsunaniji">無料。性別や性的指向の専門相談。あてはまるか迷う段階や家族・教員も可</Cite></td>
+          </tr>
+          <tr>
+            <th scope="row"><a href="https://form.comarigoto.jp/sexual_minority" target="_blank" rel="noreferrer">よりそいホットライン（専門チャット）</a></th>
+            <td>Webチャット</td>
+            <td><Cite src="yorisoi-chat-sogi">水曜16:00〜22:00</Cite></td>
+            <td><Cite src="yorisoi-chat-sogi">セクシュアルマイノリティ専用フォームで相談</Cite></td>
+          </tr>
+          <tr>
+            <th scope="row"><a href="https://comarigoto.jp/" target="_blank" rel="noreferrer">よりそいホットライン（困りごと相談）</a></th>
+            <td>Webチャット・フォーム</td>
+            <td><Cite src="comarigoto">毎日16:00〜22:00／フォームは随時</Cite></td>
+            <td><Cite src="comarigoto">全般チャットと支援機関の情報提供（返信1週間めど）</Cite></td>
+          </tr>
+          <tr>
+            <th scope="row"><a href="https://www.soumu.metro.tokyo.lg.jp/10jinken/page/lgbt_soudan2.html" target="_blank" rel="noreferrer">Tokyo LGBT相談</a></th>
+            <td><Cite src={['mitaka-sogi', 'tokyo-lgbt-line']}>LINE（LGBT相談@東京）</Cite></td>
+            <td><Cite src={['mitaka-sogi', 'tokyo-lgbt-line']}>月・水・木17:00〜22:00（受付21:30まで、祝日・年末年始を除く）</Cite></td>
+            <td><Cite src={['mitaka-sogi', 'tokyo-lgbt-line']}>無料・匿名。東京都の専門相談（本人・家族など）</Cite></td>
+          </tr>
+          <tr>
+            <th scope="row"><a href="https://talkme.jp/" target="_blank" rel="noreferrer">あなたのいばしょ</a></th>
+            <td>Webチャット</td>
+            <td><Cite src="mhlw-sns">24時間365日</Cite></td>
+            <td><Cite src="mhlw-sns">無料・匿名。年齢・性別不問で深夜や早朝にも使える全般相談</Cite></td>
+          </tr>
+          <tr>
+            <th scope="row"><a href="https://www.npo-tms.or.jp/service/sns.html" target="_blank" rel="noreferrer">こころのほっとチャット</a></th>
+            <td><Cite src={['kokoro-hotchat-sns', 'kokoro-hotchat-web']}>LINE（<code>@kokorohotchat</code>）・<a href="https://www.npo-tms.or.jp/public/kokoro_hotchat/" target="_blank" rel="noreferrer">Web</a>・Facebook</Cite></td>
+            <td><Cite src={['kokoro-hotchat-sns', 'kokoro-hotchat-web']}>毎日7:00〜23:50（受付Web23:00／SNS案内23:30まで）</Cite></td>
+            <td><Cite src={['mhlw-sns', 'kokoro-hotchat-sns', 'kokoro-hotchat-terms']}>無料・匿名・予約不要。1日1回・最長50分の全般相談</Cite></td>
+          </tr>
+          <tr>
+            <th scope="row"><a href="https://childline.or.jp/chat" target="_blank" rel="noreferrer">チャイルドライン</a></th>
+            <td>Webチャット</td>
+            <td><Cite src="childline-chat">月〜土曜16:00〜21:00、第4日曜16:00〜18:30（12月29日〜1月3日休止）</Cite></td>
+            <td><Cite src="childline-chat">無料。18歳までの子ども向け、1対1の文字相談</Cite></td>
+          </tr>
+          <tr>
+            <th scope="row"><a href="https://www.moj.go.jp/JINKEN/jinken03_00034.html" target="_blank" rel="noreferrer">法務局LINEじんけん相談</a></th>
+            <td><Cite src="moj-line-policy">LINE（<code>@linejinkensoudan</code>）</Cite></td>
+            <td><Cite src="moj-soudan">平日8:30〜17:15（祝日・年末年始を除く）</Cite></td>
+            <td><Cite src={['moj-line', 'moj-soudan', 'moj']}>無料・匿名。いじめ、差別、ハラスメント、<a href="/glossary/force-outing/">アウティング</a>、誹謗中傷など</Cite></td>
+          </tr>
+          <tr>
+            <th scope="row"><a href="https://www.lifelink.or.jp/inochisos/" target="_blank" rel="noreferrer">#いのちSOS（メール相談）</a></th>
+            <td>Webフォーム</td>
+            <td><Cite src={['lifelink-sos-kiyaku', 'lifelink-4424']}>随時送信（返信1週間以内が目安）</Cite></td>
+            <td><Cite src={['lifelink-sos-kiyaku', 'lifelink-inochisos', 'lifelink-4424']}>無料。死にたい・消えたいと感じるとき（返信に日数がかかり、返信できない場合もあります）</Cite></td>
+          </tr>
+          <tr>
+            <th scope="row"><a href="https://netsoudan.inochinodenwa.org/" target="_blank" rel="noreferrer">日本いのちの電話連盟インターネット相談</a></th>
+            <td><Cite src="indt-top">Web（初回登録制）</Cite></td>
+            <td><Cite src={['indt-talkus', 'inochinodenwa-net']}>随時送信（返信1週間程度）</Cite></td>
+            <td><Cite src={['indt-talkus', 'indt-top', 'inochinodenwa-net']}>下書きして送れる相談。上限時は受付一時中止あり</Cite></td>
+          </tr>
+          <tr>
+            <th scope="row"><a href="https://www.jinken.go.jp/" target="_blank" rel="noreferrer">インターネット人権相談受付窓口</a></th>
+            <td>Webフォーム</td>
+            <td><Cite src={['moj-soudan', 'moj-jinken113']}>24時間送信（後日回答）</Cite></td>
+            <td><Cite src={['moj-soudan', 'moj', 'moj-jinken113', 'jinken-go-jp']}>無料。氏名と相談内容を入力して送信し、後日、法務局からメール・電話・面談で回答</Cite></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>
+        <Cite src={['lifelink-sos-kiyaku', 'indt-talkus']}>メールやフォームは返信に日数がかかり、返信できない場合もあるため、急ぐときはチャットや電話を使ってください</Cite>。<Cite src="yorisoi">よりそいホットラインにはFAX相談（0120-773-776、福島県0120-375-727）もあります</Cite>。各地の窓口は<a href="/resources/">関連サイト</a>でも探せます。<Cite src={['indt-talkus', 'indt-top']}>旧「みんなのインターネット相談」（<code>inochinodenwa-net.jp</code>）は2025年3月末で終了しており、同ドメインの偽サイトにはアクセスしないでください</Cite>。
+      </p>
+    </section>
+
+    <section aria-labelledby="first-contact">
+      <h2 id="first-contact">はじめて相談するときの流れと、言わなくていいこと</h2>
+      <p>
+        <Cite src={['yorisoi-n4', 'childline-chat', 'yorisoi-n5', 'inochinodenwa-consult']}>電話でもチャットでも、誰にも言えない不安やまとまらない思いのまま話し始めてかまいません</Cite>。同じ専門家と継続して話したいときは<a href="/mental-health/">こころのケア</a>を参照してください。
+      </p>
+      <ul class="assure-list assure-list-plain">
+        <li><strong>チャット・LINE：</strong><Cite src={['kokoro-hotchat-web', 'childline-chat', 'yorisoi-chat-sogi', 'moj-line']}>開始アイコンや専用フォーム、LINEの「相談を開始する」から入り、ニックネームやテーマ（2〜3言）を送ると順番につながります</Cite>。<Cite src="kokoro-hotchat-terms">自動の「既読」が先につく窓口もあり、混雑時は待つことがあります</Cite>。<Cite src={['kokoro-hotchat-sns', 'kokoro-hotchat-terms', 'childline-chat', 'moj-line']}>1回20〜50分程度が目安で、5〜10分以上返信が途切れたときや終了時刻に終わることがあります。画像やスタンプは控え、文字だけで送ります</Cite>。</li>
+        <li><strong>電話：</strong><Cite src={['yorisoi', 'mhlw', 'yorisoi-n4', 'yorisoi-n1', 'yorisoi-n5', 'yorisoi-guidance-2026']}>よりそいホットライン（福島県0120-279-226、IP電話050-3655-0279）は自動音声の案内に沿って番号を押します（性的指向・性自認は「4」、暮らし全般は「1」、死にたいほどつらいときは「5」）</Cite>。<Cite src="childline-tel">チャイルドラインはLINE電話・Skype・Zoomなどからはかけられず、050で始まるIP電話やキッズフォンもつながらない場合があります（公衆電話の硬貨は通話後に戻ります）</Cite>。</li>
+        <li><strong>言わなくていいこと：</strong><Cite src={['childline-chat', 'moj-soudan', 'indt-talkus', 'childline-tel']}>匿名の窓口では本名・住所・連絡先は不要で、相談員に電話番号が表示されない窓口もあります</Cite>。<Cite src={['kokoro-hotchat-web', 'childline-chat', 'yorisoi-n4']}>ニックネームは仮名でよく、性別欄が任意の窓口もあります（開始時に性別などの送信が必要な窓口もあるため、答えたくないときは任意明記やSOGIE専門の窓口を選べます）</Cite>。<Cite src={['sogie-tsunaniji', 'yorisoi-n4', 'comarigoto']}>自分が何にあてはまるかの結論や名称を用意しておく必要もありません</Cite>。</li>
+        <li><strong>途中終了と守秘義務：</strong><Cite src="childline-tel">チャイルドラインでは話す主導権は本人にあり、いつでも途中で切ってよいと案内されています</Cite>。チャットも、苦しくなったり人が来たりしたら途中で閉じてかまいません。<Cite src={['kokoro-hotchat-sns', 'moj-line']}>こころのほっとチャットと法務局のLINEじんけん相談は1日1回までです</Cite>。<Cite src={['kokoro-hotchat-terms', 'moj-line']}>多くの窓口は、相談内容を同意なく家族や学校に伝えないとしています</Cite>。<Cite src={['lifelink-sos-kiyaku', 'kokoro-hotchat-terms', 'moj-line']}>命や体に危険があると判断したときは、警察や学校などの関係機関に連絡することがあります</Cite>。<Cite src="childline-chat">チャイルドラインは、本人が望んだ場合を除いて勝手に通報しないとしています</Cite>（自衛は<a href="/safety/">安全とこころ</a>へ）。</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="opening-lines">
+      <h2 id="opening-lines">最初にそのまま使えるひと言</h2>
+      <p>
+        電話がつながった直後や、チャットの入力欄を前にして迷うときは、次の文をそのまま読み上げるか、コピーして貼り付けて使えます。かっこ内だけ変えても、一文だけ送っても通じます。
+      </p>
+      <dl class="finder-faq">
+        <div>
+          <dt>緊張して言葉が出てこないとき</dt>
+          <dd><blockquote class="callout">はじめて相談するので緊張しています。話がまとまっていないのですが、少し聞いてもらえますか。</blockquote></dd>
+        </div>
+        <div>
+          <dt>自分の性別についてまだ結論が出ていないとき</dt>
+          <dd><blockquote class="callout">自分の性別のことでモヤモヤしています。何にあてはまるのか自分でもまだわからないので、気持ちを整理するのを手伝ってもらえますか。</blockquote></dd>
+        </div>
+        <div>
+          <dt>名前や性別を伏せたまま話したいとき</dt>
+          <dd><blockquote class="callout">名前と性別は言わずに相談したいです。呼び方は「〇〇」でお願いします。</blockquote></dd>
+        </div>
+        <div>
+          <dt>家族や周囲に知られたくない事情を先に伝えておきたいとき</dt>
+          <dd><blockquote class="callout">家族にも学校（職場）にもまだ誰にも話していません。電話だと聞かれそうでこわかったので、文字で送っています。近くに人が来たら急に閉じるかもしれません。</blockquote></dd>
+        </div>
+        <div>
+          <dt>しんどさだけが強くて何から話せばいいかわからないとき</dt>
+          <dd><blockquote class="callout">何から話せばいいかわからないのですが、ひとりで抱えているのが苦しくて連絡しました。少しずつ質問してもらえると答えやすいです。</blockquote></dd>
+        </div>
+        <div>
+          <dt>家族や周囲の立場から相談したいとき</dt>
+          <dd><blockquote class="callout">家族（友人）から性別のことで打ち明けられました。ほかの人には話せないことなので、本人とどう関わればいいか相談したいです。</blockquote></dd>
+        </div>
+      </dl>
+      <p>
+        家族や周囲の関わり方は、<a href="/parents/">保護者の方へ</a>と<a href="/allies/">周囲の人へ</a>にもまとめています。
+      </p>
+    </section>
+
     <section class="notice" aria-labelledby="safety">
       <h2 id="safety">無理をしないで</h2>
       <p>
@@ -131,5 +272,13 @@ const steps = [
       <a class="word-chip" href="/safety/">安全とこころ</a>
       <a class="word-chip" href="/resources/">関連サイト</a>
     </nav>
+    <References route="/support/" />
   </article>
 </BaseLayout>
+
+<style>
+  /* keep row headings from collapsing to one character per line on phones */
+  tbody th {
+    min-inline-size: 6.5em;
+  }
+</style>

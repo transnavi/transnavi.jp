@@ -1607,5 +1607,217 @@
       "lang": "ja",
       "id": "tokyorainbowpride"
     }
+  ],
+  "/support/": [
+    {
+      "title": "#いのちSOS相談事業利用規約",
+      "url": "https://www.lifelink.or.jp/inochisos/pdf/sos_kiyaku.pdf",
+      "publisher": "特定非営利活動法人自殺対策支援センターライフリンク",
+      "lang": "ja",
+      "id": "lifelink-sos-kiyaku"
+    },
+    {
+      "title": "つながるにじいろonライン",
+      "url": "https://sogie-j.org/tsunaniji/",
+      "publisher": "一般社団法人SOGIE相談・社会福祉全国協議会",
+      "lang": "ja",
+      "id": "sogie-tsunaniji"
+    },
+    {
+      "title": "みたかSOGI相談（性の多様性に関する相談）",
+      "url": "https://www.city.mitaka.lg.jp/c_service/094/094479.html",
+      "publisher": "三鷹市",
+      "lang": "ja",
+      "id": "mitaka-sogi"
+    },
+    {
+      "title": "セクシュアルマイノリティに関する専用チャット相談窓口",
+      "url": "https://form.comarigoto.jp/sexual_minority",
+      "publisher": "一般社団法人社会的包摂サポートセンター",
+      "lang": "ja",
+      "id": "yorisoi-chat-sogi"
+    },
+    {
+      "title": "困りごと情報提供（チャット相談）",
+      "url": "https://comarigoto.jp/",
+      "publisher": "一般社団法人社会的包摂サポートセンター",
+      "lang": "ja",
+      "id": "comarigoto"
+    },
+    {
+      "title": "Tokyo LGBT相談（専門LINE相談）",
+      "url": "https://www.soumu.metro.tokyo.lg.jp/10jinken/page/lgbt_soudan2.html",
+      "publisher": "東京都総務局人権部",
+      "lang": "ja",
+      "id": "tokyo-lgbt-line"
+    },
+    {
+      "title": "まもろうよ こころ（SNS相談）",
+      "url": "https://www.mhlw.go.jp/mamorouyokokoro/soudan/sns/",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-sns"
+    },
+    {
+      "title": "こころのほっとチャット（無料SNS相談）",
+      "url": "https://www.npo-tms.or.jp/service/sns.html",
+      "publisher": "特定非営利活動法人東京メンタルヘルス・スクエア",
+      "lang": "ja",
+      "id": "kokoro-hotchat-sns"
+    },
+    {
+      "title": "こころのほっとチャット（ウェブチャットのご案内）",
+      "url": "https://www.npo-tms.or.jp/public/kokoro_hotchat/",
+      "publisher": "特定非営利活動法人東京メンタルヘルス・スクエア",
+      "lang": "ja",
+      "id": "kokoro-hotchat-web"
+    },
+    {
+      "title": "こころのほっとチャット利用規約",
+      "url": "https://www.tsunasou.net/entrance/kokorohotchat/terms",
+      "publisher": "特定非営利活動法人東京メンタルヘルス・スクエア",
+      "lang": "ja",
+      "id": "kokoro-hotchat-terms"
+    },
+    {
+      "title": "チャイルドライン（チャットで話す）",
+      "url": "https://childline.or.jp/chat",
+      "publisher": "特定非営利活動法人チャイルドライン支援センター",
+      "lang": "ja",
+      "id": "childline-chat"
+    },
+    {
+      "title": "法務局LINEじんけん相談におけるLINE公式アカウントの運用指針",
+      "url": "https://www.moj.go.jp/content/001477013.pdf",
+      "publisher": "法務省人権擁護局",
+      "lang": "ja",
+      "id": "moj-line-policy"
+    },
+    {
+      "title": "法務局LINEじんけん相談",
+      "url": "https://www.moj.go.jp/JINKEN/jinken03_00034.html",
+      "publisher": "法務省",
+      "lang": "ja",
+      "id": "moj-line"
+    },
+    {
+      "title": "人権相談",
+      "url": "https://www.moj.go.jp/JINKEN/index_soudan.html",
+      "publisher": "法務省",
+      "lang": "ja",
+      "id": "moj-soudan"
+    },
+    {
+      "title": "性的指向・ジェンダーアイデンティティ（性自認）を理由とする偏見や差別をなくしましょう",
+      "url": "https://www.moj.go.jp/JINKEN/jinken04_00126.html",
+      "publisher": "法務省（人権擁護局）",
+      "lang": "ja",
+      "id": "moj"
+    },
+    {
+      "title": "電話相談・メール相談を再開しました",
+      "url": "https://lifelink.or.jp/4424",
+      "publisher": "特定非営利活動法人自殺対策支援センターライフリンク",
+      "lang": "ja",
+      "id": "lifelink-4424"
+    },
+    {
+      "title": "#いのちSOS",
+      "url": "https://www.lifelink.or.jp/inochisos/",
+      "publisher": "特定非営利活動法人自殺対策支援センターライフリンク",
+      "lang": "ja",
+      "id": "lifelink-inochisos"
+    },
+    {
+      "title": "東京いのちの電話トップページ",
+      "url": "https://www.indt.jp/",
+      "publisher": "社会福祉法人いのちの電話（東京いのちの電話）",
+      "lang": "ja",
+      "id": "indt-top"
+    },
+    {
+      "title": "相談はこちら",
+      "url": "https://www.indt.jp/talkus.php",
+      "publisher": "社会福祉法人いのちの電話（東京いのちの電話）",
+      "lang": "ja",
+      "id": "indt-talkus"
+    },
+    {
+      "title": "日本いのちの電話連盟インターネット相談のページ",
+      "url": "https://netsoudan.inochinodenwa.org/",
+      "publisher": "一般社団法人日本いのちの電話連盟",
+      "lang": "ja",
+      "id": "inochinodenwa-net"
+    },
+    {
+      "title": "インターネット人権相談受付窓口へようこそ！",
+      "url": "https://www.moj.go.jp/JINKEN/jinken113.html",
+      "publisher": "法務省",
+      "lang": "ja",
+      "id": "moj-jinken113"
+    },
+    {
+      "title": "法務省インターネット人権相談受付窓口",
+      "url": "https://www.jinken.go.jp/",
+      "publisher": "法務省",
+      "lang": "ja",
+      "id": "jinken-go-jp"
+    },
+    {
+      "title": "よりそいホットライン",
+      "url": "https://www.since2011.net/yorisoi/",
+      "publisher": "一般社団法人社会的包摂サポートセンター",
+      "lang": "ja",
+      "id": "yorisoi"
+    },
+    {
+      "title": "よりそいホットライン（セクシュアルマイノリティ専門ライン）",
+      "url": "https://www.since2011.net/yorisoi/n4/",
+      "publisher": "一般社団法人社会的包摂サポートセンター",
+      "lang": "ja",
+      "id": "yorisoi-n4"
+    },
+    {
+      "title": "よりそいホットライン（自殺防止専門ライン）",
+      "url": "https://www.since2011.net/yorisoi/n5/",
+      "publisher": "一般社団法人社会的包摂サポートセンター",
+      "lang": "ja",
+      "id": "yorisoi-n5"
+    },
+    {
+      "title": "いのちの電話（相談案内）",
+      "url": "https://inochinodenwa.org/consultation/",
+      "publisher": "一般社団法人日本いのちの電話連盟",
+      "lang": "ja",
+      "id": "inochinodenwa-consult"
+    },
+    {
+      "title": "電話相談窓口（よりそいホットライン）｜まもろうよ こころ",
+      "url": "https://www.mhlw.go.jp/mamorouyokokoro/soudan/tel/",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw"
+    },
+    {
+      "title": "よりそいホットライン（一般ライン）",
+      "url": "https://www.since2011.net/yorisoi/n1/",
+      "publisher": "一般社団法人社会的包摂サポートセンター",
+      "lang": "ja",
+      "id": "yorisoi-n1"
+    },
+    {
+      "title": "2026年4月1日からガイダンスを変更しております",
+      "url": "https://www.since2011.net/yorisoi-information/4885/",
+      "publisher": "一般社団法人社会的包摂サポートセンター",
+      "lang": "ja",
+      "id": "yorisoi-guidance-2026"
+    },
+    {
+      "title": "チャイルドライン（電話で話す）",
+      "url": "https://childline.or.jp/tel",
+      "publisher": "特定非営利活動法人チャイルドライン支援センター",
+      "lang": "ja",
+      "id": "childline-tel"
+    }
   ]
 }
