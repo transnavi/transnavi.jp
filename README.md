@@ -16,12 +16,18 @@
 
 将来的に、GitHubを使わない提案フォーム、レビュー画面、リソース投稿機能を追加します。
 
+情報の送り方と編集の手順は[CONTRIBUTING.md](CONTRIBUTING.md)にあります。
+
 ## 開発
+
+Node.js 22.12以上が必要です。
 
 ```sh
 npm install
 npm run dev
 ```
+
+`npm run dev`では英語版、検索、ふりがなが作られません。これらは`npm run build && npm run preview`で確認します。
 
 ## ビルド
 
@@ -29,7 +35,7 @@ npm run dev
 npm run build
 ```
 
-英語版は `/en/` 以下に静的生成されます。日本語の本文やデータを変更したときは、翻訳カタログを更新してからビルドします。カタログの更新時には翻訳サービスへのネットワーク接続が必要です。
+英語版は、コミット済みの翻訳カタログから`/en/`以下に作られます。日本語の本文やデータを変えて訳が足りなくなるとビルドが失敗するので、先にカタログを更新します。更新には手元の`codex`を使います（`TRANSNAVI_TRANSLATE_LANE=agy`で`agy`に切り替え）。
 
 ```sh
 npm run translate:en
