@@ -58,6 +58,59 @@ import References from '../components/References.astro';
       </ul>
     </section>
 
+    <section aria-labelledby="privacy">
+      <h2 id="privacy">周囲に知られずに調べたり連絡したりするには</h2>
+      <p>
+        家族と同居していたり、端末や健康保険を共有していたりすると、閲覧履歴・通知・郵便物・医療費の記録から意図せず伝わることがあります（<a href="/coming-out/">カミングアウト入門</a>も参照）。<a href="/clinics/">医療機関</a>や<a href="/support/">相談先</a>へ連絡する前に、設定と書類の届き方を確かめておきます。
+      </p>
+
+      <h3 id="browser-history">ブラウザの閲覧履歴</h3>
+      <ul class="assure-list">
+        <li><Cite src={['apple-private-browsing', 'apple-ipad-private', 'chrome-incognito', 'edge-privacy']}>Safari「新規プライベートタブ」（iPhoneは画面ロック時にFace ID等で保護）、Chrome「シークレットウインドウ」、Edge「InPrivate」は端末に履歴を残さず、見終えたらタブをすべて閉じます</Cite>。<Cite src={['chrome-history', 'chrome-guest', 'edge-privacy']}>共用PCは家族のプロフィールを避け、右上から「ゲストモード」を開いて閉じます</Cite>。</li>
+        <li><Cite src="apple-safari-history">残った履歴はiPhone「設定＞アプリ＞Safari」の履歴消去</Cite>や、<Cite src="chrome-history">AndroidのChromeの右上メニュー「閲覧履歴データを削除」で消せます</Cite>。</li>
+        <li><Cite src={['chrome-incognito', 'edge-privacy']}>ダウンロードしたファイルやブックマークは残り、プロバイダや学校・職場の管理者にも通信先は隠れません</Cite>。<Cite src={['google-myactivity', 'lycorp-setting']}>GoogleやLINE等のログイン履歴（myactivity.google.comで削除可）</Cite>や、<Cite src="apple-universal-clipboard">近くの同一Apple Account端末へのコピー同期（Handoff）</Cite>にも気をつけます。</li>
+      </ul>
+
+      <h3 id="notifications">ロック画面の通知</h3>
+      <ul class="assure-list">
+        <li><strong>iPhone・iPad：</strong><Cite src="apple-notifications">「設定＞通知＞プレビューを表示」（「常に」だとロック解除前に表示）を変更し、表示形式「件数」や未読バッジ、Apple Intelligence対応機種では「通知を要約」も確認します</Cite>。</li>
+        <li><strong>Android：</strong><Cite src="android-notifications">「設定＞通知」のロック画面設定で「センシティブなコンテンツを表示」（または「機密性の高い通知」）を切るか「通知を表示しない」を選び、過去24時間分が残る「通知履歴」（ない機種もあります）も確認します</Cite>。</li>
+      </ul>
+
+      <h3 id="shared-accounts">共有アカウントと位置情報</h3>
+      <ul class="assure-list">
+        <li><strong>Apple：</strong><Cite src="apple-icloud-photos">同じApple Accountは写真等が同期されます</Cite>。<Cite src={['apple-family-sharing', 'apple-parental-controls']}>ファミリー共有の子ども用アカウントはスクリーンタイムで利用確認やアプリ・サイトの承認制、連絡先制限がかかることがあります</Cite>（<Cite src="apple-hide-purchases">App Storeの「アプリと購入履歴」で非表示にしたアプリも、「設定」の購入履歴と端末には残ります</Cite>）。<Cite src={['apple-findmy-family', 'apple-findmy-stop']}>位置情報は「探す」で停止でき（セルラー版Apple WatchはiPhoneを置いても共有）</Cite>、<Cite src={['apple-safety-check', 'apple-safety-check-faq']}>「設定＞プライバシーとセキュリティ＞個人情報安全性チェック」で共有停止や端末削除もできます。共有を止めると家族の画面から自分の位置や端末が見えなくなるため、先に安全への影響を考えてください</Cite>。</li>
+        <li><strong>Google・Windows：</strong><Cite src="chrome-history">同じGoogleアカウントは履歴が同期されます</Cite>。<Cite src={['google-familylink', 'google-familylink-location']}>ファミリーリンクで管理されているAndroid端末では、保護者がアプリの許可や利用時間を確認でき、現在地の共有が有効なら居場所もわかります</Cite>。<Cite src="edge-privacy">Windowsの子ども用アカウントで活動レポートが有効だと、見たサイトが保護者に共有され、EdgeのInPrivateも使えません</Cite>。<Cite src="google-maps-location">Googleマップの「現在地の共有」はmyaccount.google.comで停止します</Cite>。</li>
+      </ul>
+
+      <h3 id="photo-sync">写真の同期と連絡アプリ</h3>
+      <ul class="assure-list">
+        <li><strong>iPhoneの写真：</strong><Cite src="apple-icloud-photos">「iCloud写真」は同アカウント全端末に同期されます</Cite>。<Cite src="apple-shared-library">「設定＞アプリ＞写真＞共有ライブラリ」でカメラ自動共有を切ります</Cite>。<Cite src="apple-hide-photos">隠す写真はロック付きの「非表示」へ移し</Cite>、<Cite src="apple-delete-photos">消した写真は30日間残る「最近削除した項目」からも削除します</Cite>。</li>
+        <li><strong>Googleフォト：</strong><Cite src="google-photos-partner">「パートナーとの共有」を切ります（相手の保存済み分は残ります）</Cite>。<Cite src="google-photos-locked">「ロックされたフォルダ」は画面ロックと同じ暗証番号で開きます</Cite>。<Cite src="google-photos-trash">消した写真は30日間残る「ゴミ箱」からも削除します</Cite>。</li>
+        <li><strong>LINE・相談電話：</strong><Cite src={['lycorp-privacy', 'lycorp-acquisition', 'lycorp-setting']}>連絡先登録前にLINEのアドレス帳自動追加と検索許可を見直し、他端末ログインやバックアップ先共用、アプリ内検索履歴も確認します</Cite>。<Cite src="mhlw">相談電話は0120が無料、0570はかけ放題プランでも通話料がかかるため</Cite>、<Cite src={['mhlw-mamorouyo', 'mhlw-soudan-sns']}>無料・匿名のチャット相談（「あなたのいばしょ」は24時間）も選べます</Cite>。</li>
+      </ul>
+
+      <h3 id="medical-notice">「医療費のお知らせ」と健康保険</h3>
+      <ul class="assure-list">
+        <li><Cite src={['mhlw-myna-hokensho', 'mhlw-faq', 'mhlw-sikaku', 'mhlw-smartphone-myna']}>保険診療はマイナ保険証（対応施設はスマホ用も可）か無償交付の「資格確認書」で受診します（従来の保険証は2025年12月1日で満了）</Cite>。<Cite src={['nta-medical-notice', 'myna-faq-4911']}>親の扶養や同一世帯の保険を使うと、「医療費のお知らせ」に受診年月・氏名・医療費の額・病院や薬局の名前などが載り、受診先がわかることがあります（記載内容は保険者によって異なります）</Cite>。</li>
+        <li><Cite src="nerima-kokuho">国民健康保険は世帯主あて郵送の自治体があり（送付辞退できる市区町村も）</Cite>、<Cite src="kyoukaikenpo-notice">協会けんぽは2026年1月送付分で紙の一斉発送を終えマイナポータル確認が基本です（紙は個別依頼のみ）</Cite>。健康保険組合や共済組合の送付方法は、加入先に確認してください。</li>
+        <li><Cite src={['myna-faq-5114', 'myna-agent-manual']}>マイナポータルは親のカードだけでは家族分は見えず、本人のカードと4桁暗証番号による「代理人設定」が必要です</Cite>。自分で管理できるなら、カードと暗証番号を親に預けたままにせず、過去の代理人設定も見直します。<Cite src="myna-faq-7516">カードが手元にないときは、マイナンバー総合フリーダイヤル（0120-95-0178、24時間）で「紛失・盗難」として一時停止できます</Cite>。<Cite src={['myna-faq-4911', 'nerima-kokuho']}>全額自費の自由診療は、通知にもマイナポータルの医療費情報にも載りません</Cite>。同じ医療機関でも、保険を使った受診は施設名が載ります（<a href="/cost/">お金のこと・費用の全体像</a>）。</li>
+      </ul>
+
+      <h3 id="post">郵便物・荷物の窓口受け取り</h3>
+      <ul class="assure-list">
+        <li><strong>日本郵便「郵便局留」：</strong><Cite src="japanpost-kyokudome">手数料無料・事前手続き不要。受取局の郵便番号・「（郵便局名）留」・本人の住所氏名（ゆうパック等は電話番号も。コンビニ差出は地域の郵便番号と都道府県・市町村名を局名の前に記載）を指定し、追跡で確認して到着翌日から10日以内に本人確認書類で受け取ります</Cite>。宛名は本人確認書類と同じ氏名にしておくと確実です。</li>
+        <li><strong>ヤマト運輸「営業所受け取り」：</strong><Cite src="yamato-center">コンビニからは営業所受け取りで発送できません。対象の発送は60円引きです（PUDOステーションからの発送は対象外）。営業所の郵便番号・住所・コード・名称と本人の氏名・電話番号を記載し、到着日を含む7日以内（冷蔵・冷凍は最大3日）に本人確認証と印鑑（通知メール受信時は納品完了通知も）で受け取ります</Cite>。</li>
+        <li><strong>注文時の電話番号：</strong><Cite src="japanpost-eassist">日本郵便「e受取アシスト」は宛先電話番号と一致するLINEに通知が届くため、自分の番号を入れます</Cite>（<a href="/legal-change/">戸籍・改名</a>の書類や<a href="/presentation/">見た目と、毎日のこと</a>の通販も発送元の対応を確認）。</li>
+      </ul>
+
+      <h3 id="school-devices">学校の端末・アカウント</h3>
+      <ul class="assure-list">
+        <li><Cite src={['chromebook-managed', 'apple-supervised', 'chrome-managed', 'edge-inprivate-policy']}>学校貸与の端末・アカウントは管理下にあり、Chromebook右下の管理アイコン、iPad「設定」上部の監視表示、Chromeの「組織によって管理されています」表示がある場合は監視・制限対象の可能性があり、EdgeのInPrivateも無効なことがあります</Cite>（<a href="/school/">学校でのこと</a>も参照）。</li>
+        <li><Cite src={['chrome-managed', 'edge-privacy']}>私用端末でも、学校のアカウントでブラウザにサインインしていると、見たページのURLやファイル名などが学校側に見えることがあります</Cite>（<Cite src="google-admin">@gmail.comの個人アカウントに管理者はいません</Cite>）。調べものや<a href="/support/">相談先</a>・<a href="/clinics/">医療機関</a>への連絡は私用の端末・回線と個人アカウントを使います。</li>
+      </ul>
+    </section>
+
     <aside class="entry-message" role="note" aria-label="読んでいるあなたへ">
       <p>あなたが安全で、生きていてくれること。それがいちばん大切です。つらいときは、どうか一人で抱えないでください。</p>
     </aside>

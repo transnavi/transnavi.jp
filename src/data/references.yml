@@ -882,3 +882,316 @@ harima-koseki-yearly:
   title: 年別戸籍診断書数（2005〜2026年）
   type: web
   url: https://annojo.hatenablog.com/entry/2026/12/24/020416
+apple-private-browsing:
+  lang: ja
+  publisher: Appleサポート
+  title: iPhoneでプライベートブラウズを有効にする／解除する
+  type: web
+  url: https://support.apple.com/ja-jp/HT203036
+apple-ipad-private:
+  lang: ja
+  publisher: Appleサポート
+  title: iPadでプライベートブラウズのオン／オフを切り替える
+  type: web
+  url: https://support.apple.com/ja-jp/111769
+apple-safari-history:
+  lang: ja
+  publisher: Appleサポート
+  title: iPhoneでSafariの閲覧履歴、キャッシュ、Cookieを消去する
+  type: web
+  url: https://support.apple.com/ja-jp/105082
+chrome-incognito:
+  lang: ja
+  publisher: Google Chromeヘルプ
+  title: シークレットモードでブラウジングする
+  type: web
+  url: https://support.google.com/chrome/answer/95464?hl=ja
+chrome-guest:
+  lang: ja
+  publisher: Google Chromeヘルプ
+  title: ゲストとしてChromeを使用する
+  type: web
+  url: https://support.google.com/chrome/answer/6130773?hl=ja
+chrome-history:
+  lang: ja
+  publisher: Google Chromeヘルプ
+  title: Chromeの閲覧履歴を確認、削除する
+  type: web
+  url: https://support.google.com/chrome/answer/95589?hl=ja
+google-myactivity:
+  lang: ja
+  publisher: Googleアカウントヘルプ
+  title: アクティビティを削除する
+  type: web
+  url: https://support.google.com/accounts/answer/465?hl=ja
+edge-privacy:
+  lang: ja
+  publisher: Microsoft Learn
+  title: Microsoft Edgeのプライバシーに関するホワイトペーパー
+  type: web
+  url: https://learn.microsoft.com/ja-jp/microsoft-edge/privacy-whitepaper/
+edge-inprivate-policy:
+  lang: ja
+  publisher: Microsoft Learn
+  title: Microsoft Edge Browser Policy Documentation（InPrivateModeAvailability）
+  type: web
+  url: https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-policies/inprivatemodeavailability
+apple-universal-clipboard:
+  lang: ja
+  publisher: Appleサポート
+  title: ユニバーサルクリップボードを使ってAppleデバイス間でコピー＆ペーストする
+  type: web
+  url: https://support.apple.com/ja-jp/HT209460
+apple-notifications:
+  lang: ja
+  publisher: Appleサポート
+  title: iPhoneやiPadで通知機能を使う
+  type: web
+  url: https://support.apple.com/ja-jp/108781
+android-notifications:
+  lang: ja
+  publisher: Androidヘルプ
+  title: Androidで通知を管理する
+  type: web
+  url: https://support.google.com/android/answer/9079661?hl=ja
+apple-family-sharing:
+  lang: ja
+  publisher: Appleサポート
+  title: iPhoneやiPadでファミリー共有を設定する方法
+  type: web
+  url: https://support.apple.com/ja-jp/108380
+apple-parental-controls:
+  lang: ja
+  publisher: Appleサポート
+  title: ペアレンタルコントロールを設定してお子様のiPhoneやiPadを管理する
+  type: web
+  url: https://support.apple.com/ja-jp/105121
+apple-hide-purchases:
+  lang: ja
+  publisher: Appleサポート
+  title: App Storeの購入済みコンテンツのリストでアプリを表示／非表示にする
+  type: web
+  url: https://support.apple.com/ja-jp/108091
+apple-findmy-family:
+  lang: ja
+  publisher: Appleサポート
+  title: ファミリー共有グループで位置情報を共有する
+  type: web
+  url: https://support.apple.com/ja-jp/105107
+apple-findmy-stop:
+  lang: en
+  publisher: Appleサポート
+  title: Share your location in Find My on iPhone
+  type: web
+  url: https://support.apple.com/ja-jp/105122
+apple-safety-check:
+  lang: ja
+  publisher: Appleサポート
+  title: 個人情報安全性チェックを使用する（個人の安全ユーザガイド）
+  type: web
+  url: https://support.apple.com/ja-jp/guide/personal-safety/ips2aad835e1/web
+apple-safety-check-faq:
+  lang: ja
+  publisher: Appleサポート
+  title: 個人情報安全性チェックに関するFAQ（個人の安全ユーザガイド）
+  type: web
+  url: https://support.apple.com/ja-jp/guide/personal-safety/ips5f85e089f/1.0/web/1.0
+google-familylink:
+  lang: ja
+  publisher: Googleファミリーリンクヘルプ
+  title: ファミリーリンクでのアカウント管理について
+  type: web
+  url: https://support.google.com/families/answer/7101025?hl=ja
+google-familylink-location:
+  lang: ja
+  publisher: Googleファミリーリンクヘルプ
+  title: お子様のデバイスの位置情報を管理する
+  type: web
+  url: https://support.google.com/families/answer/7103413?hl=ja
+google-maps-location:
+  lang: ja
+  publisher: Googleマップヘルプ
+  title: Googleマップで現在地を共有する
+  type: web
+  url: https://support.google.com/maps/answer/7326816?hl=ja
+lycorp-privacy:
+  lang: ja
+  publisher: LINEヤフー株式会社
+  title: LINEヤフープライバシーポリシー
+  type: web
+  url: https://www.lycorp.co.jp/ja/company/privacypolicy/
+lycorp-acquisition:
+  lang: ja
+  publisher: LINEヤフー株式会社
+  title: パーソナルデータの取得（LINEヤフープライバシーセンター）
+  type: web
+  url: https://privacy.lycorp.co.jp/ja/acquisition/
+lycorp-setting:
+  lang: ja
+  publisher: LINEヤフー株式会社
+  title: プライバシーの設定（LINEヤフープライバシーセンター）
+  type: web
+  url: https://privacy.lycorp.co.jp/ja/setting/
+mhlw-mamorouyo:
+  lang: ja
+  publisher: 厚生労働省
+  title: 悩みがある方・困っている方へ（まもろうよこころ）
+  type: web
+  url: https://www.mhlw.go.jp/mamorouyokokoro/
+mhlw-soudan-sns:
+  lang: ja
+  publisher: 厚生労働省
+  title: SNS相談（まもろうよこころ）
+  type: web
+  url: https://www.mhlw.go.jp/mamorouyokokoro/soudan/sns/
+apple-icloud-photos:
+  lang: ja
+  publisher: Appleサポート
+  title: iCloud写真を設定・使用する
+  type: web
+  url: https://support.apple.com/ja-jp/108782
+apple-shared-library:
+  lang: ja
+  publisher: Appleサポート
+  title: iPhoneまたはiPadでiCloud共有写真ライブラリを使う方法
+  type: web
+  url: https://support.apple.com/ja-jp/118229
+apple-hide-photos:
+  lang: ja
+  publisher: Appleサポート
+  title: iPhone、iPad、Mac、Apple Vision Proで非表示アルバムに写真を隠す
+  type: web
+  url: https://support.apple.com/ja-jp/104987
+apple-delete-photos:
+  lang: ja
+  publisher: Appleサポート
+  title: iPhoneやiPadで写真を削除する
+  type: web
+  url: https://support.apple.com/ja-jp/104967
+google-photos-locked:
+  lang: ja
+  publisher: Googleフォトヘルプ
+  title: 機密性の高い写真や動画をGoogleフォトのロックされたフォルダで保護する
+  type: web
+  url: https://support.google.com/photos/answer/10694388?hl=ja
+google-photos-partner:
+  lang: ja
+  publisher: Googleフォトヘルプ
+  title: パートナーとGoogleフォトライブラリを共有する
+  type: web
+  url: https://support.google.com/photos/answer/7378858?hl=ja
+google-photos-trash:
+  lang: ja
+  publisher: Googleフォトヘルプ
+  title: 写真や動画を削除、復元する
+  type: web
+  url: https://support.google.com/photos/answer/6128858?hl=ja
+japanpost-kyokudome:
+  lang: ja
+  publisher: 日本郵便
+  title: 郵便局留・郵便私書箱
+  type: web
+  url: https://www.post.japanpost.jp/service/sisho/
+japanpost-eassist:
+  lang: ja
+  publisher: 日本郵便
+  title: e受取アシスト（ゆうパックの受け取りを便利にするサービス）
+  type: web
+  url: https://www.post.japanpost.jp/service/e_assist/
+yamato-center:
+  lang: ja
+  publisher: ヤマト運輸
+  title: 営業所受け取りサービス
+  type: web
+  url: https://www.kuronekoyamato.co.jp/ytc/customer/send/services/tc-receive/
+mhlw-myna-hokensho:
+  lang: ja
+  publisher: 厚生労働省
+  title: マイナンバーカードの健康保険証利用（マイナ保険証）について
+  type: web
+  url: https://www.mhlw.go.jp/stf/newpage_08277.html
+mhlw-faq:
+  lang: ja
+  publisher: 厚生労働省
+  title: マイナンバーカードの健康保険証利用についてよくある質問
+  type: web
+  url: https://www.mhlw.go.jp/stf/newpage_40406.html
+mhlw-sikaku:
+  lang: ja
+  publisher: 厚生労働省
+  title: 資格確認書について（マイナ保険証を使わない場合の受診方法）
+  type: web
+  url: https://www.mhlw.go.jp/stf/newpage_45470.html
+mhlw-smartphone-myna:
+  lang: ja
+  publisher: 厚生労働省
+  title: スマートフォンのマイナ保険証利用について
+  type: web
+  url: https://www.mhlw.go.jp/stf/newpage_60802.html
+nta-medical-notice:
+  lang: ja
+  publisher: 国税庁
+  title: No.1119医療費控除に関する手続について
+  type: web
+  url: https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1119.htm
+myna-faq-4911:
+  lang: ja
+  publisher: デジタル庁（マイナポータルよくあるご質問）
+  title: 医療費通知情報とはどのような情報ですか。
+  type: web
+  url: https://faq.myna.go.jp/faq/show/4911?site_domain=default
+nerima-kokuho:
+  lang: ja
+  publisher: 練馬区
+  title: 医療費のお知らせをお送りします
+  type: web
+  url: >-
+    https://www.city.nerima.tokyo.jp/kurashi/nenkinhoken/kokuminkenkohoken/iryohitekiseikajigyo/iryouhinoosirase.html
+kyoukaikenpo-notice:
+  lang: ja
+  publisher: 全国健康保険協会（協会けんぽ）
+  title: 医療費のお知らせの一斉発送は終了しました
+  type: web
+  url: https://www.kyoukaikenpo.or.jp/event/g5-cat591/
+myna-faq-5114:
+  lang: ja
+  publisher: デジタル庁（マイナポータルよくあるご質問）
+  title: 医療費通知情報は家族分も閲覧できますか。
+  type: web
+  url: https://faq.myna.go.jp/faq/show/5114?site_domain=default
+myna-agent-manual:
+  lang: ja
+  publisher: デジタル庁（マイナポータル操作マニュアル）
+  title: 01代理人を新規登録する
+  type: web
+  url: https://img.myna.go.jp/manual/03-07/0116.html
+myna-faq-7516:
+  lang: ja
+  publisher: デジタル庁（マイナポータルよくあるご質問）
+  title: マイナポータルでわたしの情報の閲覧が可能な代理人設定を行っているＤＶ加害者にわたしの情報を閲覧されないようにするには
+  type: web
+  url: https://faq.myna.go.jp/faq/show/7516?site_domain=default
+chromebook-managed:
+  lang: ja
+  publisher: Chromebookヘルプ
+  title: Chromebookが職場または学校で管理されているか確認する
+  type: web
+  url: https://support.google.com/chromebook/answer/1331549?hl=ja
+apple-supervised:
+  lang: ja
+  publisher: Appleサポート
+  title: 監視対象のiPhone、iPad、Mac、Apple Vision Proをお使いの場合
+  type: web
+  url: https://support.apple.com/ja-jp/HT202837
+chrome-managed:
+  lang: ja
+  publisher: Google Chromeヘルプ
+  title: Chromeブラウザが管理対象かどうかを確認する
+  type: web
+  url: https://support.google.com/chrome/answer/9281740?hl=ja
+google-admin:
+  lang: ja
+  publisher: Googleアカウントヘルプ
+  title: 管理者は誰ですか？
+  type: web
+  url: https://support.google.com/accounts/answer/6208960?hl=ja
