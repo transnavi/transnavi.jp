@@ -39,7 +39,7 @@ const isAsset = (h) => /\.(png|svg|jpg|jpeg|webp|ico|xml|txt|json|css|js|woff2?|
 const CONTENT = new Set([
   '/start/', '/basics/', '/gender/', '/orientation/', '/dysphoria/', '/transition/',
   '/hrt-effects/', '/hrt-medications/', '/fertility/', '/puberty-blockers/', '/voice/',
-  '/presentation/', '/hair-removal/', '/surgery/', '/legal-change/', '/coming-out/',
+  '/presentation/', '/hair-removal/', '/surgery/', '/legal-change/', '/coming-out/', '/templates/',
   '/allies/', '/safety/', '/guidelines/', '/support/', '/about/', '/legal/', '/learn/',
 ]);
 // Distinctive phrases that, when found in another page's prose without a link to

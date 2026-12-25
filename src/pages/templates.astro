@@ -1,0 +1,295 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Cite from '../components/Cite.astro';
+import References from '../components/References.astro';
+---
+
+<BaseLayout
+  title="学校・職場・病院・手続きで使える相談のひな形 - とらんすナビ"
+  description="学校や職場への通称名・制服・施設利用の相談、病院受付での呼び方、ホルモン療法の初診問い合わせ、銀行などの名義変更、アウティング防止のお願いに使える文例集。"
+>
+  <article class="article-shell prose">
+    <div class="eyebrow">知る</div>
+    <h1>学校・職場・病院・手続きで使える相談のひな形</h1>
+    <p class="lead">
+      学校や職場、病院、銀行などの窓口や身近な相手へ配慮・手続きを申し出る文例です。「○○」を書き換え、不要な行は削って使えます。口頭で伝えにくいときは、紙やスマートフォンの画面を窓口で見せる方法もあります。
+    </p>
+
+    <section aria-labelledby="school">
+      <h2 id="school">学校に通称名や制服を相談する</h2>
+      <p>
+        小中高校では担任や養護教諭、スクールカウンセラーなど、話しやすい人に相談できます（<a href="/school/">学校でのこと</a>）。<Cite src="mext-2016-pdf">学校では、管理職や学校医も加わるチームで対応する例があります</Cite>。<Cite src="mext">2015年の文部科学省通知は自認する性別の制服・体操着、通知表を含む校内文書の呼称、保健室・多目的トイレ・職員トイレの利用を挙げ、診断なしでも支援可能としています</Cite>。<Cite src="mext-2016-pdf">2016年資料も未受診の判断を尊重し</Cite>、<Cite src="jspn-5-pdf">学会ガイドライン（第5版）も学校対応に診断は本来不要としています</Cite>。大学では申請により<Cite src="utokyo-2026-guide">通称名使用や学生証の写真変更</Cite>、<Cite src="utokyo-2026-card">無料での再発行</Cite>に対応する例もあります（<a href="/guidelines/">SOGIガイドライン</a>）。
+      </p>
+
+      <h3>生徒から先生へ時間を頼む（小中高校）</h3>
+      <blockquote>
+        <p>○○先生</p>
+        <p>
+          ○○年○○組の○○です。学校での呼ばれ方や制服（体操着）のことで相談があります。ほかの生徒がいない時間に○○分ほどお時間をいただけますでしょうか。<br />
+          私の許可なくほかの先生や生徒、家の人には話さないでいただきたいです。よろしくお願いいたします。
+        </p>
+      </blockquote>
+
+      <h3>保護者から学校へ配慮を申し出る</h3>
+      <blockquote>
+        <p>○○学校 担任 ○○先生（／学年主任 ○○先生）</p>
+        <p>○○年○○組の○○（戸籍名）の保護者、○○です。本人の希望を踏まえ、以下の対応をご検討いただけますでしょうか。</p>
+        <p>
+          ・呼称と名簿・配布物の表記を通称名「○○」（「さん」付け）にすること<br />
+          ・制服・体操着は○○の着用を認めること<br />
+          ・更衣やトイレは○○（保健室・多目的トイレ等）の利用を認めること
+        </p>
+        <p>
+          文部科学省の2015年4月30日付通知も踏まえ、管理職や養護教諭の先生も交えて面談をお願いできますでしょうか。現時点ではほかの教職員や生徒・保護者へは伏せていただけますようお願いいたします。
+        </p>
+      </blockquote>
+
+      <h3>大学の窓口へ通称名の手続きを尋ねる</h3>
+      <blockquote>
+        <p>
+          件名：通称名使用の手続きについて（○○学部 学籍番号○○）<br />
+          ○○大学 ○○学部教務担当御中
+        </p>
+        <p>○○学部○○年（学籍番号：○○）の○○（戸籍名）です。通称名「○○（ふりがな：○○）」の使用を希望しており、3点ご教示ください。</p>
+        <p>
+          1. 申請書類・窓口・期限<br />
+          2. 学生証・学務システム・名簿・証明書への反映範囲と、再発行手数料・写真変更の可否<br />
+          3. 共有される教職員の範囲
+        </p>
+        <p>よろしくお願いいたします。</p>
+      </blockquote>
+    </section>
+
+    <section aria-labelledby="work">
+      <h2 id="work">職場に通称名や施設利用を相談する</h2>
+      <p>
+        職場では人事労務や社内窓口、上司、<Cite src="mhlw-casebook">健康相談室の看護師・産業医</Cite>などに相談できます（<a href="/work/">働くこと・職場でのこと</a>）。厚生労働省資料は<Cite src="mhlw-casebook">通称の社内使用や仕切り付き更衣ブース</Cite>、<Cite src="mhlw-hr-2025">別時間帯の個別健診</Cite>を紹介し、<Cite src="mhlw-rirekisho">履歴書様式例の性別欄は任意・未記載可</Cite>です。<Cite src="sc-2023-toilet">2023年7月の最高裁判決は、性同一性障害の診断を受けた国家公務員の女性トイレ制限をめぐり人事院判定を違法としました</Cite>。
+      </p>
+      <p>
+        <Cite src={['mhlw-myna-faq', 'mhlw-shikaku']}>健康保険証は2025年12月1日に満了し、マイナ保険証か資格確認書（マイナ保険証がない人は申請不要・無償）へ移行しました</Cite>。<Cite src="kyoukaikenpo-name">協会けんぽは医師の<a href="/glossary/diagnosis-certificate/">診断書</a>等と通称名の日常使用確認書類を添えて申出書（支部へ直接提出可）を出すとオンライン資格確認の氏名・性別が変更され、交付申請書も併せて出すと、表面が通称名の資格確認書が交付されます（裏面の備考欄には戸籍上の氏名と性別が載ります）</Cite>。<Cite src="mhlw-shikaku">健保組合・国保は各保険者へ確認します</Cite>。
+      </p>
+
+      <h3>在職中に人事・上司へ面談を申し込む</h3>
+      <blockquote>
+        <p>
+          件名：就業環境に関する個別相談のお願い（○○部 ○○）<br />
+          人事部 ○○様（／○○課長）
+        </p>
+        <p>○○部の○○です。社内の呼称や施設利用を相談したく、個室かオンラインで30分ほど面談をお願いできますでしょうか。</p>
+        <p>
+          ・社員証・システム・メール・名刺等での通称名「○○」の使用<br />
+          ・トイレ・更衣室と健診の個別受診・時間帯調整<br />
+          ・医療保険（オンライン資格確認・資格確認書）の表記手続き
+        </p>
+        <p>共有範囲を決めるまでは○○様限りのお取り扱いをお願いいたします。</p>
+      </blockquote>
+
+      <h3>応募時・内定後に採用担当者へ確認する</h3>
+      <blockquote>
+        <p>
+          件名：入社後の通称名使用等に関するご質問（○○）<br />
+          ○○株式会社 採用ご担当者様
+        </p>
+        <p>○○職に応募中（／内定をいただきました）の○○と申します。2点確認させてください。</p>
+        <p>
+          1. 社会保険・税務は戸籍名で行う前提で、日常業務（システム・メール・名札・名刺等）で通称名「○○」を使用できますか。<br />
+          2. 共用個室トイレの有無や、健診の個別受診を相談できる窓口はありますか。
+        </p>
+        <p>採用ご担当者様限りのご確認としていただけますと幸いです。</p>
+      </blockquote>
+    </section>
+
+    <section aria-labelledby="reception">
+      <h2 id="reception">医療機関の受付で呼んでほしい名前を伝える</h2>
+      <p>
+        待合室の呼び方や診察券の表記は受付に相談できます（<a href="/everyday/">日常の場面</a>）。<Cite src="tokyo-sogi-handbook">自治体ハンドブックでも番号等での呼び出しが望ましいとされ</Cite>、<Cite src="amore-gid">希望名で診察券・カルテを作るクリニックもあります</Cite>。周囲に人がいるときは、マイナ保険証や資格確認書にメモや画面を添えて見せます。
+      </p>
+
+      <h3>受付で紙や画面を見せて伝える</h3>
+      <blockquote>
+        <p>受付ご担当者様</p>
+        <p>
+          資格確認用の氏名は「○○」ですが、待合室や会計では受付番号（難しい場合は苗字「○○」のみ、または通称名「○○」・「さん」付け）でお呼びいただけますでしょうか。周囲に聞こえないようご配慮をお願いいたします。
+        </p>
+      </blockquote>
+
+      <h3>受付で口頭で手短に伝える</h3>
+      <blockquote>
+        <p>
+          初診の○○です。登録名と普段の名前が異なるため、受付番号か苗字の「○○」のみ（／通称名の「○○」）で呼んでいただけますでしょうか。
+        </p>
+      </blockquote>
+    </section>
+
+    <section aria-labelledby="hrt">
+      <h2 id="hrt">医療機関にホルモン療法を問い合わせる</h2>
+      <p>
+        <Cite src="jspn-guideline"><a href="/glossary/gender-incongruence/">性別不合</a>の<a href="/glossary/gaht/">ホルモン療法</a>は自費診療です</Cite>。<Cite src="jspn-5-pdf">ガイドライン（第5版）では、精神科医の診断と2通の意見書（少なくとも1通は精神科医）をもとに医療チームが適応を確認します。原則18歳以上が対象で、15歳以上18歳未満は、医療チームが1年以上経過を見て特に必要と認めた場合に限られ、法定代理人（親権者2名なら2名）の同意も必要です</Cite>。<Cite src="tohoku-gender">ホルモン療法を始めたあとの乳房切除術は健康保険の対象外になります</Cite>。条件は施設で異なり（2026年12月時点）、<Cite src="tohoku-gender">他院の紹介状が必要で、診断確定後の判定に意見書2通（各11,000円）と判定料（1回10,000円）がかかる東北大学病院</Cite>や、<Cite src="umeoka-gid">診断結果か紹介状を求める梅岡レディースクリニック（女性ホルモンのみ。プロギノンデポー1回2,200円〜［自費・税込］）</Cite>などがあります（<a href="/clinics/hormone-therapy/">対応病院</a>・<a href="/cost/">お金のこと</a>）。
+      </p>
+
+      <h3>電話で予約条件と費用を確認する</h3>
+      <blockquote>
+        <p>恐れ入ります。○○（女性化／男性化）ホルモン療法の初診予約について4点教えてください。</p>
+        <p>
+          1. 新規初診を受け付けていますか。<br />
+          2. 診断書や紹介状は必要ですか（現在：○○［診断書あり／なし／他院治療中］）。<br />
+          3. 初診の診察・血液検査・薬代の合計はいくらくらいですか。<br />
+          4. 直近の空き状況と、通称名「○○」か番号での呼び出しの可否を教えてください。
+        </p>
+      </blockquote>
+
+      <h3>メール・フォームで初診を問い合わせる</h3>
+      <blockquote>
+        <p>
+          件名：ホルモン療法の初診予約について（○○）<br />
+          ○○クリニック御中
+        </p>
+        <p>○○と申します。○○（女性化／男性化）ホルモン療法の初診条件をご教示ください。</p>
+        <p>
+          ・年齢：○○歳（未成年は保護者同意・同伴の要否もご教示ください）<br />
+          ・診断書・紹介状：○○（取得済み／未取得／他院精神科に通院中）<br />
+          ・治療歴：○○（なし／○○年○○月から継続中・検査結果持参可）
+        </p>
+        <p>
+          1. 予約の可否と持参物<br />
+          2. 初診料・検査代・薬代の概算<br />
+          3. 通称名「○○」か番号での呼び出しの可否
+        </p>
+        <p>
+          よろしくお願いいたします。<br />
+          氏名：○○（通称名：○○） 電話：○○○-○○○○-○○○○
+        </p>
+      </blockquote>
+    </section>
+
+    <section aria-labelledby="bank">
+      <h2 id="bank">銀行やサービスに名前の変更を申し出る</h2>
+      <p>
+        <Cite src="courts-2">家庭裁判所で「名の変更許可」（振り仮名含む）を得て</Cite>、<Cite src="moj-koseki">市区町村で戸籍手続きを済ませた</Cite>あと、本人確認書類を更新してから名義変更へ進みます（<a href="/legal-change/">戸籍と名前の変更</a>）。
+      </p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="銀行別の氏名変更手続きの例">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">銀行の例</th>
+              <th scope="col">Web・アプリでの変更</th>
+              <th scope="col">カード再発行・店頭対応</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">三井住友銀行</th>
+              <td><Cite src="smbc-name">変更後の顔写真付き本人確認書類（有効期限内）の提出で可。通称名義預金・財形・当座・貸付口座などがあると不可</Cite></td>
+              <td><Cite src="smbc-name">約1週間で手続きが終わり、その後約1〜2週間で新しいカードが簡易書留（転送不要）で届く。印鑑・署名変更は本人確認書類と印鑑を持参し店頭へ</Cite></td>
+            </tr>
+            <tr>
+              <th scope="row">みずほ銀行</th>
+              <td><Cite src="mizuho-name">変更後の本人確認書類で可（当座・融資・マル優・財形・金融商品仲介があると不可。カードローンは可）</Cite></td>
+              <td><Cite src="mizuho-name">再発行無料（2026年12月時点）。店頭は全通帳・印鑑・カード・確認書類を持参。UC・セゾン・オリコ・みずほ楽天カードは各社へ</Cite></td>
+            </tr>
+            <tr>
+              <th scope="row">三菱UFJ銀行</th>
+              <td><Cite src="mufg-name">かんたん手続アプリは「姓のみ」（2025年10月時点）</Cite></td>
+              <td>名の変更方法は銀行の案内を確認</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>改名後に銀行・契約先へ確認する</h3>
+      <blockquote>
+        <p>○○銀行（○○サポート）御中</p>
+        <p>
+          家庭裁判所の許可と戸籍手続きを経て、名が「○○（旧名）」から「○○（新名）」へ変更となりました（姓・住所の変更なし）。手続きにつき3点ご教示ください。
+        </p>
+        <p>
+          1. Web・アプリで可能か、窓口・郵送が必要か<br />
+          2. 新氏名の確認書類のほか、履歴書類（戸籍謄本・住民票等）、通帳、カード、届出印のうち必要なもの<br />
+          3. 新カード到着までの日数と、引き落とし・提携カード側の別手続きの有無
+        </p>
+        <p>よろしくお願いいたします。</p>
+      </blockquote>
+
+      <h3>改名前の表示名・宛名を通称名にする</h3>
+      <blockquote>
+        <p>
+          件名：表示名・宛名の通称名登録について<br />
+          ○○サポート御中
+        </p>
+        <p>
+          会員ID（契約番号）○○の○○です。日常的に使用している通称名「○○」へ、契約名義は戸籍名のまま表示名や送付物の宛名を変更できますでしょうか。手続きと確認書類の要否をご教示ください。よろしくお願いいたします。
+        </p>
+      </blockquote>
+    </section>
+
+    <section aria-labelledby="outing">
+      <h2 id="outing">他の人に言わないでほしいと伝える</h2>
+      <p>
+        <Cite src="tokyo-sogi-handbook">いつ・誰に話すかは本人が決めることで、無断暴露（<a href="/glossary/force-outing/">アウティング</a>）は重大な人権侵害・ハラスメントです</Cite>。<Cite src="mhlw-pawahara-kokuji">職場のパワハラ防止指針は無断暴露を「個の侵害」、了解を得た人事労務への必要範囲の伝達を非該当とし</Cite>、<Cite src="mhlw-hr-2025">厚生労働省資料は<a href="/glossary/coming-out/">カミングアウト</a>強要もハラスメント例としています</Cite>。学校も<Cite src="mext">理解を得た共有</Cite>や<Cite src="mext-2016-pdf">秘匿対応例</Cite>、大学も<Cite src="utokyo-2026-guide">守秘義務のない人への無断相談がアウティングにあたること</Cite>を示しています。被害は社内窓口や<Cite src="cao-rikaizoshin-plan">労働局の総合労働相談コーナー</Cite>、<Cite src="moj">法務局</Cite>へ相談できます（<a href="/coming-out/">カミングアウト入門</a>・<a href="/support/">相談先</a>）。
+      </p>
+
+      <h3>身近な人に口止めを頼む</h3>
+      <blockquote>
+        <p>
+          先日話した性別や名前のことは、○○さんだから信頼して伝えました。誰に・いつ話すかは自分で決めたいので、共通の友人や家族を含めほかの人には話さず、SNSにも書かないでほしいです。話す必要が出そうなときは必ず先に確認してください。
+        </p>
+      </blockquote>
+
+      <h3>学校や職場の担当者に共有範囲を限定する</h3>
+      <blockquote>
+        <p>
+          ご相談した性別や通称名・配慮の内容は機微な個人情報のため、共有範囲を○○様（および○○担当の○○様）のみに限定していただきたく存じます。<br />
+          他部署やほかの先生へ伝える必要が生じた場合は、誰に・どの範囲を・いつ伝えるか事前にご相談のうえ、私の同意を得てから進めていただけますようお願いいたします。
+        </p>
+      </blockquote>
+    </section>
+
+    <nav class="word-chips entry-related" aria-label="関連ページ">
+      <a class="word-chip" href="/school/">学校でのこと</a>
+      <a class="word-chip" href="/work/">働くこと・職場でのこと</a>
+      <a class="word-chip" href="/everyday/">日常の場面</a>
+      <a class="word-chip" href="/clinics/hormone-therapy/">ホルモン療法ができる病院</a>
+      <a class="word-chip" href="/legal-change/">戸籍と名前の変更</a>
+      <a class="word-chip" href="/coming-out/">カミングアウト入門</a>
+      <a class="word-chip" href="/guidelines/">SOGIガイドライン</a>
+      <a class="word-chip" href="/support/">相談先</a>
+    </nav>
+    <References route="/templates/" />
+  </article>
+</BaseLayout>
+
+<style>
+  /* Plain blockquotes for copy-ready templates: clear card boundary, full-contrast text. */
+  blockquote {
+    margin: 10px 0 22px;
+    padding: 15px 18px;
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent);
+    border-radius: 0 14px 14px 0;
+    background: var(--paper-strong);
+    color: var(--ink);
+    font-size: 0.95rem;
+    line-height: 1.8;
+  }
+  blockquote p {
+    margin: 0;
+  }
+  blockquote p + p {
+    margin-top: 0.85em;
+  }
+  .table-wrap {
+    overflow-x: auto;
+    max-inline-size: 100%;
+    margin: 18px 0;
+  }
+  .table-wrap table {
+    display: table;
+    width: 100%;
+    margin: 0;
+  }
+  .table-wrap tbody th {
+    font-weight: 700;
+    color: var(--ink-heading);
+    white-space: nowrap;
+  }
+</style>

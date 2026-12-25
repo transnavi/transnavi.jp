@@ -882,3 +882,123 @@ harima-koseki-yearly:
   title: 年別戸籍診断書数（2005〜2026年）
   type: web
   url: https://annojo.hatenablog.com/entry/2026/12/24/020416
+mext-2016-pdf:
+  lang: ja
+  publisher: 文部科学省初等中等教育局児童生徒課
+  title: 性同一性障害や性的指向・性自認に係る、児童生徒に対するきめ細かな対応等の実施について（教職員向け）
+  type: web
+  url: https://www.mext.go.jp/b_menu/houdou/28/04/__icsFiles/afieldfile/2016/04/01/1369211_01.pdf
+jspn-5-pdf:
+  lang: ja
+  publisher: 日本精神神経学会・日本GI（性別不合）学会
+  title: 性別不合に関する診断と治療のガイドライン（第5版）
+  type: web
+  url: https://www.jspn.or.jp/uploads/uploads/files/activity/gid_guideline_no6_20251119.pdf
+utokyo-2026-guide:
+  lang: ja
+  publisher: 東京大学
+  title: 東京大学における性的指向と性自認の多様性に関する行動ガイドライン
+  type: web
+  url: https://www.u-tokyo.ac.jp/content/400286863.pdf
+utokyo-2026-card:
+  lang: ja
+  publisher: 東京大学
+  title: 通称名を使用する学生のみなさんへ
+  type: web
+  url: https://www.u-tokyo.ac.jp/content/400232078.pdf
+mhlw-casebook:
+  lang: ja
+  publisher: 厚生労働省
+  title: 多様な人材が活躍できる職場環境に関する企業事例 ～性的マイノリティに関する取組事例～
+  type: web
+  url: https://www.mhlw.go.jp/content/001513395.pdf
+mhlw-hr-2025:
+  lang: ja
+  publisher: 厚生労働省
+  title: 多様な人材が活躍できる職場環境に向けて ～性の多様性に関して知っておきたいこと～【関連法及び職場における取組編】
+  type: web
+  url: https://www.mhlw.go.jp/content/001699930.pdf
+sc-2023-toilet:
+  lang: ja
+  publisher: 裁判所
+  title: 裁判例結果詳細（令和3(行ヒ)285 行政措置要求判定取消、国家賠償請求事件）
+  type: web
+  url: https://www.courts.go.jp/hanrei/92191/detail2/index.html
+mhlw-pawahara-kokuji:
+  lang: ja
+  publisher: 厚生労働省
+  title: 事業主が職場における優越的な関係を背景とした言動に起因する問題に関して雇用管理上講ずべき措置等についての指針（令和2年厚生労働省告示第5号）
+  type: web
+  url: https://www.mhlw.go.jp/content/11900000/000584512.pdf
+mhlw-myna-faq:
+  lang: ja
+  publisher: 厚生労働省
+  title: マイナンバーカードの健康保険証利用についてよくある質問
+  type: web
+  url: https://www.mhlw.go.jp/stf/newpage_40406.html
+kyoukaikenpo-name:
+  lang: ja
+  publisher: 全国健康保険協会（協会けんぽ）
+  title: 通称名記載及び旧姓併記の取扱い
+  type: web
+  url: https://www.kyoukaikenpo.or.jp/g2/cat298/
+mhlw-shikaku:
+  lang: ja
+  publisher: 厚生労働省
+  title: 資格確認書について（マイナ保険証を使わない場合の受診方法）
+  type: web
+  url: https://www.mhlw.go.jp/stf/newpage_45470.html
+tokyo-sogi-handbook:
+  lang: ja
+  publisher: 東京都総務局人権部
+  title: 職員のための性自認及び性的指向に関するハンドブック
+  type: web
+  url: https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/2278_r1handbook
+amore-gid:
+  lang: ja
+  publisher: AMORE CLINIC（アモーレクリニック）
+  title: GID治療・ジェンダーサポート外来
+  type: web
+  url: https://gid.amore-clinic.jp/
+tohoku-gender:
+  lang: ja
+  publisher: 東北大学病院
+  title: ジェンダー医療センター
+  type: web
+  url: https://www.hosp.tohoku.ac.jp/departments/d3339/
+umeoka-gid:
+  lang: ja
+  publisher: 梅岡レディースクリニック
+  title: 性同一性障害の相談
+  type: web
+  url: https://www.umeoka-lc.or.jp/gid/
+moj-koseki:
+  lang: ja
+  publisher: 法務省民事局
+  title: 戸籍
+  type: web
+  url: https://www.moj.go.jp/MINJI/koseki.html
+smbc-name:
+  lang: ja
+  publisher: 三井住友銀行
+  title: 氏名・届出印の変更
+  type: web
+  url: https://www.smbc.co.jp/kojin/otetsuduki/henko/shimei/
+mizuho-name:
+  lang: ja
+  publisher: みずほ銀行
+  title: 氏名・印鑑の変更
+  type: web
+  url: https://www.mizuhobank.co.jp/tetsuduki/shimei_henko/index.html
+mufg-name:
+  lang: ja
+  publisher: 三菱UFJ銀行
+  title: 氏名変更
+  type: web
+  url: https://www.bk.mufg.jp/tsukau/tetsuduki/name/index.html
+cao-rikaizoshin-plan:
+  lang: ja
+  publisher: 内閣府
+  title: 性的指向及びジェンダーアイデンティティの多様性に関する国民の理解の増進に関する基本的な計画
+  type: web
+  url: https://www8.cao.go.jp/rikaizoshin/kihon/pdf/honbun.pdf
