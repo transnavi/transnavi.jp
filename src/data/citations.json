@@ -20,6 +20,20 @@
       "publisher": "厚生労働省",
       "lang": "ja",
       "id": "mhlw-rirekisho"
+    },
+    {
+      "title": "マイナンバーカードの健康保険証利用についてよくある質問",
+      "url": "https://www.mhlw.go.jp/stf/newpage_40406.html",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-myna-faq"
+    },
+    {
+      "title": "通称名記載及び旧姓併記の取扱い",
+      "url": "https://www.kyoukaikenpo.or.jp/g2/cat298/",
+      "publisher": "全国健康保険協会（協会けんぽ）",
+      "lang": "ja",
+      "id": "kyoukaikenpo-name"
     }
   ],
   "/mental-health/": [
@@ -411,6 +425,20 @@
       "publisher": "東京新聞（経済産業省職員事件・最高裁令和5年7月11日判決の報道）",
       "lang": "ja",
       "id": "tokyo-np-trans-toilet"
+    },
+    {
+      "title": "マイナンバーカードの健康保険証利用についてよくある質問",
+      "url": "https://www.mhlw.go.jp/stf/newpage_40406.html",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-myna-faq"
+    },
+    {
+      "title": "通称名記載及び旧姓併記の取扱い",
+      "url": "https://www.kyoukaikenpo.or.jp/g2/cat298/",
+      "publisher": "全国健康保険協会（協会けんぽ）",
+      "lang": "ja",
+      "id": "kyoukaikenpo-name"
     }
   ],
   "/pronouns/": [
