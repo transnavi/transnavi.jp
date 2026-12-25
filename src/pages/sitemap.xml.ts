@@ -35,6 +35,7 @@ export const GET: APIRoute = async ({ site }) => {
     '/detransition/',
     '/hrt-effects/',
     '/hrt-medications/',
+    '/online-care/',
     '/fertility/',
     '/voice/',
     '/presentation/',

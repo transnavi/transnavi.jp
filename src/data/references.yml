@@ -882,3 +882,147 @@ harima-koseki-yearly:
   title: 年別戸籍診断書数（2005〜2026年）
   type: web
   url: https://annojo.hatenablog.com/entry/2026/12/24/020416
+mhlw-online-patients:
+  lang: ja
+  publisher: 厚生労働省
+  title: オンライン診療について 国民・患者の皆様へ
+  type: web
+  url: https://www.mhlw.go.jp/stf/newpage_38226.html
+mhlw-online-care:
+  lang: ja
+  publisher: 厚生労働省
+  title: オンライン診療について
+  type: web
+  url: https://www.mhlw.go.jp/stf/index_0024_00004.html
+mhlw-medical-care-act-online-2026:
+  lang: ja
+  publisher: 厚生労働省
+  title: 医療法等の一部を改正する法律の一部の施行等について（オンライン診療関係）
+  type: web
+  url: https://www.mhlw.go.jp/content/001681277.pdf
+mhlw-online-guideline-2026:
+  lang: ja
+  publisher: 厚生労働省
+  title: オンライン診療の適切な実施に関する指針（令和8年4月改訂）
+  type: web
+  url: https://www.mhlw.go.jp/content/001685735.pdf
+mhlw-online-clinic-checklist:
+  lang: ja
+  publisher: 厚生労働省
+  title: 基準等遵守の確認をするためのチェックリスト（医療機関ver.）
+  type: web
+  url: https://www.mhlw.go.jp/content/001681020.pdf
+mhlw-online-explanation-checklist:
+  lang: ja
+  publisher: 厚生労働省
+  title: オンライン診療の実施に際し患者に対して説明すべき内容のチェックリスト
+  type: web
+  url: https://www.mhlw.go.jp/content/001681023.pdf
+mhlw-online-patient-checklist:
+  lang: ja
+  publisher: 厚生労働省
+  title: 安心・安全にオンライン診療を受けるためのチェックリスト（患者ver.）
+  type: web
+  url: https://www.mhlw.go.jp/content/001681025.pdf
+mhlw-pharmacy-delivery:
+  lang: ja
+  publisher: 厚生労働省
+  title: 調剤された薬剤の薬局からの配送等について
+  type: web
+  url: https://www.mhlw.go.jp/content/000998582.pdf
+mhlw-online-psychotherapy-guideline:
+  lang: ja
+  publisher: 厚生労働省
+  title: 情報通信機器を用いた精神療法の適切な実施に関する指針（令和7年12月26日）
+  type: web
+  url: https://www.mhlw.go.jp/content/12200000/001628572.pdf
+mhlw-online-caution-drugs:
+  lang: ja
+  publisher: 厚生労働省
+  title: オンライン診療で処方を受けるに当たって注意が必要なお薬一覧
+  type: web
+  url: https://www.mhlw.go.jp/content/10800000/001237754.pdf
+mhlw-online-medication-guidance:
+  lang: ja
+  publisher: 厚生労働省
+  title: オンライン服薬指導に関する情報
+  type: web
+  url: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/yakkyoku_yakuzai/onlinefukuyaku.html
+mhlw-nabii:
+  lang: ja
+  publisher: 厚生労働省
+  title: 医療機能情報提供制度について
+  type: web
+  url: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/teikyouseido/index.html
+mhlw-medical-ad-cases-6:
+  lang: ja
+  publisher: 厚生労働省
+  title: 医療広告規制におけるウェブサイト等の事例解説書（第6版）
+  type: web
+  url: https://www.mhlw.go.jp/content/001683116.pdf
+jspn-gi-guideline-5:
+  lang: ja
+  publisher: 日本精神神経学会・日本GI（性別不合）学会
+  title: 性別不合に関する診断と治療のガイドライン（第5版）
+  type: web
+  url: https://www.jspn.or.jp/uploads/uploads/files/activity/gid_guideline_no6_20251119.pdf
+env-home-medical-waste:
+  lang: ja
+  publisher: 環境省（在宅医療廃棄物の処理の在り方検討会）
+  title: 在宅医療廃棄物の処理に関する取組推進のための手引き
+  type: web
+  url: https://www.env.go.jp/recycle/misc/gl_tmwh/main.pdf
+pmda-public-manuals:
+  lang: ja
+  publisher: 独立行政法人医薬品医療機器総合機構（PMDA）
+  title: 重篤副作用疾患別対応マニュアル（患者・一般の方向け）
+  type: web
+  url: https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-public/0001.html
+pmda-thrombosis-manual:
+  lang: ja
+  publisher: 独立行政法人医薬品医療機器総合機構（PMDA）
+  title: 重篤副作用疾患別対応マニュアル 血栓症
+  type: web
+  url: https://www.pmda.go.jp/files/000240152.pdf
+pmda-adr-relief:
+  lang: ja
+  publisher: 独立行政法人医薬品医療機器総合機構（PMDA）
+  title: 医薬品副作用被害救済制度の給付対象
+  type: web
+  url: https://www.pmda.go.jp/relief-services/adr-sufferers/0011.html
+luna-clinic-online:
+  lang: ja
+  publisher: 女性医療クリニックLUNA横浜元町
+  title: オンライン診療
+  type: web
+  url: https://www.luna-clinic.jp/transgender/online/
+izuo-saiseikai-gender:
+  lang: ja
+  publisher: 大阪府済生会泉尾病院
+  title: ジェンダー外来
+  type: web
+  url: https://www.izuo-saiseikai.gr.jp/section/gender.html
+miyanomori-lc-online:
+  lang: ja
+  publisher: 宮の森レディースクリニック
+  title: オンライン診療
+  type: web
+  url: https://www.miyanomori-lc.com/online/
+ebisutg-self-injection:
+  lang: ja
+  publisher: 恵比寿TGクリニック
+  title: 自己注射について
+  type: web
+  url: https://ebisutgclinic.com/self-injection
+ebisutg-cost:
+  lang: ja
+  publisher: 恵比寿TGクリニック
+  title: 料金
+  type: web
+  url: https://ebisutgclinic.com/cost
+miyakawa-clinic:
+  lang: ja
+  publisher: 宮川クリニック
+  title: 宮川クリニック
+  type: web
+  url: https://miyakawaclinic.com/
