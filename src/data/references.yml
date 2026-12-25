@@ -882,3 +882,333 @@ harima-koseki-yearly:
   title: 年別戸籍診断書数（2005〜2026年）
   type: web
   url: https://annojo.hatenablog.com/entry/2026/12/24/020416
+moj-furigana:
+  lang: ja
+  publisher: 法務省
+  title: 取組について（戸籍への氏名の振り仮名記載）
+  type: web
+  url: https://www.moj.go.jp/MINJI/furigana/index.html
+osaka-name:
+  lang: ja
+  publisher: 大阪市
+  title: 名の変更届
+  type: web
+  url: https://www.city.osaka.lg.jp/shimin/page/0000369894.html
+nagoya-fc:
+  lang: ja
+  publisher: 名古屋家庭裁判所
+  title: 性同一性障害者の性別の取扱いの変更の審判を申し立てる方へ
+  type: web
+  url: https://www.courts.go.jp/nagoya-f/vc-files/nagoya-f/file/syouteim-s12qa.H290818.pdf
+osaka-koseki:
+  lang: ja
+  publisher: 大阪市
+  title: 大阪市外の他市区町村の戸籍証明書の交付請求（戸籍証明書等の広域交付）
+  type: web
+  url: https://www.city.osaka.lg.jp/shimin/page/0000620833.html
+moj-renkei:
+  lang: ja
+  publisher: 法務省民事局
+  title: 戸籍情報連携システムに関するお知らせ
+  type: web
+  url: https://www.moj.go.jp/MINJI/kosekirenkei.html
+mhlw-seibetsu:
+  lang: ja
+  publisher: 厚生労働省
+  title: 国民健康保険被保険者証の性別表記について(回答)
+  type: web
+  url: https://www.mhlw.go.jp/web/t_doc?dataId=00tb8714&dataType=1&pageNo=1
+osaka-juminhyo:
+  lang: ja
+  publisher: 大阪市
+  title: 住民票の写しの交付請求（除票含む）
+  type: web
+  url: https://www.city.osaka.lg.jp/shimin/page/0000369790.html
+osaka-asahi-myna:
+  lang: ja
+  publisher: 大阪市旭区
+  title: 個人番号カード（マイナンバーカード）よくある質問
+  type: web
+  url: https://www.city.osaka.lg.jp/asahi/page/0000495269.html
+bunkyo-myna:
+  lang: ja
+  publisher: 文京区
+  title: マイナンバーカード券面記載事項変更（住所・氏名等が変わった方）
+  type: web
+  url: https://www.city.bunkyo.lg.jp/tetsuzuki/koseki/mynumberseido/mynumbercard/mynumbercard-henko.html
+jpki-period:
+  lang: ja
+  publisher: 地方公共団体情報システム機構 公的個人認証サービスポータルサイト
+  title: 電子証明書の有効期間と失効
+  type: web
+  url: https://www.jpki.go.jp/procedure/period.html
+osaka-hirano-myna:
+  lang: ja
+  publisher: 大阪市平野区
+  title: マイナンバーカードの住所や氏名等の変更について
+  type: web
+  url: https://www.city.osaka.lg.jp/hirano/page/0000682369.html
+mhlw-myna:
+  lang: ja
+  publisher: 厚生労働省
+  title: マイナンバーカードの健康保険証利用（マイナ保険証）について
+  type: web
+  url: https://www.mhlw.go.jp/stf/newpage_08277.html
+mhlw-shikaku:
+  lang: ja
+  publisher: 厚生労働省
+  title: 資格確認方法について
+  type: web
+  url: https://www.mhlw.go.jp/stf/newpage_50657.html
+mhlw-kakuninsho:
+  lang: ja
+  publisher: 厚生労働省
+  title: 資格確認書について（マイナ保険証を使わない場合の受診方法）
+  type: web
+  url: https://www.mhlw.go.jp/stf/newpage_45470.html
+mhlw-faq:
+  lang: ja
+  publisher: 厚生労働省
+  title: マイナンバーカードの健康保険証利用についてよくある質問
+  type: web
+  url: https://www.mhlw.go.jp/stf/newpage_40406.html
+toli-kenpo:
+  lang: ja
+  publisher: 東リ健康保険組合
+  title: 氏名に変更があったとき
+  type: web
+  url: https://toli-kenpo.or.jp/consultation/name-address-change.php
+osaka-kokuho-name:
+  lang: ja
+  publisher: 大阪市
+  title: 結婚・離婚に伴う国民健康保険の手続き
+  type: web
+  url: https://www.city.osaka.lg.jp/fukushi/page/0000369733.html
+mhlw-tsusho:
+  lang: ja
+  publisher: 厚生労働省
+  title: 被保険者証の氏名表記について
+  type: web
+  url: https://www.mhlw.go.jp/web/t_doc?dataId=00tc2914&dataType=1&pageNo=1
+osaka-kokuho:
+  lang: ja
+  publisher: 大阪市
+  title: 国民健康保険資格確認書等の氏名及び性別表記について
+  type: web
+  url: https://www.city.osaka.lg.jp/fukushi/page/0000414302.html
+kyokai-ippan:
+  lang: ja
+  publisher: 全国健康保険協会
+  title: 通称名記載及び旧姓併記の取扱い
+  type: web
+  url: https://www.kyoukaikenpo.or.jp/application_form/regrant/003/index.html
+kyokai-senpo:
+  lang: ja
+  publisher: 全国健康保険協会（船員保険部）
+  title: 性同一性障害を有する方の性別・通称名の取扱い
+  type: web
+  url: https://www.kyoukaikenpo.or.jp/senpo/application_form/010/index.html
+nenkin-marriage:
+  lang: ja
+  publisher: 日本年金機構
+  title: 結婚して氏名や住所が変わったとき、年金に関して何か手続きが必要ですか。
+  type: web
+  url: https://www.nenkin.go.jp/section/faq/seidozenpan/kisoban/henkotodoke/20140807.html
+nenkin-myna:
+  lang: ja
+  publisher: 日本年金機構
+  title: 自分のマイナンバーが年金記録に収録されているか（基礎年金番号と結びついているか）どうかは、どうすれば確認できますか。
+  type: web
+  url: https://www.nenkin.go.jp/section/faq/seidozenpan/mynumber/2016122806.html
+osaka-nenkin:
+  lang: ja
+  publisher: 大阪市
+  title: 結婚・離婚に伴う国民年金の手続き
+  type: web
+  url: https://www.city.osaka.lg.jp/fukushi/page/0000369529.html
+kumamoto-police:
+  lang: ja
+  publisher: 熊本県警察
+  title: 免許証記載事項変更手続の案内
+  type: web
+  url: https://www.pref.kumamoto.jp/site/police/8711.html
+okayama-police:
+  lang: ja
+  publisher: 岡山県警察
+  title: 記載事項の変更届について
+  type: web
+  url: https://www.pref.okayama.jp/page/942668.html
+okayama-reissue:
+  lang: ja
+  publisher: 岡山県警察
+  title: 免許証等の再交付・再記録手続について
+  type: web
+  url: https://www.pref.okayama.jp/page/942581.html
+okayama-police-fee:
+  lang: ja
+  publisher: 岡山県警察
+  title: 運転免許関係の手数料について
+  type: web
+  url: https://www.pref.okayama.jp/page/950602.html
+npa-manual:
+  lang: ja
+  publisher: 警察庁
+  title: マイナポータル 運転免許関連サービスマニュアル
+  type: web
+  url: https://www.npa.go.jp/bureau/traffic/mynaportalmanual2025.pdf
+mofa-fee-page:
+  lang: ja
+  publisher: 外務省
+  title: 旅券手数料改定 関連情報
+  type: web
+  url: https://www.mofa.go.jp/mofaj/ca/pss/pagew_000001_02493.html
+mofa-fee-pdf:
+  lang: ja
+  publisher: 外務省
+  title: 旅券手数料の改定
+  type: web
+  url: https://www.mofa.go.jp/mofaj/files/100976346.pdf
+mofa-online:
+  lang: ja
+  publisher: 外務省
+  title: パスポート（旅券） 国内からオンライン申請する
+  type: web
+  url: https://www.mofa.go.jp/mofaj/toko/passport/page22_004036.html
+mofa-top:
+  lang: ja
+  publisher: 外務省
+  title: 海外渡航・滞在 パスポート（旅券）
+  type: web
+  url: https://www.mofa.go.jp/mofaj/toko/passport/index.html
+mofa-paper:
+  lang: ja
+  publisher: 外務省
+  title: 日本国内及び国外でパスポートに関する申請手続きに通常必要な書類
+  type: web
+  url: https://www.mofa.go.jp/mofaj/toko/passport/pass_5.html
+zenginkyo:
+  lang: ja
+  publisher: 一般社団法人全国銀行協会
+  title: 結婚に関する口座の手続き
+  type: web
+  url: https://www.zenginkyo.or.jp/article/tag-f/7544/
+mizuho:
+  lang: ja
+  publisher: みずほ銀行
+  title: 氏名・印鑑の変更
+  type: web
+  url: https://www.mizuhobank.co.jp/tetsuduki/shimei_henko/index.html
+docomo-owner:
+  lang: ja
+  publisher: NTTドコモ
+  title: 名義変更
+  type: web
+  url: https://www.docomo.ne.jp/support/change_owner/
+docomo-rename:
+  lang: ja
+  publisher: NTTドコモ
+  title: 氏名・会社名の改称
+  type: web
+  url: https://www.docomo.ne.jp/support/rename/
+au-name:
+  lang: ja
+  publisher: KDDI（au）
+  title: お手続きによってお申し込み方法が異なります（改姓・改名・改称）
+  type: web
+  url: https://www.au.com/support/service/mobile/procedure/contract/name-change/
+softbank-overview:
+  lang: ja
+  publisher: ソフトバンク
+  title: 【名義変更】契約者氏名を変更することはできますか？（譲渡／改姓／改名／承継）
+  type: web
+  url: https://www.softbank.jp/support/faq/view/10050
+softbank-name:
+  lang: ja
+  publisher: ソフトバンク
+  title: 結婚などで姓（名字）が変わった場合の手続き方法を教えてください。
+  type: web
+  url: https://www.softbank.jp/support/faq/view/10054
+mext-2016-pdf:
+  lang: ja
+  publisher: 文部科学省
+  title: 性同一性障害や性的指向・性自認に係る、児童生徒に対するきめ細かな対応等の実施について（教職員向け）
+  type: web
+  url: https://www.mext.go.jp/b_menu/houdou/28/04/__icsFiles/afieldfile/2016/04/01/1369211_01.pdf
+kobe-u:
+  lang: ja
+  publisher: 神戸大学
+  title: 神戸大学における多様な性・ジェンダーに関する基本方針とガイドライン
+  type: web
+  url: https://www.kobe-u.ac.jp/sites/default/files/doc-page/2024-05/2024_05_14_01.pdf
+jasso:
+  lang: ja
+  publisher: 独立行政法人日本学生支援機構
+  title: 住所変更の手続きを忘れずにお願いします。（住所・氏名・電話番号・勤務先等の変更）
+  type: web
+  url: https://www.jasso.go.jp/shogakukin/henkan/todokede/jushoshimei.html
+jasso-koza:
+  lang: ja
+  publisher: 独立行政法人日本学生支援機構
+  title: 改氏名に伴う振替口座（リレー口座）の変更手続
+  type: web
+  url: https://www.jasso.go.jp/faq/shogakukin/henkan/koza/1190574_2714.html
+mhlw-cases:
+  lang: ja
+  publisher: 厚生労働省
+  title: 多様な人材が活躍できる職場環境に関する企業の事例集 ～性的マイノリティに関する取組事例～
+  type: web
+  url: https://www.mhlw.go.jp/content/000630004.pdf
+tokyo-hellowork:
+  lang: ja
+  publisher: 厚生労働省・東京労働局
+  title: 雇用保険事務手続きの手引き（令和8年8月）
+  type: web
+  url: https://jsite.mhlw.go.jp/tokyo-roudoukyoku/content/contents/002758632.pdf
+osaka-ishi:
+  lang: ja
+  publisher: 大阪市
+  title: 医師・歯科医師
+  type: web
+  url: https://www.city.osaka.lg.jp/kenko/page/0000312581.html
+osaka-kango:
+  lang: ja
+  publisher: 大阪市
+  title: 保健師・助産師・看護師・診療放射線技師・理学療法士・作業療法士・視能訓練士・臨床検査技師
+  type: web
+  url: https://www.city.osaka.lg.jp/kenko/page/0000312582.html
+mhlw-license-notes:
+  lang: ja
+  publisher: 厚生労働省
+  title: 免許申請にかかる留意事項について（医師・歯科医師・保健師・助産師・看護師）
+  type: web
+  url: https://www.mhlw.go.jp/content/001762831.pdf
+mhlw-license-online:
+  lang: ja
+  publisher: 厚生労働省
+  title: 健康・医療オンライン申請案内
+  type: web
+  url: https://www.mhlw.go.jp/stf/newpage_76419.html
+sssc:
+  lang: ja
+  publisher: 公益財団法人社会福祉振興・試験センター
+  title: 登録事項（氏名・本籍の都道府県）の変更手続き
+  type: web
+  url: https://www.sssc.or.jp/touroku/henkou.html
+sssc-detail:
+  lang: ja
+  publisher: 公益財団法人社会福祉振興・試験センター
+  title: 登録事項（氏名・本籍の都道府県）の変更手続き（提出書類一覧）
+  type: web
+  url: https://www.sssc.or.jp/touroku/chart/chart_1200_a.html
+laws-ishi-shikorei:
+  lang: ja
+  publisher: デジタル庁 e-Gov法令検索
+  title: 医師法施行令（昭和28年政令第382号）
+  type: web
+  url: https://laws.e-gov.go.jp/law/328CO0000000382/
+laws-kango-shikorei:
+  lang: ja
+  publisher: デジタル庁 e-Gov法令検索
+  title: 保健師助産師看護師法施行令（昭和28年政令第386号）
+  type: web
+  url: https://laws.e-gov.go.jp/law/328CO0000000386/

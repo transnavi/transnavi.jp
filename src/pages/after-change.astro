@@ -1,0 +1,233 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Cite from '../components/Cite.astro';
+import References from '../components/References.astro';
+---
+
+<BaseLayout
+  title="名前や戸籍の性別を変えたあとの手続き - とらんすナビ"
+  description="家庭裁判所で改名や戸籍の性別変更が認められたあと、戸籍・住民票・マイナンバーカード・マイナ保険証と資格確認書・年金・運転免許証・パスポート・銀行・携帯・学校や職場・国家資格を更新する順番と必要書類の一覧。"
+>
+  <article class="article-shell prose">
+    <div class="eyebrow">知る</div>
+    <h1>名前や戸籍の性別を変えたあとの手続き</h1>
+    <p class="page-disclaimer">
+      手数料や必要書類は自治体・契約先によって異なり、改定されることもあります。提出先の最新の案内をあわせて確認してください。
+    </p>
+    <p class="lead">
+      家庭裁判所で名の変更許可や<a href="/glossary/legal-gender-recognition/">性別の取扱いの変更</a>が認められたあとは、まず戸籍と住民票、次に身分証と医療保険・年金、その後に銀行口座・引き落とし・携帯電話・学校や職場の順で登録情報を更新します（申立て要件は<a href="/legal-change/">戸籍と名前の変更</a>、費用は<a href="/cost/">お金のこと・費用の全体像</a>へ）。<Cite src={['osaka-ishi', 'osaka-kango']}>変更の翌日から30日以内の期限がある医療系国家資格などは、戸籍証明書が取れ次第、並行して手続きします</Cite>。
+    </p>
+
+    <section aria-labelledby="koseki">
+      <h2 id="koseki">1. 戸籍</h2>
+      <ul class="assure-list assure-list-plain">
+        <li>
+          <strong>名の変更許可（改名）：</strong><Cite src="osaka-name">審判だけでは戸籍は変わらないため、本人（15歳未満は法定代理人）が本籍地または所在地の市区町村へ「名の変更届書」と「審判書の謄本」を出します</Cite>。<Cite src={['courts-2', 'moj-furigana']}>2025年5月26日施行の改正戸籍法で氏名のフリガナが記載事項に加わったため、読みを変えない場合も名の振り仮名の変更許可をあわせて受けておきます</Cite>。
+        </li>
+        <li>
+          <strong>性別の取扱いの変更：</strong><Cite src="nagoya-fc">裁判所書記官から本籍地へ戸籍記載が依頼されるため本人の届出は不要です。父母などと同じ戸籍に入っている場合は除籍され、本人を筆頭者とする新戸籍がつくられます。名前も変えるときは別申立てになり、名の変更届が必要です</Cite>。
+        </li>
+      </ul>
+      <p>
+        <Cite src="osaka-koseki">大阪市の案内では、届出から記載完了まで1週間〜10日程度（2024年3月末時点。自治体間の連携によってはそれ以上）かかります。パスポートや国家資格で原本が要る通数を見積もり、戸籍全部事項証明書（謄本）や個人事項証明書（抄本）を取得します。顔写真付き公的身分証を持参すれば最寄りの市区町村窓口で全部事項証明書の広域交付（大阪市の例で450円）を受けられます。本籍地への確認のため当日に受け取れないことがあり、抄本・附票や郵送・代理請求は本籍地へ請求します</Cite>。<Cite src="moj-renkei">電子戸籍に対応する行政手続きでは紙の証明書を省略できます（マイナポータル停止中は紙の証明書を使用）</Cite>。
+      </p>
+    </section>
+
+    <section aria-labelledby="juminhyo">
+      <h2 id="juminhyo">2. 住民票</h2>
+      <p>
+        <Cite src={['mhlw-seibetsu', 'osaka-juminhyo']}>戸籍の変更が住民票に反映されたら「住民票の写し」を取得できます（大阪市の例で窓口300円、コンビニ交付200円）</Cite>。<Cite src={['kumamoto-police', 'okayama-police']}>運転免許証の変更などでは、本籍（国籍等）が記載されマイナンバー（個人番号）が記載されていない発行6か月以内の原本が必要です</Cite>。<Cite src="osaka-juminhyo">マイナンバー入りの提出先は行政や税・社会保障の手続きに限られるため、通常の本人確認ではマイナンバー記載なしで請求します</Cite>。
+      </p>
+    </section>
+
+    <section aria-labelledby="mynumber">
+      <h2 id="mynumber">3. マイナンバーカード</h2>
+      <ul class="assure-list assure-list-plain">
+        <li>
+          <strong>券面記載事項変更（無料）：</strong><Cite src={['osaka-asahi-myna', 'bunkyo-myna', 'osaka-hirano-myna']}>住民票のある市区町村窓口にカードを持参し、追記欄とICチップ（4情報）を更新します。変更内容は追記欄に書き足され、券面の元の氏名・性別は残ります。数字4桁の暗証番号（窓口で再設定可）を入力し、追記欄が満欄なら再発行になります</Cite>。
+        </li>
+        <li>
+          <strong>署名用電子証明書の再発行（無料）：</strong><Cite src={['jpki-period', 'bunkyo-myna', 'osaka-hirano-myna', 'mhlw-faq']}>氏名・性別の変更で自動失効するため、同じ窓口で英数字混在6〜16桁の暗証番号を入力して再発行します（オンライン不可）。ログインやマイナ保険証に使う利用者証明用（数字4桁）は失効しません</Cite>。
+        </li>
+        <li>
+          <strong>スマートフォン利用：</strong><Cite src={['mhlw-myna', 'mhlw-shikaku', 'mhlw-faq']}>スマートフォンに追加していた機能も連動して失効するため、窓口更新後にマイナアプリで再設定します</Cite>。
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="health-insurance">
+      <h2 id="health-insurance">4. マイナ保険証・資格確認書</h2>
+      <p>
+        <Cite src={['mhlw-myna', 'mhlw-shikaku', 'mhlw-kakuninsho', 'mhlw-faq']}>従来の健康保険証は2025年12月1日で有効期限が満了し、現在はマイナ保険証（対応機関ではスマートフォンも可）か、未登録の人などに申請不要・無償で交付される「資格確認書」で受診します</Cite>。<Cite src={['mhlw-faq', 'toli-kenpo']}>マイナ保険証の再登録は不要ですが、健康保険組合・共済組合・国民健康保険では保険者への届出が必要です</Cite>。<Cite src={['mhlw-shikaku', 'osaka-kokuho-name']}>国民健康保険では、資格確認書や限度額適用認定証などを持って市区町村の窓口で手続きします（大阪市は、結婚・離婚で姓が変わった場合に14日以内の届出を案内しています）</Cite>。勤務先の健康保険は人事・労務へ連絡します（協会けんぽは次の「年金」を参照）。<Cite src="mhlw-faq">反映後はマイナポータルの「健康保険証」画面で確認でき、外字が「●」になる場合は保険者の再登録または標準文字への変更を申し出られます</Cite>。
+      </p>
+
+      <h3>通称名と性別表記の扱い</h3>
+      <p>
+        戸籍変更前や片方のみ変更した段階で、表面の<a href="/glossary/deadname/">旧名</a>や性別表記を避けたいときは保険者へ申し出られます（<a href="/everyday/">日常の場面</a>も参照）。<Cite src={['mhlw-seibetsu', 'mhlw-tsusho', 'osaka-kokuho', 'kyokai-ippan', 'kyokai-senpo']}>厚生労働省通知により、資格確認書や限度額適用認定証などの表面を通称名・性別欄「裏面参照」とし、裏面に戸籍名・性別を記載する運用があります（性別欄のない「資格情報のお知らせ」も通称名にできる自治体があります）</Cite>。<Cite src={['osaka-asahi-myna', 'mhlw-kakuninsho', 'mhlw-faq']}>マイナンバーカード表面には戸籍名・性別が印字されるため、保険者に利用登録解除を申請して資格確認書を受ける方法もあります</Cite>。<Cite src={['kyokai-ippan', 'kyokai-senpo']}>協会けんぽでは申出書でオンライン資格確認の表示名・性別も変更できます</Cite>。<Cite src={['mhlw-tsusho', 'osaka-kokuho', 'kyokai-ippan', 'kyokai-senpo']}>申出には医師の<a href="/glossary/diagnosis-certificate/">診断書</a>、通称名の日常使用がわかる郵便物等、本人確認書類を出します（性別のみ裏面記載なら診断書不要の保険者や、事業主を通さず協会けんぽ支部へ直接出せる運用もあります）。承認後も通知書等の郵便物は戸籍名で届き、更新や記号・番号変更時の再申出要否も確認してください</Cite>。
+      </p>
+    </section>
+
+    <section aria-labelledby="pension">
+      <h2 id="pension">5. 年金</h2>
+      <p>
+        <Cite src={['nenkin-marriage', 'osaka-nenkin']}>年金記録にマイナンバーが収録されていれば、国民年金・厚生年金・協会けんぽとも氏名変更届は原則不要です</Cite>。<Cite src="nenkin-myna">収録状況はマイナポータルの「年金」画面で基礎年金番号が出るか、ねんきんネット・ねんきんダイヤルで確認できます</Cite>。<Cite src="nenkin-marriage">未収録時は、厚生年金は勤務先経由、国民年金第1号は市区町村窓口で届け出ます</Cite>。
+      </p>
+    </section>
+
+    <section aria-labelledby="drivers-license">
+      <h2 id="drivers-license">6. 運転免許証・マイナ免許証</h2>
+      <p>
+        <Cite src={['kumamoto-police', 'okayama-police', 'okayama-police-fee', 'npa-manual']}>氏名や本籍（新戸籍による変更を含む）が変わったときは、住所地の運転免許センター・更新センター・警察署で記載事項変更届（無料、一部窓口は取扱外）を出します</Cite>。
+      </p>
+      <table tabindex="0" aria-label="運転免許証の保有形態別の変更手続き">
+        <thead>
+          <tr>
+            <th scope="col">保有形態</th>
+            <th scope="col">手続きと必要書類</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">従来の免許証のみ</th>
+            <td>
+              <Cite src={['kumamoto-police', 'okayama-police']}>免許証と、本籍記載・マイナンバーなしの住民票原本（6か月以内・返却なし）を警察窓口へ持参します。氏名だけの変更なら、更新後のマイナンバーカードの提示でも手続きできます</Cite>。<Cite src={['okayama-police', 'okayama-reissue', 'okayama-police-fee']}>表面書換えの再交付や切替も有料で選べます（岡山県警察の例：従来2,600円、マイナのみ1,500円、2枚持ち2,700円。持参写真可、センター等は即日交付）</Cite>。
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">2枚持ち</th>
+            <td>
+              <Cite src={['kumamoto-police', 'okayama-police']}>市区町村でマイナンバーカードを更新してから両カードを警察窓口へ持参します（本籍変更時は上記住民票も必要）</Cite>。
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">マイナ免許証のみ</th>
+            <td>
+              <Cite src={['okayama-police', 'npa-manual']}>事前にマイナポータル連携とワンストップ手続（氏名同意）を済ませていれば、住民票変更と署名用電子証明書発行で自動更新され警察窓口は不要です</Cite>。<Cite src={['moj-renkei', 'npa-manual', 'mofa-top']}>本籍のオンライン変更はマイナポータルの稼働状況を確認します</Cite>。
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="passport">
+      <h2 id="passport">7. パスポート</h2>
+      <p>
+        <Cite src={['mofa-online', 'mofa-paper']}>有効な旅券の氏名・性別・本籍都道府県が変わった場合は作り直しになり、10年旅券（18歳未満は5年）か18歳以上の「残存有効期間同一旅券」を選べます</Cite>。<Cite src={['mofa-fee-page', 'mofa-fee-pdf']}>2026年7月改定後の手数料は次のとおりで、国内交付まで通常2週間程度（土日祝除く）かかります</Cite>。
+      </p>
+      <table tabindex="0" aria-label="パスポート発給手数料">
+        <thead>
+          <tr>
+            <th scope="col">旅券の種類</th>
+            <th scope="col">オンライン申請</th>
+            <th scope="col">窓口（書面）申請</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">10年旅券（18歳以上）</th>
+            <td><Cite src="mofa-fee-pdf">8,900円</Cite></td>
+            <td><Cite src="mofa-fee-pdf">9,300円</Cite></td>
+          </tr>
+          <tr>
+            <th scope="row">残存有効期間同一旅券（18歳以上）</th>
+            <td><Cite src="mofa-fee-pdf">5,400円</Cite></td>
+            <td><Cite src="mofa-fee-pdf">5,800円</Cite></td>
+          </tr>
+          <tr>
+            <th scope="row">5年旅券（18歳未満）</th>
+            <td><Cite src="mofa-fee-pdf">4,400円</Cite></td>
+            <td><Cite src="mofa-fee-pdf">4,800円</Cite></td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        <Cite src="mofa-paper">書面申請は申請書、6か月以内の戸籍謄本原本1通、規格写真（45×35mm）1枚、現パスポート（住民登録地外申請等は住民票1通も）を窓口へ出します</Cite>。<Cite src={['mofa-online', 'mofa-top']}>再発行した署名用電子証明書とマイナアプリを使うオンライン申請では紙の戸籍謄本を省略できます（マイナポータル停止中は窓口申請）</Cite>。
+      </p>
+    </section>
+
+    <section aria-labelledby="bank">
+      <h2 id="bank">8. 銀行口座・引き落とし</h2>
+      <p>
+        <Cite src={['zenginkyo', 'mizuho']}>身分証の更新後に手続きします。口座名義と契約名義がずれると公共料金やカードの引き落としが止まるため、引き落とし日を確認して収納企業・カード会社も並行して変更します</Cite>。
+      </p>
+      <p>
+        <Cite src="mizuho">Webで申し込める銀行もあります。みずほ銀行の「手続きWebサービス」では、スマートフォンとキャッシュカード、更新後の本人確認書類で申し込め、当日〜2営業日で完了します。新カード（一体型含む）は無料で再発行され、口座は印鑑レスに切り替わります。財形・マル優・融資・当座などは窓口手続です</Cite>。<Cite src={['zenginkyo', 'mizuho']}>窓口では全通帳・証書、キャッシュカード、届出印（改印時は新旧両方）、変更後の本人確認書類や新旧氏名の戸籍謄（抄）本を持参し（投信・マル優等はマイナンバー確認書類も）、関連するカードや信託銀行の商品に別の手続きが要るかも確認します</Cite>。
+      </p>
+    </section>
+
+    <section aria-labelledby="mobile">
+      <h2 id="mobile">9. 携帯電話</h2>
+      <p>
+        <Cite src={['docomo-owner', 'docomo-rename', 'au-name', 'softbank-overview']}>契約者本人の名前変更は譲渡の「名義変更」とは別の「改名・改称」扱いで、ドコモ・au・ソフトバンクでは事務手数料が無料です</Cite>。
+      </p>
+      <table tabindex="0" aria-label="携帯電話会社の改名手続き">
+        <thead>
+          <tr>
+            <th scope="col">キャリア</th>
+            <th scope="col">改名の窓口</th>
+            <th scope="col">主な必要書類</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">NTTドコモ</th>
+            <td><Cite src="docomo-rename">オンライン、電話（151等）、店頭（ahamoはオンラインのみ。光は電話・店頭、dポイント情報は店頭）</Cite></td>
+            <td><Cite src="docomo-rename">新旧氏名がわかる本人確認書類、3か月以内の戸籍謄（抄）本（店頭は本人確認書類も）、またはマイナンバーなしの住民票</Cite></td>
+          </tr>
+          <tr>
+            <th scope="row">au</th>
+            <td><Cite src="au-name">店頭または郵送（改名はWeb対象外）</Cite></td>
+            <td><Cite src="au-name">印鑑（新旧可）、端末本体、新旧氏名の本人確認書類（または3か月以内の戸籍謄抄本・住民票＋本人確認書類）</Cite></td>
+          </tr>
+          <tr>
+            <th scope="row">ソフトバンク</th>
+            <td><Cite src="softbank-overview">ショップ店頭</Cite></td>
+            <td><Cite src="softbank-name">本人確認書類（経緯不明時は3か月以内でマイナンバーなしの住民票や戸籍謄抄本も）、印鑑またはサイン、支払変更時は新カード等</Cite></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="school-work">
+      <h2 id="school-work">10. 学校・職場</h2>
+      <p>
+        在学中は教務・学生窓口や担任へ連絡し、学籍簿・指導要録・学生証・学内システム・健診記録を更新します（<a href="/school/">学校でのこと</a>、<a href="/guidelines/">SOGIガイドライン</a>も参照）。<Cite src="kobe-u">通称名使用の許可を受けていた場合は規定に沿って戸籍名へ切り替えます</Cite>。<Cite src={['jasso', 'jasso-koza']}>日本学生支援機構（JASSO）の奨学金は、在学中・予約採用は学校窓口へ、返還中の改名はWeb非対応のため口座名義変更後に変更届と新旧氏名の公的証明を郵送し（反映まで最長1か月）、リレー口座も変更します</Cite>。<Cite src={['mext-2016-pdf', 'kobe-u']}>卒業後の卒業・成績証明書も、戸籍確認のうえ新氏名・性別での発行を母校へ相談できます</Cite>。
+      </p>
+      <p>
+        職場では人事・労務へ連絡し、給与口座や税務・社会保険を更新します。<Cite src="tokyo-hellowork">雇用保険の氏名変更届は2020年1月に廃止されており、個人番号登録や転勤、育児・介護休業給付申請などの機会に事業主が新氏名を記載します</Cite>。<Cite src="mhlw-cases">厚生労働省の事例集は、職務上知った性的指向・性自認を本人の同意なく他の人事担当者や配属先等へ伝えることも<a href="/glossary/force-outing/">アウティング</a>にあたるとしています</Cite>。書類の担当範囲と周囲への説明の有無を最初に確認しておきます（<a href="/work/">働くこと・職場でのこと</a>、<a href="/coming-out/">カミングアウト入門</a>も参照）。
+      </p>
+    </section>
+
+    <section aria-labelledby="licenses">
+      <h2 id="licenses">11. 国家資格・免許</h2>
+      <ul class="assure-list assure-list-plain">
+        <li>
+          <strong>医療系国家資格（医師・歯科医師・保健師・助産師・看護師・診療放射線技師・理学療法士・作業療法士・視能訓練士・臨床検査技師など）：</strong><Cite src={['laws-ishi-shikorei', 'laws-kango-shikorei', 'osaka-ishi', 'osaka-kango']}>氏名・性別・本籍都道府県などが変わったら、30日以内に住所地の保健所（就業中の保健師・助産師・看護師は就業地の保健所）へ「籍（名簿）訂正・書換え交付申請」を出します（経過時は遅延理由書）。1資格ごとに申請書、6か月以内の戸籍抄（謄）本原本1通、現免許証原本、収入印紙1,000円分が必要です</Cite>。新しい免許証が届くまでの期間とその間の証明方法は、申請先の保健所に確認してください。<Cite src="mhlw-license-online">医師・歯科医師・保健師・助産師・看護師は、マイナポータルで初期設定を申請すると「デジタル資格者証」を表示できます（単体では本人確認に使えません）</Cite>。
+        </li>
+        <li>
+          <strong>社会福祉士・介護福祉士・精神保健福祉士：</strong><Cite src={['sssc', 'sssc-detail']}>変更届出書、戸籍抄本原本1通、現登録証原本、手数料1,200円の払込受領証原本を簡易書留で社会福祉振興・試験センターへ郵送します（約1か月半で発送。同一都道府県内の本籍変更は不要）</Cite>。
+        </li>
+      </ul>
+      <p>
+        保有資格の期限と戸籍証明書の必要通数を先に確認し、迷う点は所管窓口や弁護士・当事者団体などの<a href="/support/">相談先</a>へ相談してください。
+      </p>
+    </section>
+
+    <nav class="word-chips entry-related" aria-label="関連ページ">
+      <a class="word-chip" href="/legal-change/">戸籍と名前の変更</a>
+      <a class="word-chip" href="/cost/">お金のこと・費用の全体像</a>
+      <a class="word-chip" href="/everyday/">日常の場面</a>
+      <a class="word-chip" href="/work/">働くこと・職場でのこと</a>
+      <a class="word-chip" href="/school/">学校でのこと</a>
+      <a class="word-chip" href="/support/">相談先</a>
+    </nav>
+    <References route="/after-change/" />
+  </article>
+</BaseLayout>
+
+<style>
+  /* keep row headings from collapsing to one character per line on phones */
+  tbody th {
+    min-inline-size: 6.5em;
+  }
+</style>

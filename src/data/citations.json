@@ -358,6 +358,400 @@
       "id": "harima-koseki-yearly"
     }
   ],
+  "/after-change/": [
+    {
+      "title": "医師・歯科医師",
+      "url": "https://www.city.osaka.lg.jp/kenko/page/0000312581.html",
+      "publisher": "大阪市",
+      "lang": "ja",
+      "id": "osaka-ishi"
+    },
+    {
+      "title": "保健師・助産師・看護師・診療放射線技師・理学療法士・作業療法士・視能訓練士・臨床検査技師",
+      "url": "https://www.city.osaka.lg.jp/kenko/page/0000312582.html",
+      "publisher": "大阪市",
+      "lang": "ja",
+      "id": "osaka-kango"
+    },
+    {
+      "title": "名の変更届",
+      "url": "https://www.city.osaka.lg.jp/shimin/page/0000369894.html",
+      "publisher": "大阪市",
+      "lang": "ja",
+      "id": "osaka-name"
+    },
+    {
+      "title": "名の変更許可（家事事件の手続案内）",
+      "url": "https://www.courts.go.jp/saiban/syurui/syurui_kazi/kazi_06_20/index.html",
+      "publisher": "裁判所（最高裁判所）",
+      "lang": "ja",
+      "id": "courts-2"
+    },
+    {
+      "title": "取組について（戸籍への氏名の振り仮名記載）",
+      "url": "https://www.moj.go.jp/MINJI/furigana/index.html",
+      "publisher": "法務省",
+      "lang": "ja",
+      "id": "moj-furigana"
+    },
+    {
+      "title": "性同一性障害者の性別の取扱いの変更の審判を申し立てる方へ",
+      "url": "https://www.courts.go.jp/nagoya-f/vc-files/nagoya-f/file/syouteim-s12qa.H290818.pdf",
+      "publisher": "名古屋家庭裁判所",
+      "lang": "ja",
+      "id": "nagoya-fc"
+    },
+    {
+      "title": "大阪市外の他市区町村の戸籍証明書の交付請求（戸籍証明書等の広域交付）",
+      "url": "https://www.city.osaka.lg.jp/shimin/page/0000620833.html",
+      "publisher": "大阪市",
+      "lang": "ja",
+      "id": "osaka-koseki"
+    },
+    {
+      "title": "戸籍情報連携システムに関するお知らせ",
+      "url": "https://www.moj.go.jp/MINJI/kosekirenkei.html",
+      "publisher": "法務省民事局",
+      "lang": "ja",
+      "id": "moj-renkei"
+    },
+    {
+      "title": "国民健康保険被保険者証の性別表記について(回答)",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb8714&dataType=1&pageNo=1",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-seibetsu"
+    },
+    {
+      "title": "住民票の写しの交付請求（除票含む）",
+      "url": "https://www.city.osaka.lg.jp/shimin/page/0000369790.html",
+      "publisher": "大阪市",
+      "lang": "ja",
+      "id": "osaka-juminhyo"
+    },
+    {
+      "title": "免許証記載事項変更手続の案内",
+      "url": "https://www.pref.kumamoto.jp/site/police/8711.html",
+      "publisher": "熊本県警察",
+      "lang": "ja",
+      "id": "kumamoto-police"
+    },
+    {
+      "title": "記載事項の変更届について",
+      "url": "https://www.pref.okayama.jp/page/942668.html",
+      "publisher": "岡山県警察",
+      "lang": "ja",
+      "id": "okayama-police"
+    },
+    {
+      "title": "個人番号カード（マイナンバーカード）よくある質問",
+      "url": "https://www.city.osaka.lg.jp/asahi/page/0000495269.html",
+      "publisher": "大阪市旭区",
+      "lang": "ja",
+      "id": "osaka-asahi-myna"
+    },
+    {
+      "title": "マイナンバーカード券面記載事項変更（住所・氏名等が変わった方）",
+      "url": "https://www.city.bunkyo.lg.jp/tetsuzuki/koseki/mynumberseido/mynumbercard/mynumbercard-henko.html",
+      "publisher": "文京区",
+      "lang": "ja",
+      "id": "bunkyo-myna"
+    },
+    {
+      "title": "マイナンバーカードの住所や氏名等の変更について",
+      "url": "https://www.city.osaka.lg.jp/hirano/page/0000682369.html",
+      "publisher": "大阪市平野区",
+      "lang": "ja",
+      "id": "osaka-hirano-myna"
+    },
+    {
+      "title": "電子証明書の有効期間と失効",
+      "url": "https://www.jpki.go.jp/procedure/period.html",
+      "publisher": "地方公共団体情報システム機構 公的個人認証サービスポータルサイト",
+      "lang": "ja",
+      "id": "jpki-period"
+    },
+    {
+      "title": "マイナンバーカードの健康保険証利用についてよくある質問",
+      "url": "https://www.mhlw.go.jp/stf/newpage_40406.html",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-faq"
+    },
+    {
+      "title": "マイナンバーカードの健康保険証利用（マイナ保険証）について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_08277.html",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-myna"
+    },
+    {
+      "title": "資格確認方法について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_50657.html",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-shikaku"
+    },
+    {
+      "title": "資格確認書について（マイナ保険証を使わない場合の受診方法）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_45470.html",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-kakuninsho"
+    },
+    {
+      "title": "氏名に変更があったとき",
+      "url": "https://toli-kenpo.or.jp/consultation/name-address-change.php",
+      "publisher": "東リ健康保険組合",
+      "lang": "ja",
+      "id": "toli-kenpo"
+    },
+    {
+      "title": "結婚・離婚に伴う国民健康保険の手続き",
+      "url": "https://www.city.osaka.lg.jp/fukushi/page/0000369733.html",
+      "publisher": "大阪市",
+      "lang": "ja",
+      "id": "osaka-kokuho-name"
+    },
+    {
+      "title": "被保険者証の氏名表記について",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc2914&dataType=1&pageNo=1",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-tsusho"
+    },
+    {
+      "title": "国民健康保険資格確認書等の氏名及び性別表記について",
+      "url": "https://www.city.osaka.lg.jp/fukushi/page/0000414302.html",
+      "publisher": "大阪市",
+      "lang": "ja",
+      "id": "osaka-kokuho"
+    },
+    {
+      "title": "通称名記載及び旧姓併記の取扱い",
+      "url": "https://www.kyoukaikenpo.or.jp/application_form/regrant/003/index.html",
+      "publisher": "全国健康保険協会",
+      "lang": "ja",
+      "id": "kyokai-ippan"
+    },
+    {
+      "title": "性同一性障害を有する方の性別・通称名の取扱い",
+      "url": "https://www.kyoukaikenpo.or.jp/senpo/application_form/010/index.html",
+      "publisher": "全国健康保険協会（船員保険部）",
+      "lang": "ja",
+      "id": "kyokai-senpo"
+    },
+    {
+      "title": "結婚して氏名や住所が変わったとき、年金に関して何か手続きが必要ですか。",
+      "url": "https://www.nenkin.go.jp/section/faq/seidozenpan/kisoban/henkotodoke/20140807.html",
+      "publisher": "日本年金機構",
+      "lang": "ja",
+      "id": "nenkin-marriage"
+    },
+    {
+      "title": "結婚・離婚に伴う国民年金の手続き",
+      "url": "https://www.city.osaka.lg.jp/fukushi/page/0000369529.html",
+      "publisher": "大阪市",
+      "lang": "ja",
+      "id": "osaka-nenkin"
+    },
+    {
+      "title": "自分のマイナンバーが年金記録に収録されているか（基礎年金番号と結びついているか）どうかは、どうすれば確認できますか。",
+      "url": "https://www.nenkin.go.jp/section/faq/seidozenpan/mynumber/2016122806.html",
+      "publisher": "日本年金機構",
+      "lang": "ja",
+      "id": "nenkin-myna"
+    },
+    {
+      "title": "運転免許関係の手数料について",
+      "url": "https://www.pref.okayama.jp/page/950602.html",
+      "publisher": "岡山県警察",
+      "lang": "ja",
+      "id": "okayama-police-fee"
+    },
+    {
+      "title": "マイナポータル 運転免許関連サービスマニュアル",
+      "url": "https://www.npa.go.jp/bureau/traffic/mynaportalmanual2025.pdf",
+      "publisher": "警察庁",
+      "lang": "ja",
+      "id": "npa-manual"
+    },
+    {
+      "title": "免許証等の再交付・再記録手続について",
+      "url": "https://www.pref.okayama.jp/page/942581.html",
+      "publisher": "岡山県警察",
+      "lang": "ja",
+      "id": "okayama-reissue"
+    },
+    {
+      "title": "海外渡航・滞在 パスポート（旅券）",
+      "url": "https://www.mofa.go.jp/mofaj/toko/passport/index.html",
+      "publisher": "外務省",
+      "lang": "ja",
+      "id": "mofa-top"
+    },
+    {
+      "title": "パスポート（旅券） 国内からオンライン申請する",
+      "url": "https://www.mofa.go.jp/mofaj/toko/passport/page22_004036.html",
+      "publisher": "外務省",
+      "lang": "ja",
+      "id": "mofa-online"
+    },
+    {
+      "title": "日本国内及び国外でパスポートに関する申請手続きに通常必要な書類",
+      "url": "https://www.mofa.go.jp/mofaj/toko/passport/pass_5.html",
+      "publisher": "外務省",
+      "lang": "ja",
+      "id": "mofa-paper"
+    },
+    {
+      "title": "旅券手数料改定 関連情報",
+      "url": "https://www.mofa.go.jp/mofaj/ca/pss/pagew_000001_02493.html",
+      "publisher": "外務省",
+      "lang": "ja",
+      "id": "mofa-fee-page"
+    },
+    {
+      "title": "旅券手数料の改定",
+      "url": "https://www.mofa.go.jp/mofaj/files/100976346.pdf",
+      "publisher": "外務省",
+      "lang": "ja",
+      "id": "mofa-fee-pdf"
+    },
+    {
+      "title": "結婚に関する口座の手続き",
+      "url": "https://www.zenginkyo.or.jp/article/tag-f/7544/",
+      "publisher": "一般社団法人全国銀行協会",
+      "lang": "ja",
+      "id": "zenginkyo"
+    },
+    {
+      "title": "氏名・印鑑の変更",
+      "url": "https://www.mizuhobank.co.jp/tetsuduki/shimei_henko/index.html",
+      "publisher": "みずほ銀行",
+      "lang": "ja",
+      "id": "mizuho"
+    },
+    {
+      "title": "名義変更",
+      "url": "https://www.docomo.ne.jp/support/change_owner/",
+      "publisher": "NTTドコモ",
+      "lang": "ja",
+      "id": "docomo-owner"
+    },
+    {
+      "title": "氏名・会社名の改称",
+      "url": "https://www.docomo.ne.jp/support/rename/",
+      "publisher": "NTTドコモ",
+      "lang": "ja",
+      "id": "docomo-rename"
+    },
+    {
+      "title": "お手続きによってお申し込み方法が異なります（改姓・改名・改称）",
+      "url": "https://www.au.com/support/service/mobile/procedure/contract/name-change/",
+      "publisher": "KDDI（au）",
+      "lang": "ja",
+      "id": "au-name"
+    },
+    {
+      "title": "【名義変更】契約者氏名を変更することはできますか？（譲渡／改姓／改名／承継）",
+      "url": "https://www.softbank.jp/support/faq/view/10050",
+      "publisher": "ソフトバンク",
+      "lang": "ja",
+      "id": "softbank-overview"
+    },
+    {
+      "title": "結婚などで姓（名字）が変わった場合の手続き方法を教えてください。",
+      "url": "https://www.softbank.jp/support/faq/view/10054",
+      "publisher": "ソフトバンク",
+      "lang": "ja",
+      "id": "softbank-name"
+    },
+    {
+      "title": "神戸大学における多様な性・ジェンダーに関する基本方針とガイドライン",
+      "url": "https://www.kobe-u.ac.jp/sites/default/files/doc-page/2024-05/2024_05_14_01.pdf",
+      "publisher": "神戸大学",
+      "lang": "ja",
+      "id": "kobe-u"
+    },
+    {
+      "title": "住所変更の手続きを忘れずにお願いします。（住所・氏名・電話番号・勤務先等の変更）",
+      "url": "https://www.jasso.go.jp/shogakukin/henkan/todokede/jushoshimei.html",
+      "publisher": "独立行政法人日本学生支援機構",
+      "lang": "ja",
+      "id": "jasso"
+    },
+    {
+      "title": "改氏名に伴う振替口座（リレー口座）の変更手続",
+      "url": "https://www.jasso.go.jp/faq/shogakukin/henkan/koza/1190574_2714.html",
+      "publisher": "独立行政法人日本学生支援機構",
+      "lang": "ja",
+      "id": "jasso-koza"
+    },
+    {
+      "title": "性同一性障害や性的指向・性自認に係る、児童生徒に対するきめ細かな対応等の実施について（教職員向け）",
+      "url": "https://www.mext.go.jp/b_menu/houdou/28/04/__icsFiles/afieldfile/2016/04/01/1369211_01.pdf",
+      "publisher": "文部科学省",
+      "lang": "ja",
+      "id": "mext-2016-pdf"
+    },
+    {
+      "title": "雇用保険事務手続きの手引き（令和8年8月）",
+      "url": "https://jsite.mhlw.go.jp/tokyo-roudoukyoku/content/contents/002758632.pdf",
+      "publisher": "厚生労働省・東京労働局",
+      "lang": "ja",
+      "id": "tokyo-hellowork"
+    },
+    {
+      "title": "多様な人材が活躍できる職場環境に関する企業の事例集 ～性的マイノリティに関する取組事例～",
+      "url": "https://www.mhlw.go.jp/content/000630004.pdf",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-cases"
+    },
+    {
+      "title": "免許申請にかかる留意事項について（医師・歯科医師・保健師・助産師・看護師）",
+      "url": "https://www.mhlw.go.jp/content/001762831.pdf",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-license-notes"
+    },
+    {
+      "title": "健康・医療オンライン申請案内",
+      "url": "https://www.mhlw.go.jp/stf/newpage_76419.html",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-license-online"
+    },
+    {
+      "title": "登録事項（氏名・本籍の都道府県）の変更手続き",
+      "url": "https://www.sssc.or.jp/touroku/henkou.html",
+      "publisher": "公益財団法人社会福祉振興・試験センター",
+      "lang": "ja",
+      "id": "sssc"
+    },
+    {
+      "title": "登録事項（氏名・本籍の都道府県）の変更手続き（提出書類一覧）",
+      "url": "https://www.sssc.or.jp/touroku/chart/chart_1200_a.html",
+      "publisher": "公益財団法人社会福祉振興・試験センター",
+      "lang": "ja",
+      "id": "sssc-detail"
+    },
+    {
+      "title": "医師法施行令（昭和28年政令第382号）",
+      "url": "https://laws.e-gov.go.jp/law/328CO0000000382/",
+      "publisher": "デジタル庁 e-Gov法令検索",
+      "lang": "ja",
+      "id": "laws-ishi-shikorei"
+    },
+    {
+      "title": "保健師助産師看護師法施行令（昭和28年政令第386号）",
+      "url": "https://laws.e-gov.go.jp/law/328CO0000000386/",
+      "publisher": "デジタル庁 e-Gov法令検索",
+      "lang": "ja",
+      "id": "laws-kango-shikorei"
+    }
+  ],
   "/safety/": [
     {
       "title": "Gender incongruence and transgender health in the ICD",
