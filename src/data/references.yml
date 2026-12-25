@@ -882,3 +882,249 @@ harima-koseki-yearly:
   title: 年別戸籍診断書数（2005〜2026年）
   type: web
   url: https://annojo.hatenablog.com/entry/2026/12/24/020416
+minamic-ftom:
+  lang: ja
+  publisher: 南クリニック
+  title: F to M 乳房切除術
+  type: web
+  url: https://minamic.com/ftom/
+yamanashi-prs-gid:
+  lang: ja
+  publisher: 山梨大学医学部形成外科
+  title: 性別不合（GI）、性同一性障害（GID）の外科治療
+  type: web
+  url: https://www.med.yamanashi.ac.jp/medicine/plasticsurg/gid.html
+pmc-double-incision-mastectomy:
+  lang: en
+  publisher: Plastic and Reconstructive Surgery – Global Open (PMC)
+  title: Double Incision Mastectomy with Nipple-Areolar Complex Graft
+  type: article
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11623817/
+jspn-5:
+  lang: ja
+  publisher: 日本精神神経学会・日本GI（性別不合）学会
+  title: 性別不合に関する診断と治療のガイドライン（第5版）
+  type: web
+  url: https://www.jspn.or.jp/uploads/uploads/files/activity/gid_guideline_no5.pdf
+mcclinic-risk:
+  lang: ja
+  publisher: 自由が丘MCクリニック
+  title: 胸オペにリスクはあるのか？
+  type: web
+  url: https://www.gid-mcclinic.com/mune-ope/risk/
+mcclinic-method:
+  lang: ja
+  publisher: 自由が丘MCクリニック
+  title: FTMのための乳房（乳腺）切除の方法
+  type: web
+  url: https://www.gid-mcclinic.com/mune-ope/method/
+pmc-monstrey-ftm-srs:
+  lang: en
+  publisher: Monstrey SJ, Ceulemans P, Hoebeke P / Seminars in Plastic Surgery (PMC)
+  title: Sex Reassignment Surgery in the Female-to-Male Transsexual
+  type: article
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3312187/
+mcclinic-overview:
+  lang: ja
+  publisher: 自由が丘MCクリニック
+  title: FTM胸オペをお考えの方へ GID学会認定医が胸オペの全てを解説
+  type: web
+  url: https://www.gid-mcclinic.com/mune-ope/
+mcclinic-breast-small:
+  lang: ja
+  publisher: 自由が丘MCクリニック
+  title: 胸オペでいうU字切開ってなに？
+  type: web
+  url: https://www.gid-mcclinic.com/breast-small/
+mcclinic-ptosis-severe:
+  lang: ja
+  publisher: 自由が丘MCクリニック
+  title: 胸の下垂が重度のひとの胸オペ方法の説明
+  type: web
+  url: https://www.gid-mcclinic.com/breast-ptosis-severe/
+gyotoku-gender-center:
+  lang: ja
+  publisher: 行徳総合病院
+  title: 行徳ジェンダーセンター
+  type: web
+  url: https://gyo-toku.jp/med-dept/gi.html
+theclinic-ftm:
+  lang: ja
+  publisher: THE CLINIC
+  title: FTMの胸オペ・ボディデザイン
+  type: web
+  url: https://www.theclinic.jp/contents/ftm/
+mcclinic-complications:
+  lang: ja
+  publisher: 自由が丘MCクリニック
+  title: 術後に起こりうる合併症
+  type: web
+  url: https://www.gid-mcclinic.com/muneope-gapaisyou/
+mcclinic-paper4:
+  lang: ja
+  publisher: 自由が丘MCクリニック
+  title: 手術方法による合併症の違い
+  type: web
+  url: https://www.gid-mcclinic.com/mune-ope/method/paper4/
+mcclinic-clinic:
+  lang: ja
+  publisher: 自由が丘MCクリニック
+  title: 自由が丘MCクリニックの胸オペ
+  type: web
+  url: https://www.gid-mcclinic.com/mune-ope/clinic/
+kyorin-prs-gid:
+  lang: ja
+  publisher: 杏林大学医学部形成外科
+  title: 性同一性障害の外科治療について
+  type: web
+  url: https://www.kyorin-prs.com/gid.html
+mcclinic-process:
+  lang: ja
+  publisher: 自由が丘MCクリニック
+  title: 胸オペするまでの流れ
+  type: web
+  url: https://www.gid-mcclinic.com/mune-ope/process/
+nagumo-gidcenter-price:
+  lang: ja
+  publisher: ナグモクリニックGID外来
+  title: 料金のご案内（2026年12月更新）
+  type: web
+  url: https://www.gidcenter.com/price.html
+nagumo-price:
+  lang: ja
+  publisher: ナグモクリニック
+  title: 料金一覧（東京院・2024年5月更新）
+  type: web
+  url: https://www.nagumo.or.jp/tokyo/price
+mcclinic-question:
+  lang: ja
+  publisher: 自由が丘MCクリニック
+  title: 胸オペに関してのQ&A
+  type: web
+  url: https://www.gid-mcclinic.com/opemethod/question/
+mhlw-shinryo-k475:
+  lang: ja
+  publisher: 厚生労働省
+  title: 診療報酬の算定方法の一部を改正する件（別表第1 医科点数表 第10部 手術）
+  type: web
+  url: https://www.mhlw.go.jp/file/06-Seisakujouhou-12400000-Hokenkyoku/0000196297.pdf
+mhlw-shisetsu-kijun-2018:
+  lang: ja
+  publisher: 厚生労働省
+  title: 特掲診療料の施設基準等の一部を改正する件（平成30年厚生労働省告示第45号）
+  type: web
+  url: https://www.mhlw.go.jp/file/06-Seisakujouhou-12400000-Hokenkyoku/0000196317.pdf
+mhlw-chuikyo-2018:
+  lang: ja
+  publisher: 厚生労働省
+  title: 個別改定項目について（中央社会保険医療協議会 総会 平成30年2月7日 総－1）
+  type: web
+  url: https://www.mhlw.go.jp/file/05-Shingikai-12404000-Hokenkyoku-Iryouka/0000193708.pdf
+tohoku-gender-center:
+  lang: ja
+  publisher: 東北大学病院ジェンダー医療センター
+  title: ジェンダー医療センター
+  type: web
+  url: https://www.hosp.tohoku.ac.jp/departments/d3339/
+mhlw-gigi-2018-03-30:
+  lang: ja
+  publisher: 厚生労働省保険局医療課
+  title: 疑義解釈資料の送付について（その１）（平成30年3月30日事務連絡）
+  type: web
+  url: https://www.mhlw.go.jp/file/06-Seisakujouhou-12400000-Hokenkyoku/0000202132.pdf
+nagoya-urology-gid:
+  lang: ja
+  publisher: 名古屋大学医学部附属病院泌尿器科
+  title: 性同一性障害
+  type: web
+  url: https://urology-nagoya-u.jp/treatment/disease/gid.php
+kyoukaikenpo-kougaku:
+  lang: ja
+  publisher: 全国健康保険協会（協会けんぽ）
+  title: 高額な医療費を支払ったとき（高額療養費）
+  type: web
+  url: https://www.kyoukaikenpo.or.jp/g3/sb3030/r150/
+mcclinic-tax:
+  lang: ja
+  publisher: 自由が丘MCクリニック
+  title: 手術したら医療費控除の手続きを
+  type: web
+  url: https://www.gid-mcclinic.com/mune-ope/tax/
+nta-1120:
+  lang: ja
+  publisher: 国税庁
+  title: No.1120 医療費を支払ったとき（医療費控除）
+  type: web
+  url: https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm
+mcclinic-after-question:
+  lang: ja
+  publisher: 自由が丘MCクリニック
+  title: 胸オペ術後の経過を知りたい
+  type: web
+  url: https://www.gid-mcclinic.com/after-muneope-question/
+mcclinic-deep-faq:
+  lang: ja
+  publisher: 自由が丘MCクリニック
+  title: より深く掘り下げた胸オペの疑問
+  type: web
+  url: https://www.gid-mcclinic.com/opemethod/mune-ope/
+kyoukaikenpo-shoubyou:
+  lang: ja
+  publisher: 全国健康保険協会（協会けんぽ）
+  title: 病気やケガで会社を休んだとき（傷病手当金）
+  type: web
+  url: https://www.kyoukaikenpo.or.jp/g3/sb3040/r139/
+mcclinic-drain:
+  lang: ja
+  publisher: 自由が丘MCクリニック
+  title: 胸オペ後になぜドレーンを入れるのか？
+  type: web
+  url: https://www.gid-mcclinic.com/mune-ope/drain/
+jsprs-keloid:
+  lang: ja
+  publisher: 日本形成外科学会
+  title: ケロイド・肥厚性瘢痕
+  type: web
+  url: https://jsprs.or.jp/common/disease/scar/keloid.html
+mcclinic-aftercare:
+  lang: ja
+  publisher: 自由が丘MCクリニック
+  title: 胸オペ術後にはアフターケアが必要か？
+  type: web
+  url: https://www.gid-mcclinic.com/mune-ope/aftercare/
+nagumo-gidcenter-opway:
+  lang: ja
+  publisher: ナグモクリニックGID外来
+  title: 乳房切除術の詳細
+  type: web
+  url: https://www.gidcenter.com/sp/gid_opway.html
+mcclinic-breast-cancer:
+  lang: ja
+  publisher: 自由が丘MCクリニック
+  title: FTMも乳がんの可能性が？
+  type: web
+  url: https://www.gid-mcclinic.com/muneope-nyugan/
+jjsa-androgen-breast-cancer:
+  lang: ja
+  publisher: 日本臨床外科学会雑誌（J-STAGE）
+  title: 性同一性障害に対するアンドロゲン投与中に発生した閉経後乳癌の1例
+  type: article
+  url: https://www.jstage.jst.go.jp/article/jjsa/80/10/80_1819/_article/-char/ja/
+pointofpride-binding:
+  lang: en
+  publisher: Point of Pride
+  title: Binding
+  type: web
+  url: https://www.pointofpride.org/binding
+mcclinic-binder-relation:
+  lang: ja
+  publisher: 自由が丘MCクリニック
+  title: 胸オペとナベシャツとの関係は？
+  type: web
+  url: https://www.gid-mcclinic.com/opemethod/mune-ope/muneope-nabe-shirts/
+mcclinic-binder-side-effect:
+  lang: ja
+  publisher: 自由が丘MCクリニック
+  title: FTMが着けるナベシャツの身体への影響
+  type: web
+  url: https://www.gid-mcclinic.com/mune-ope/nabe-shirts/side-effect/

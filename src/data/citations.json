@@ -249,6 +249,330 @@
       "id": "courts"
     }
   ],
+  "/chest-surgery/": [
+    {
+      "title": "F to M 乳房切除術",
+      "url": "https://minamic.com/ftom/",
+      "publisher": "南クリニック",
+      "lang": "ja",
+      "id": "minamic-ftom"
+    },
+    {
+      "title": "性別不合（GI）、性同一性障害（GID）の外科治療",
+      "url": "https://www.med.yamanashi.ac.jp/medicine/plasticsurg/gid.html",
+      "publisher": "山梨大学医学部形成外科",
+      "lang": "ja",
+      "id": "yamanashi-prs-gid"
+    },
+    {
+      "title": "Double Incision Mastectomy with Nipple-Areolar Complex Graft",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11623817/",
+      "publisher": "Plastic and Reconstructive Surgery – Global Open (PMC)",
+      "lang": "en",
+      "id": "pmc-double-incision-mastectomy"
+    },
+    {
+      "title": "性別不合に関する診断と治療のガイドライン（第5版）",
+      "url": "https://www.jspn.or.jp/uploads/uploads/files/activity/gid_guideline_no5.pdf",
+      "publisher": "日本精神神経学会・日本GI（性別不合）学会",
+      "lang": "ja",
+      "id": "jspn-5"
+    },
+    {
+      "title": "胸オペにリスクはあるのか？",
+      "url": "https://www.gid-mcclinic.com/mune-ope/risk/",
+      "publisher": "自由が丘MCクリニック",
+      "lang": "ja",
+      "id": "mcclinic-risk"
+    },
+    {
+      "title": "FTMのための乳房（乳腺）切除の方法",
+      "url": "https://www.gid-mcclinic.com/mune-ope/method/",
+      "publisher": "自由が丘MCクリニック",
+      "lang": "ja",
+      "id": "mcclinic-method"
+    },
+    {
+      "title": "Sex Reassignment Surgery in the Female-to-Male Transsexual",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3312187/",
+      "publisher": "Monstrey SJ, Ceulemans P, Hoebeke P / Seminars in Plastic Surgery (PMC)",
+      "lang": "en",
+      "id": "pmc-monstrey-ftm-srs"
+    },
+    {
+      "title": "FTM胸オペをお考えの方へ GID学会認定医が胸オペの全てを解説",
+      "url": "https://www.gid-mcclinic.com/mune-ope/",
+      "publisher": "自由が丘MCクリニック",
+      "lang": "ja",
+      "id": "mcclinic-overview"
+    },
+    {
+      "title": "胸オペでいうU字切開ってなに？",
+      "url": "https://www.gid-mcclinic.com/breast-small/",
+      "publisher": "自由が丘MCクリニック",
+      "lang": "ja",
+      "id": "mcclinic-breast-small"
+    },
+    {
+      "title": "胸の下垂が重度のひとの胸オペ方法の説明",
+      "url": "https://www.gid-mcclinic.com/breast-ptosis-severe/",
+      "publisher": "自由が丘MCクリニック",
+      "lang": "ja",
+      "id": "mcclinic-ptosis-severe"
+    },
+    {
+      "title": "行徳ジェンダーセンター",
+      "url": "https://gyo-toku.jp/med-dept/gi.html",
+      "publisher": "行徳総合病院",
+      "lang": "ja",
+      "id": "gyotoku-gender-center"
+    },
+    {
+      "title": "FTMの胸オペ・ボディデザイン",
+      "url": "https://www.theclinic.jp/contents/ftm/",
+      "publisher": "THE CLINIC",
+      "lang": "ja",
+      "id": "theclinic-ftm"
+    },
+    {
+      "title": "術後に起こりうる合併症",
+      "url": "https://www.gid-mcclinic.com/muneope-gapaisyou/",
+      "publisher": "自由が丘MCクリニック",
+      "lang": "ja",
+      "id": "mcclinic-complications"
+    },
+    {
+      "title": "手術方法による合併症の違い",
+      "url": "https://www.gid-mcclinic.com/mune-ope/method/paper4/",
+      "publisher": "自由が丘MCクリニック",
+      "lang": "ja",
+      "id": "mcclinic-paper4"
+    },
+    {
+      "title": "自由が丘MCクリニックの胸オペ",
+      "url": "https://www.gid-mcclinic.com/mune-ope/clinic/",
+      "publisher": "自由が丘MCクリニック",
+      "lang": "ja",
+      "id": "mcclinic-clinic"
+    },
+    {
+      "title": "性同一性障害の外科治療について",
+      "url": "https://www.kyorin-prs.com/gid.html",
+      "publisher": "杏林大学医学部形成外科",
+      "lang": "ja",
+      "id": "kyorin-prs-gid"
+    },
+    {
+      "title": "胸オペするまでの流れ",
+      "url": "https://www.gid-mcclinic.com/mune-ope/process/",
+      "publisher": "自由が丘MCクリニック",
+      "lang": "ja",
+      "id": "mcclinic-process"
+    },
+    {
+      "title": "料金のご案内（2026年12月更新）",
+      "url": "https://www.gidcenter.com/price.html",
+      "publisher": "ナグモクリニックGID外来",
+      "lang": "ja",
+      "id": "nagumo-gidcenter-price"
+    },
+    {
+      "title": "料金一覧（東京院・2024年5月更新）",
+      "url": "https://www.nagumo.or.jp/tokyo/price",
+      "publisher": "ナグモクリニック",
+      "lang": "ja",
+      "id": "nagumo-price"
+    },
+    {
+      "title": "胸オペに関してのQ&A",
+      "url": "https://www.gid-mcclinic.com/opemethod/question/",
+      "publisher": "自由が丘MCクリニック",
+      "lang": "ja",
+      "id": "mcclinic-question"
+    },
+    {
+      "title": "診療報酬の算定方法の一部を改正する件（別表第1 医科点数表 第10部 手術）",
+      "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-12400000-Hokenkyoku/0000196297.pdf",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-shinryo-k475"
+    },
+    {
+      "title": "特掲診療料の施設基準等の一部を改正する件（平成30年厚生労働省告示第45号）",
+      "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-12400000-Hokenkyoku/0000196317.pdf",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-shisetsu-kijun-2018"
+    },
+    {
+      "title": "個別改定項目について（中央社会保険医療協議会 総会 平成30年2月7日 総－1）",
+      "url": "https://www.mhlw.go.jp/file/05-Shingikai-12404000-Hokenkyoku-Iryouka/0000193708.pdf",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-chuikyo-2018"
+    },
+    {
+      "title": "手術に係わる認定施設一覧（保険適用の前提となる認定施設）",
+      "url": "http://www.gi-soc.jp/ninteishisetsuichiran.html",
+      "publisher": "日本GI（性別不合）学会",
+      "lang": "ja",
+      "id": "gi-soc"
+    },
+    {
+      "title": "ジェンダー医療センター",
+      "url": "https://www.hosp.tohoku.ac.jp/departments/d3339/",
+      "publisher": "東北大学病院ジェンダー医療センター",
+      "lang": "ja",
+      "id": "tohoku-gender-center"
+    },
+    {
+      "title": "疑義解釈資料の送付について（その１）（平成30年3月30日事務連絡）",
+      "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-12400000-Hokenkyoku/0000202132.pdf",
+      "publisher": "厚生労働省保険局医療課",
+      "lang": "ja",
+      "id": "mhlw-gigi-2018-03-30"
+    },
+    {
+      "title": "性同一性障害",
+      "url": "https://urology-nagoya-u.jp/treatment/disease/gid.php",
+      "publisher": "名古屋大学医学部附属病院泌尿器科",
+      "lang": "ja",
+      "id": "nagoya-urology-gid"
+    },
+    {
+      "title": "高額療養費制度を利用される皆さまへ",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/juuyou/kougakuiryou/index.html",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-high-cost"
+    },
+    {
+      "title": "高額な医療費を支払ったとき（高額療養費）",
+      "url": "https://www.kyoukaikenpo.or.jp/g3/sb3030/r150/",
+      "publisher": "全国健康保険協会（協会けんぽ）",
+      "lang": "ja",
+      "id": "kyoukaikenpo-kougaku"
+    },
+    {
+      "title": "No.1122 医療費控除の対象となる医療費",
+      "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1122.htm",
+      "publisher": "国税庁",
+      "lang": "ja",
+      "id": "nta-medical-deduction"
+    },
+    {
+      "title": "手術したら医療費控除の手続きを",
+      "url": "https://www.gid-mcclinic.com/mune-ope/tax/",
+      "publisher": "自由が丘MCクリニック",
+      "lang": "ja",
+      "id": "mcclinic-tax"
+    },
+    {
+      "title": "No.1120 医療費を支払ったとき（医療費控除）",
+      "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm",
+      "publisher": "国税庁",
+      "lang": "ja",
+      "id": "nta-1120"
+    },
+    {
+      "title": "胸オペ術後の経過を知りたい",
+      "url": "https://www.gid-mcclinic.com/after-muneope-question/",
+      "publisher": "自由が丘MCクリニック",
+      "lang": "ja",
+      "id": "mcclinic-after-question"
+    },
+    {
+      "title": "より深く掘り下げた胸オペの疑問",
+      "url": "https://www.gid-mcclinic.com/opemethod/mune-ope/",
+      "publisher": "自由が丘MCクリニック",
+      "lang": "ja",
+      "id": "mcclinic-deep-faq"
+    },
+    {
+      "title": "病気やケガで会社を休んだとき（傷病手当金）",
+      "url": "https://www.kyoukaikenpo.or.jp/g3/sb3040/r139/",
+      "publisher": "全国健康保険協会（協会けんぽ）",
+      "lang": "ja",
+      "id": "kyoukaikenpo-shoubyou"
+    },
+    {
+      "title": "胸オペ後になぜドレーンを入れるのか？",
+      "url": "https://www.gid-mcclinic.com/mune-ope/drain/",
+      "publisher": "自由が丘MCクリニック",
+      "lang": "ja",
+      "id": "mcclinic-drain"
+    },
+    {
+      "title": "ケロイド・肥厚性瘢痕",
+      "url": "https://jsprs.or.jp/common/disease/scar/keloid.html",
+      "publisher": "日本形成外科学会",
+      "lang": "ja",
+      "id": "jsprs-keloid"
+    },
+    {
+      "title": "胸オペ術後にはアフターケアが必要か？",
+      "url": "https://www.gid-mcclinic.com/mune-ope/aftercare/",
+      "publisher": "自由が丘MCクリニック",
+      "lang": "ja",
+      "id": "mcclinic-aftercare"
+    },
+    {
+      "title": "乳房切除術の詳細",
+      "url": "https://www.gidcenter.com/sp/gid_opway.html",
+      "publisher": "ナグモクリニックGID外来",
+      "lang": "ja",
+      "id": "nagumo-gidcenter-opway"
+    },
+    {
+      "title": "FTMも乳がんの可能性が？",
+      "url": "https://www.gid-mcclinic.com/muneope-nyugan/",
+      "publisher": "自由が丘MCクリニック",
+      "lang": "ja",
+      "id": "mcclinic-breast-cancer"
+    },
+    {
+      "title": "性同一性障害に対するアンドロゲン投与中に発生した閉経後乳癌の1例",
+      "url": "https://www.jstage.jst.go.jp/article/jjsa/80/10/80_1819/_article/-char/ja/",
+      "publisher": "日本臨床外科学会雑誌（J-STAGE）",
+      "lang": "ja",
+      "id": "jjsa-androgen-breast-cancer"
+    },
+    {
+      "title": "Standards of Care for the Health of Transgender and Gender Diverse People, Version 8 (WPATH SOC-8)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9553112/",
+      "publisher": "World Professional Association for Transgender Health (WPATH) / International Journal of Transgender Health",
+      "lang": "en",
+      "id": "pmc-standards-of-care"
+    },
+    {
+      "title": "Binding",
+      "url": "https://www.pointofpride.org/binding",
+      "publisher": "Point of Pride",
+      "lang": "en",
+      "id": "pointofpride-binding"
+    },
+    {
+      "title": "Understanding the health effects of binding and tucking for gender affirmation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6798434/",
+      "publisher": "Poteat T, Malik M, Cooney E / Journal of Clinical and Translational Science (2018)",
+      "lang": "en",
+      "id": "pmc-understanding-the-health"
+    },
+    {
+      "title": "胸オペとナベシャツとの関係は？",
+      "url": "https://www.gid-mcclinic.com/opemethod/mune-ope/muneope-nabe-shirts/",
+      "publisher": "自由が丘MCクリニック",
+      "lang": "ja",
+      "id": "mcclinic-binder-relation"
+    },
+    {
+      "title": "FTMが着けるナベシャツの身体への影響",
+      "url": "https://www.gid-mcclinic.com/mune-ope/nabe-shirts/side-effect/",
+      "publisher": "自由が丘MCクリニック",
+      "lang": "ja",
+      "id": "mcclinic-binder-side-effect"
+    }
+  ],
   "/puberty-blockers/": [
     {
       "title": "Standards of Care for the Health of Transgender and Gender Diverse People, Version 8 (WPATH SOC-8)",
