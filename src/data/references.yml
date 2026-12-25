@@ -882,3 +882,171 @@ harima-koseki-yearly:
   title: 年別戸籍診断書数（2005〜2026年）
   type: web
   url: https://annojo.hatenablog.com/entry/2026/12/24/020416
+lifelink-sos-kiyaku:
+  lang: ja
+  publisher: 特定非営利活動法人自殺対策支援センターライフリンク
+  title: "#いのちSOS相談事業利用規約"
+  type: web
+  url: https://www.lifelink.or.jp/inochisos/pdf/sos_kiyaku.pdf
+sogie-tsunaniji:
+  lang: ja
+  publisher: 一般社団法人SOGIE相談・社会福祉全国協議会
+  title: つながるにじいろonライン
+  type: web
+  url: https://sogie-j.org/tsunaniji/
+mitaka-sogi:
+  lang: ja
+  publisher: 三鷹市
+  title: みたかSOGI相談（性の多様性に関する相談）
+  type: web
+  url: https://www.city.mitaka.lg.jp/c_service/094/094479.html
+yorisoi-n4:
+  lang: ja
+  publisher: 一般社団法人社会的包摂サポートセンター
+  title: よりそいホットライン（セクシュアルマイノリティ専門ライン）
+  type: web
+  url: https://www.since2011.net/yorisoi/n4/
+yorisoi-chat-sogi:
+  lang: ja
+  publisher: 一般社団法人社会的包摂サポートセンター
+  title: セクシュアルマイノリティに関する専用チャット相談窓口
+  type: web
+  url: https://form.comarigoto.jp/sexual_minority
+comarigoto:
+  lang: ja
+  publisher: 一般社団法人社会的包摂サポートセンター
+  title: 困りごと情報提供（チャット相談）
+  type: web
+  url: https://comarigoto.jp/
+yorisoi:
+  lang: ja
+  publisher: 一般社団法人社会的包摂サポートセンター
+  title: よりそいホットライン
+  type: web
+  url: https://www.since2011.net/yorisoi/
+tokyo-lgbt-line:
+  lang: ja
+  publisher: 東京都総務局人権部
+  title: Tokyo LGBT相談（専門LINE相談）
+  type: web
+  url: https://www.soumu.metro.tokyo.lg.jp/10jinken/page/lgbt_soudan2.html
+mhlw-sns:
+  lang: ja
+  publisher: 厚生労働省
+  title: まもろうよ こころ（SNS相談）
+  type: web
+  url: https://www.mhlw.go.jp/mamorouyokokoro/soudan/sns/
+kokoro-hotchat-sns:
+  lang: ja
+  publisher: 特定非営利活動法人東京メンタルヘルス・スクエア
+  title: こころのほっとチャット（無料SNS相談）
+  type: web
+  url: https://www.npo-tms.or.jp/service/sns.html
+kokoro-hotchat-web:
+  lang: ja
+  publisher: 特定非営利活動法人東京メンタルヘルス・スクエア
+  title: こころのほっとチャット（ウェブチャットのご案内）
+  type: web
+  url: https://www.npo-tms.or.jp/public/kokoro_hotchat/
+kokoro-hotchat-terms:
+  lang: ja
+  publisher: 特定非営利活動法人東京メンタルヘルス・スクエア
+  title: こころのほっとチャット利用規約
+  type: web
+  url: https://www.tsunasou.net/entrance/kokorohotchat/terms
+childline-chat:
+  lang: ja
+  publisher: 特定非営利活動法人チャイルドライン支援センター
+  title: チャイルドライン（チャットで話す）
+  type: web
+  url: https://childline.or.jp/chat
+moj-line:
+  lang: ja
+  publisher: 法務省
+  title: 法務局LINEじんけん相談
+  type: web
+  url: https://www.moj.go.jp/JINKEN/jinken03_00034.html
+moj-soudan:
+  lang: ja
+  publisher: 法務省
+  title: 人権相談
+  type: web
+  url: https://www.moj.go.jp/JINKEN/index_soudan.html
+moj-line-policy:
+  lang: ja
+  publisher: 法務省人権擁護局
+  title: 法務局LINEじんけん相談におけるLINE公式アカウントの運用指針
+  type: web
+  url: https://www.moj.go.jp/content/001477013.pdf
+lifelink-inochisos:
+  lang: ja
+  publisher: 特定非営利活動法人自殺対策支援センターライフリンク
+  title: "#いのちSOS"
+  type: web
+  url: https://www.lifelink.or.jp/inochisos/
+lifelink-4424:
+  lang: ja
+  publisher: 特定非営利活動法人自殺対策支援センターライフリンク
+  title: 電話相談・メール相談を再開しました
+  type: web
+  url: https://lifelink.or.jp/4424
+indt-talkus:
+  lang: ja
+  publisher: 社会福祉法人いのちの電話（東京いのちの電話）
+  title: 相談はこちら
+  type: web
+  url: https://www.indt.jp/talkus.php
+indt-top:
+  lang: ja
+  publisher: 社会福祉法人いのちの電話（東京いのちの電話）
+  title: 東京いのちの電話トップページ
+  type: web
+  url: https://www.indt.jp/
+inochinodenwa-net:
+  lang: ja
+  publisher: 一般社団法人日本いのちの電話連盟
+  title: 日本いのちの電話連盟インターネット相談のページ
+  type: web
+  url: https://netsoudan.inochinodenwa.org/
+moj-jinken113:
+  lang: ja
+  publisher: 法務省
+  title: インターネット人権相談受付窓口へようこそ！
+  type: web
+  url: https://www.moj.go.jp/JINKEN/jinken113.html
+jinken-go-jp:
+  lang: ja
+  publisher: 法務省
+  title: 法務省インターネット人権相談受付窓口
+  type: web
+  url: https://www.jinken.go.jp/
+yorisoi-n1:
+  lang: ja
+  publisher: 一般社団法人社会的包摂サポートセンター
+  title: よりそいホットライン（一般ライン）
+  type: web
+  url: https://www.since2011.net/yorisoi/n1/
+yorisoi-n5:
+  lang: ja
+  publisher: 一般社団法人社会的包摂サポートセンター
+  title: よりそいホットライン（自殺防止専門ライン）
+  type: web
+  url: https://www.since2011.net/yorisoi/n5/
+yorisoi-guidance-2026:
+  lang: ja
+  publisher: 一般社団法人社会的包摂サポートセンター
+  title: 2026年4月1日からガイダンスを変更しております
+  type: web
+  url: https://www.since2011.net/yorisoi-information/4885/
+childline-tel:
+  lang: ja
+  publisher: 特定非営利活動法人チャイルドライン支援センター
+  title: チャイルドライン（電話で話す）
+  type: web
+  url: https://childline.or.jp/tel
+inochinodenwa-consult:
+  lang: ja
+  publisher: 一般社団法人日本いのちの電話連盟
+  title: いのちの電話（相談案内）
+  type: web
+  url: https://inochinodenwa.org/consultation/
