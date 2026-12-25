@@ -9,6 +9,7 @@ import fs from 'node:fs';
 const NODES = {
   '/': { label: 'ホーム', group: 'start' },
   '/start/': { label: 'はじめての方へ', group: 'start' },
+  '/easy/': { label: 'やさしい日本語', group: 'start' },
   '/faq/': { label: 'よくある質問', group: 'start' },
   '/myths/': { label: 'よくある誤解', group: 'start' },
   '/basics/': { label: '基本のことば', group: 'start' },
