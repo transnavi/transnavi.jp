@@ -331,7 +331,7 @@ function replaceTextNode(node) {
 
 function addInlineWordSpacing(root) {
   const containers = root.querySelectorAll(
-    'p, li, dd, dt, blockquote, figcaption, summary, h1, h2, h3, h4, h5, h6, .page-disclaimer',
+    'p, li, dd, dt, td, th, blockquote, figcaption, summary, h1, h2, h3, h4, h5, h6, .page-disclaimer',
   );
   for (const container of containers) {
     const textNodes = [];
