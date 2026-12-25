@@ -839,6 +839,183 @@
       "id": "wpath-standards-of-care"
     }
   ],
+  "/masculinizing-hormones/": [
+    {
+      "title": "Standards of Care for the Health of Transgender and Gender Diverse People, Version 8 (WPATH SOC-8)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9553112/",
+      "publisher": "World Professional Association for Transgender Health (WPATH) / International Journal of Transgender Health",
+      "lang": "en",
+      "id": "pmc-standards-of-care"
+    },
+    {
+      "title": "Gender Dysphoria/Gender Incongruence",
+      "url": "https://www.endocrine.org/clinical-practice-guidelines/gender-dysphoria-gender-incongruence",
+      "publisher": "Endocrine Society",
+      "lang": "en",
+      "id": "endocrine-gd-cpg"
+    },
+    {
+      "title": "性別不合に関する診断と治療のガイドライン（第5版）",
+      "url": "https://www.jspn.or.jp/uploads/uploads/files/activity/gid_guideline_no6_20251119.pdf",
+      "publisher": "日本精神神経学会・日本GI（性別不合）学会",
+      "lang": "ja",
+      "id": "jspn-5-pdf"
+    },
+    {
+      "title": "性別不合に関する診断と治療のガイドライン（第5版）",
+      "url": "https://www.jspn.or.jp/modules/advocacy/index.php?content_id=23",
+      "publisher": "日本精神神経学会（JSPN）",
+      "lang": "ja",
+      "id": "jspn-guideline"
+    },
+    {
+      "title": "ジェンダー外来",
+      "url": "https://idaten.clinic/gender-affirmation/",
+      "publisher": "いだてんクリニック",
+      "lang": "ja",
+      "id": "idaten-gender"
+    },
+    {
+      "title": "日本GI（性別不合）学会トップページ",
+      "url": "http://www.gi-soc.jp/",
+      "publisher": "日本GI（性別不合）学会",
+      "lang": "ja",
+      "id": "gi-soc-top"
+    },
+    {
+      "title": "ジェンダー医療センター",
+      "url": "https://www.hosp.tohoku.ac.jp/departments/d3339/",
+      "publisher": "東北大学病院",
+      "lang": "ja",
+      "id": "tohoku-gender"
+    },
+    {
+      "title": "ジェンダー外来（GI）のご案内",
+      "url": "https://www.yokohama-mc.or.jp/gender-care-k.html",
+      "publisher": "医療法人南山会横浜メンタルクリニック戸塚",
+      "lang": "ja",
+      "id": "yokohama-mc-gi"
+    },
+    {
+      "title": "性同一性障害（GID）専門外来",
+      "url": "https://www.ishihara-ldcl.jp/gid/",
+      "publisher": "医療法人石原クリニック",
+      "lang": "ja",
+      "id": "ishihara-gid"
+    },
+    {
+      "title": "GI（gender incongruence）の方のホルモン療法",
+      "url": "https://www.chiharuclinic.com/GID.html",
+      "publisher": "ちはるクリニック",
+      "lang": "ja",
+      "id": "chiharu-gid"
+    },
+    {
+      "title": "性別違和（GID・性別不合）",
+      "url": "https://www.sakumaclinic.com/gid/",
+      "publisher": "さくま診療所",
+      "lang": "ja",
+      "id": "sakuma-gid"
+    },
+    {
+      "title": "GIDに関する身体的治療の条件、及び当院で対応可能な診療一覧",
+      "url": "https://www.hosp.tohoku.ac.jp/wp-content/uploads/2025/08/gid_jouken202508.pdf",
+      "publisher": "東北大学病院ジェンダー医療センター",
+      "lang": "ja",
+      "id": "tohoku-gid-jouken"
+    },
+    {
+      "title": "性別違和・性別不合（GID）のホルモン療法",
+      "url": "https://www.komuro-biyou.com/medical/bodycare/gid/",
+      "publisher": "医療法人秀晄会コムロ美容外科",
+      "lang": "ja",
+      "id": "komuro-gid"
+    },
+    {
+      "title": "手術に係わる認定施設一覧（保険適用の前提となる認定施設）",
+      "url": "http://www.gi-soc.jp/ninteishisetsuichiran.html",
+      "publisher": "日本GI（性別不合）学会",
+      "lang": "ja",
+      "id": "gi-soc"
+    },
+    {
+      "title": "行徳ジェンダーセンター",
+      "url": "https://gyo-toku.jp/med-dept/gi.html",
+      "publisher": "医療法人明理会行徳総合病院",
+      "lang": "ja",
+      "id": "gyotoku-gi"
+    },
+    {
+      "title": "医療用医薬品：エナルモン",
+      "url": "https://www.kegg.jp/medicus-bin/japic_med?yj_code=2461400A1079",
+      "publisher": "KEGG MEDICUS（日本医薬情報センター添付文書情報）",
+      "lang": "ja",
+      "id": "kegg-enarmon"
+    },
+    {
+      "title": "料金一覧",
+      "url": "https://ebisutgclinic.com/cost",
+      "publisher": "恵比寿TGクリニック",
+      "lang": "ja",
+      "id": "ebisu-tg-cost"
+    },
+    {
+      "title": "No.1122 医療費控除の対象となる医療費",
+      "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1122.htm",
+      "publisher": "国税庁",
+      "lang": "ja",
+      "id": "nta-medical-deduction"
+    },
+    {
+      "title": "DRUG: ウンデカン酸テストステロン (D06087)",
+      "url": "https://www.kegg.jp/entry/dr_ja:D06087",
+      "publisher": "KEGG DRUG",
+      "lang": "ja",
+      "id": "kegg-d06087"
+    },
+    {
+      "title": "Gender affirming medical care of transgender youth",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8496167/",
+      "publisher": "Current Problems in Pediatric and Adolescent Health Care",
+      "lang": "en",
+      "id": "pmc-gender-affirming-youth"
+    },
+    {
+      "title": "医療用医薬品：テスチノン",
+      "url": "https://www.kegg.jp/medicus-bin/japic_med?yj_code=2461400A1060",
+      "publisher": "KEGG MEDICUS（日本医薬情報センター添付文書情報）",
+      "lang": "ja",
+      "id": "kegg-testinon"
+    },
+    {
+      "title": "医薬品等を海外から購入しようとされる方へ",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/index.html",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-2"
+    },
+    {
+      "title": "Endocrine Treatment of Gender-Dysphoric/Gender-Incongruent Persons Education Module",
+      "url": "https://www.endocrine.org/-/media/endocrine/files/cpg/gdgi-cpg-resource-page-13feb18.pdf",
+      "publisher": "Endocrine Society",
+      "lang": "en",
+      "id": "endocrine-gd-module"
+    },
+    {
+      "title": "妊孕性／妊孕性温存について",
+      "url": "https://www.j-sfp.org/fertility/",
+      "publisher": "一般社団法人 日本がん・生殖医療学会（JSFP）",
+      "lang": "ja",
+      "id": "j-sfp"
+    },
+    {
+      "title": "倫理委員会報告「未受精卵子および卵巣組織の凍結・保存に関する指針」（2018）",
+      "url": "http://www.jsrm.or.jp/guideline-statem/guideline_2018_01.html",
+      "publisher": "一般社団法人 日本生殖医学会（JSRM）",
+      "lang": "ja",
+      "id": "jsrm-2018"
+    }
+  ],
   "/fertility/": [
     {
       "title": "Standards of Care for the Health of Transgender and Gender Diverse People, Version 8 (WPATH SOC-8)",

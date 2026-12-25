@@ -22,6 +22,7 @@ const NODES = {
   '/puberty-blockers/': { label: '思春期ブロッカー', group: 'medical' },
   '/hrt-effects/': { label: 'ホルモンの効果', group: 'medical' },
   '/hrt-medications/': { label: 'ホルモンの薬', group: 'medical' },
+  '/masculinizing-hormones/': { label: '男性化ホルモン療法', group: 'medical' },
   '/fertility/': { label: '妊孕性', group: 'medical' },
   '/voice/': { label: '声', group: 'medical' },
   '/presentation/': { label: '見た目', group: 'medical' },

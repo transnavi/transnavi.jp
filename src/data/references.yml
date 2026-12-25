@@ -882,3 +882,111 @@ harima-koseki-yearly:
   title: 年別戸籍診断書数（2005〜2026年）
   type: web
   url: https://annojo.hatenablog.com/entry/2026/12/24/020416
+endocrine-gd-cpg:
+  lang: en
+  publisher: Endocrine Society
+  title: Gender Dysphoria/Gender Incongruence
+  type: web
+  url: https://www.endocrine.org/clinical-practice-guidelines/gender-dysphoria-gender-incongruence
+endocrine-gd-module:
+  lang: en
+  publisher: Endocrine Society
+  title: Endocrine Treatment of Gender-Dysphoric/Gender-Incongruent Persons Education Module
+  type: web
+  url: https://www.endocrine.org/-/media/endocrine/files/cpg/gdgi-cpg-resource-page-13feb18.pdf
+jspn-5-pdf:
+  lang: ja
+  publisher: 日本精神神経学会・日本GI（性別不合）学会
+  title: 性別不合に関する診断と治療のガイドライン（第5版）
+  type: web
+  url: https://www.jspn.or.jp/uploads/uploads/files/activity/gid_guideline_no6_20251119.pdf
+gi-soc-top:
+  lang: ja
+  publisher: 日本GI（性別不合）学会
+  title: 日本GI（性別不合）学会トップページ
+  type: web
+  url: http://www.gi-soc.jp/
+tohoku-gender:
+  lang: ja
+  publisher: 東北大学病院
+  title: ジェンダー医療センター
+  type: web
+  url: https://www.hosp.tohoku.ac.jp/departments/d3339/
+tohoku-gid-jouken:
+  lang: ja
+  publisher: 東北大学病院ジェンダー医療センター
+  title: GIDに関する身体的治療の条件、及び当院で対応可能な診療一覧
+  type: web
+  url: https://www.hosp.tohoku.ac.jp/wp-content/uploads/2025/08/gid_jouken202508.pdf
+gyotoku-gi:
+  lang: ja
+  publisher: 医療法人明理会行徳総合病院
+  title: 行徳ジェンダーセンター
+  type: web
+  url: https://gyo-toku.jp/med-dept/gi.html
+yokohama-mc-gi:
+  lang: ja
+  publisher: 医療法人南山会横浜メンタルクリニック戸塚
+  title: ジェンダー外来（GI）のご案内
+  type: web
+  url: https://www.yokohama-mc.or.jp/gender-care-k.html
+idaten-gender:
+  lang: ja
+  publisher: いだてんクリニック
+  title: ジェンダー外来
+  type: web
+  url: https://idaten.clinic/gender-affirmation/
+ishihara-gid:
+  lang: ja
+  publisher: 医療法人石原クリニック
+  title: 性同一性障害（GID）専門外来
+  type: web
+  url: https://www.ishihara-ldcl.jp/gid/
+chiharu-gid:
+  lang: ja
+  publisher: ちはるクリニック
+  title: GI（gender incongruence）の方のホルモン療法
+  type: web
+  url: https://www.chiharuclinic.com/GID.html
+sakuma-gid:
+  lang: ja
+  publisher: さくま診療所
+  title: 性別違和（GID・性別不合）
+  type: web
+  url: https://www.sakumaclinic.com/gid/
+komuro-gid:
+  lang: ja
+  publisher: 医療法人秀晄会コムロ美容外科
+  title: 性別違和・性別不合（GID）のホルモン療法
+  type: web
+  url: https://www.komuro-biyou.com/medical/bodycare/gid/
+ebisu-tg-cost:
+  lang: ja
+  publisher: 恵比寿TGクリニック
+  title: 料金一覧
+  type: web
+  url: https://ebisutgclinic.com/cost
+kegg-enarmon:
+  lang: ja
+  publisher: KEGG MEDICUS（日本医薬情報センター添付文書情報）
+  title: 医療用医薬品：エナルモン
+  type: web
+  url: https://www.kegg.jp/medicus-bin/japic_med?yj_code=2461400A1079
+kegg-testinon:
+  lang: ja
+  publisher: KEGG MEDICUS（日本医薬情報センター添付文書情報）
+  title: 医療用医薬品：テスチノン
+  type: web
+  url: https://www.kegg.jp/medicus-bin/japic_med?yj_code=2461400A1060
+kegg-d06087:
+  lang: ja
+  publisher: KEGG DRUG
+  title: "DRUG: ウンデカン酸テストステロン (D06087)"
+  type: web
+  url: https://www.kegg.jp/entry/dr_ja:D06087
+pmc-gender-affirming-youth:
+  lang: en
+  publisher: Current Problems in Pediatric and Adolescent Health Care
+  title: Gender affirming medical care of transgender youth
+  type: article
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8496167/

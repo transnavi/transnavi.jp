@@ -1,0 +1,264 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Cite from '../components/Cite.astro';
+import References from '../components/References.astro';
+---
+
+<BaseLayout
+  title="男性化ホルモン療法（テストステロン） - とらんすナビ"
+  description="日本での男性化ホルモン療法（テストステロン）の始め方、受診手順と必要書類、費用の目安、注射薬・塗り薬の種類、身体の変化と戻らない変化、定期検査やリスク、避妊・妊孕性への影響を整理します。"
+>
+  <article class="article-shell prose">
+    <div class="eyebrow">知る</div>
+    <h1>男性化ホルモン療法（テストステロン）</h1>
+    <p class="page-disclaimer">
+      一般的な医療・制度の案内です。費用や薬の流通状況は変わるため、具体的な適応や治療・検査は受診先の医師に確認してください。
+    </p>
+    <p class="lead">
+      <Cite src={['pmc-standards-of-care', 'endocrine-gd-cpg', 'jspn-5-pdf']}><a href="/glossary/gaht/">男性化ホルモン療法</a>は、注射薬や塗り薬で<a href="/glossary/testosterone/">テストステロン</a>を補い、声の低音化や体毛の増加、月経の停止などを促す治療です</Cite>。<Cite src="jspn-guideline">日本では公的医療保険の適用外で、薬剤費は全額自己負担（自由診療）となります</Cite>。
+    </p>
+    <p>
+      <Cite src={['jspn-5-pdf', 'idaten-gender']}>受診先には、学会指針に沿って精神科の診断と医療チームの判定を経る専門外来と、院内診察や他院の<a href="/glossary/diagnosis-certificate/">診断書</a>で始められる民間クリニックがあります</Cite>。全体像は<a href="/hrt-effects/">ホルモン療法で起きること</a>へ。<a href="/glossary/diy-hrt/">自己投薬</a>（フラホル）のリスクは<a href="/hrt-medications/">ホルモン療法の薬と、自己投薬（フラホル）について</a>を参照してください。
+    </p>
+
+    <section aria-labelledby="steps">
+      <h2 id="steps">受診の手順と必要な書類・医療機関の探し方</h2>
+
+      <h3>学会ガイドラインに沿う手順</h3>
+      <p>
+        <Cite src={['gi-soc-top', 'jspn-guideline']}>日本精神神経学会と日本GI（<a href="/glossary/gender-incongruence/">性別不合</a>）学会の合同指針『性別不合に関する診断と治療のガイドライン（第5版）』に沿う経路です</Cite>。<Cite src="tohoku-gender">大学病院では初診予約に紹介状を求める施設があります</Cite>。
+      </p>
+      <ul class="assure-list assure-list-plain">
+        <li><strong>確定診断</strong>：<Cite src="jspn-5-pdf">精神科での評価と並行して婦人科等で身体的状況（診察やホルモン・染色体検査など。総合判断できれば全検査が必須とは限りません）を確認し、精神科医1名が診断します</Cite>。</li>
+        <li><strong>意見書と判定</strong>：<Cite src={['jspn-5-pdf', 'tohoku-gender']}>精神科医2名、または精神科医1名と心理専門職（公認心理師・臨床心理士）1名が意見書を2通作成し、医療チーム（判定会議）が適応を判断します</Cite>。</li>
+        <li><strong>投与開始</strong>：<Cite src="yokohama-mc-gi">診断書の発行まで平均6か月程度の通院を目安とする施設があり</Cite>、<Cite src="jspn-5-pdf">問診・検査・副作用の説明と文書同意を経て始まります</Cite>。</li>
+      </ul>
+
+      <h3>民間クリニックと転院時の書類</h3>
+      <p>
+        <Cite src={['ishihara-gid', 'idaten-gender', 'chiharu-gid']}>精神科の診断書と事前採血の異常なし確認後に次回から投与する施設もあれば、院内の問診・診察や他院の健診結果の確認で初診当日に検査・注射できる施設もあります</Cite>。<Cite src={['yokohama-mc-gi', 'sakuma-gid']}>転院や引き継ぎでは、紹介状、血液検査結果、自分史、治療の領収書・明細、戸籍変更済みなら戸籍抄本を持参すると円滑です</Cite>。
+      </p>
+
+      <h3>18歳未満の受診条件と同意</h3>
+      <p>
+        <Cite src="jspn-5-pdf">ガイドライン第5版では開始は原則18歳以上です</Cite>。<Cite src={['jspn-5-pdf', 'tohoku-gid-jouken', 'jspn-guideline']}>医療チームで1年以上経過を観察し特に必要と認められた場合は15歳以上、二次性徴抑制療法を2年程度行うなかで認められた場合は15歳未満での開始も規定されていますが、法定代理人の同意（親権者が2名なら2名とも）などを要します</Cite>。<Cite src="komuro-gid">ガイドラインの条件とは別に、親権者の同意（同伴または同意書）があれば18歳未満に投与する民間クリニックもあります</Cite>。二次性徴を一時的に抑える薬は<a href="/puberty-blockers/">思春期ブロッカーとは</a>を参照してください。
+      </p>
+
+      <h3>施設の探し方と予約前の確認事項</h3>
+      <p>
+        <Cite src={['gi-soc', 'gyotoku-gi']}>日本GI学会の認定施設（全国10施設）には、手術のみを担当しホルモン処方は外部の連携医で行う施設もあります</Cite>。施設は<a href="/clinics/hormone-therapy/">ホルモン療法ができる病院</a>・<a href="/clinics/">医療機関一覧</a>・<a href="/map/">地図</a>で探せ、迷いは無料の<a href="/support/">相談先</a>でも話せます。<Cite src={['yokohama-mc-gi', 'ishihara-gid', 'chiharu-gid']}>2026年12月時点では国内の注射薬に出荷調整が続いており、注射の新規・転院受付を止めている施設、長期作用型しか打てない場合がある施設、当日投与に対応する施設があります</Cite>。予約時に新規受付の可否、診断書・紹介状の要否、扱う製剤と在庫、初診・検査・薬代の総額を確認してください。
+      </p>
+    </section>
+
+    <section aria-labelledby="cost">
+      <h2 id="cost">保険の扱いと費用の目安</h2>
+      <p>
+        <Cite src={['jspn-guideline', 'kegg-enarmon']}>性別不合を効能・効果として承認された国内のテストステロン製剤はなく、ホルモン投与は自由診療です</Cite>。<Cite src="yokohama-mc-gi">診察や診断時の血液・染色体検査を保険診療、注射・診断書・心理カウンセリングを自費とする施設もあります</Cite>。
+      </p>
+      <p class="callout">
+        <Cite src={['jspn-guideline', 'gyotoku-gi']}>日本GI学会認定施設での<a href="/glossary/mastectomy/">乳房切除術</a>や<a href="/glossary/gas/">性別適合手術</a>は健康保険の対象ですが、保険診療と自由診療を併用できない「混合診療禁止」の原則があります</Cite>。<Cite src={['gyotoku-gi', 'tohoku-gender']}>自費や個人輸入で先にホルモン療法を始めていると認定施設でも手術は自費になるため、実際に保険で受けられている手術は、ホルモン療法を始める前に認定施設で受ける乳房切除術がほとんどです</Cite>。手術も検討する場合は投与前に<a href="/surgery/">移行のための手術</a>や担当医の説明で順番と費用を確認してください。
+      </p>
+      <p>
+        自由診療の費用目安（2026年12月時点、税込）は施設や製剤で変わります。
+      </p>
+      <ul class="assure-list assure-list-plain">
+        <li><strong>初診料・初回カウンセリング</strong>：<Cite src={['idaten-gender', 'ishihara-gid', 'ebisu-tg-cost']}>2,500〜5,500円程度（再診料：無料〜3,300円程度）</Cite></li>
+        <li><strong>診断書・紹介状・意見書</strong>：<Cite src={['ebisu-tg-cost', 'tohoku-gender']}>診断書・紹介状5,500円程度、判定会議用の意見書1通11,000円程度（別に判定料1回10,000円程度の施設あり）</Cite></li>
+        <li><strong>血液・ホルモン検査</strong>：<Cite src={['komuro-gid', 'idaten-gender', 'sakuma-gid']}>1回2,750〜7,000円程度（単項目1,500円程度〜）</Cite></li>
+        <li><strong>短期作用型の筋肉注射薬</strong>：<Cite src={['yokohama-mc-gi', 'chiharu-gid', 'ebisu-tg-cost']}>1回1,500〜4,500円程度</Cite></li>
+        <li><strong>長期作用型の筋肉注射薬（ジェネリック含む）</strong>：<Cite src={['idaten-gender', 'ishihara-gid']}>1回18,000〜33,000円程度</Cite></li>
+        <li><strong>医療用の外用薬</strong>：<Cite src="idaten-gender">ゲルで月4,000〜9,000円程度、薬局調製剤は処方箋料と薬代あわせて14,000円前後</Cite></li>
+      </ul>
+      <p>
+        <Cite src="nta-medical-deduction">国税庁は、医師の診療・治療の対価、治療に必要な医薬品の購入費、通院のための公共交通機関の運賃などを医療費控除の対象としています</Cite>。性別不合のホルモン療法についての記載はないため、領収書や明細を保管し、対象になるかを税務署で確認してください（<a href="/cost/">お金のこと・費用の全体像</a>も参照）。
+      </p>
+    </section>
+
+    <section aria-labelledby="medications">
+      <h2 id="medications">日本で使われるテストステロン製剤</h2>
+      <p>
+        <Cite src={['yokohama-mc-gi', 'komuro-gid']}>筋肉注射薬と経皮吸収型の塗り薬があり、体質や効果、血液検査を踏まえて医師が投与法や間隔を調整します</Cite>。
+      </p>
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="medications">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">区分</th>
+              <th scope="col">主な製剤名</th>
+              <th scope="col">承認・流通（2026年12月時点）</th>
+              <th scope="col">特徴と通院ペース</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">短期作用型の筋肉注射薬</th>
+              <td>エナルモンデポー、テスチノンデポー（エナント酸エステル）</td>
+              <td>国内承認薬（性別不合は適応外・自費）。同じ成分のテストビロンを扱う施設もある</td>
+              <td>1回の薬代が低め。数週間ごとの通院が必要で、次回前に血中濃度の波が出やすい</td>
+            </tr>
+            <tr>
+              <th scope="row">長期作用型の筋肉注射薬</th>
+              <td>ネビド、リアンドロンとジェネリック（ウンデカン酸テストステロン）</td>
+              <td>国内未承認（自費）</td>
+              <td>数か月に1回で血中濃度を安定させやすく通院を減らせるが、1回の薬代が高い</td>
+            </tr>
+            <tr>
+              <th scope="row">経皮吸収型の医療用外用薬</th>
+              <td>セルノスジェル、薬局調製の外用剤等</td>
+              <td>国内未承認（一部の外来が自由診療で処方）</td>
+              <td>塗布で注射を避けられる。塗布部位のかぶれや周囲への薬剤移行を防ぐ管理が必要</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        <Cite src={['kegg-enarmon', 'idaten-gender', 'komuro-gid', 'kegg-d06087']}>区分は添付文書と医療機関の公開情報にもとづきます</Cite>。<Cite src="pmc-gender-affirming-youth">外用ゲルは接触皮膚炎のほか、肌どうしの接触でパートナーや子どもに移るため洗浄や衣服での保護が必要です</Cite>。<Cite src="pmc-standards-of-care">WPATHのSOC8の標準投与法は注射と経皮製剤です</Cite>。<Cite src="idaten-gender">未承認の内服薬を扱う施設もあります</Cite>。<Cite src="kegg-testinon">国内承認の注射薬（テスチノンデポー）の添付文書も、肝機能検査値の異常と、男性ホルモン剤を長期大量に投与された患者での肝腫瘍の報告を挙げています</Cite>。<Cite src="mhlw-2">個人輸入の未承認薬は「医薬品副作用被害救済制度」の対象外です</Cite>。
+      </p>
+    </section>
+
+    <section aria-labelledby="changes">
+      <h2 id="changes">期待される身体の変化と時期・戻らない変化</h2>
+      <p>
+        <Cite src="pmc-gender-affirming-youth">変化の時期や程度には、投与量や血中濃度による個人差があります</Cite>。<Cite src={['pmc-gender-affirming-youth', 'kegg-enarmon', 'pmc-standards-of-care']}>米国内分泌学会（Endocrine Society）2017年指針の目安と、中止したときの可逆性は次のとおりです。声の変化の始まりは、より早い時期を示すWPATHのSOC8に合わせました</Cite>。
+      </p>
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="changes">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">身体の変化</th>
+              <th scope="col">投与を中止したとき</th>
+              <th scope="col">始まる目安</th>
+              <th scope="col">最大目安</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">皮脂の増加・にきび</th>
+              <td>可逆</td>
+              <td>1〜6か月</td>
+              <td>1〜2年</td>
+            </tr>
+            <tr>
+              <th scope="row">月経の停止</th>
+              <td>可逆（卵巣があれば多くは再開するが、妊孕性の回復は保証されない）</td>
+              <td>1〜6か月</td>
+              <td>―</td>
+            </tr>
+            <tr>
+              <th scope="row">体脂肪の再分布（腰まわり等の皮下脂肪減少）</th>
+              <td>可逆</td>
+              <td>1〜6か月</td>
+              <td>2〜5年</td>
+            </tr>
+            <tr>
+              <th scope="row">陰核（クリトリス）の肥大</th>
+              <td>不可逆（戻らない）</td>
+              <td>1〜6か月</td>
+              <td>1〜2年</td>
+            </tr>
+            <tr>
+              <th scope="row">腟粘膜の萎縮・乾燥</th>
+              <td>資料に記載なし</td>
+              <td>1〜6か月</td>
+              <td>1〜2年</td>
+            </tr>
+            <tr>
+              <th scope="row">声の低音化（声変わり）</th>
+              <td>不可逆（戻らない）</td>
+              <td>1〜6か月（2017年指針では6〜12か月）</td>
+              <td>1〜2年</td>
+            </tr>
+            <tr>
+              <th scope="row">ひげ・体毛の増加</th>
+              <td>ひげは不可逆（戻らない）。体毛は、戻らないとする資料と、卵巣があれば戻るとする資料がある</td>
+              <td>6〜12か月</td>
+              <td>4〜5年（SOC8では5年以上）</td>
+            </tr>
+            <tr>
+              <th scope="row">筋肉量・筋力の増加</th>
+              <td>資料に記載なし</td>
+              <td>6〜12か月</td>
+              <td>2〜5年</td>
+            </tr>
+            <tr>
+              <th scope="row">頭髪の後退・男性型脱毛症（AGA）</th>
+              <td>不可逆（戻らない）</td>
+              <td>6〜12か月以降</td>
+              <td>一定しない</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        <Cite src="pmc-gender-affirming-youth">声は多くの人で半年以内に低くなり、投与をやめても元の高さには戻りません</Cite>。短い期間だけ試すつもりでも残る変化なので、始める前に考えておいてください。話し方は<a href="/voice/">声を変える練習</a>も役立ちます。<Cite src="pmc-standards-of-care">月経は1〜5周期で止まることが多いものの、不正出血が続く場合は婦人科確認やプロゲスチン（黄体ホルモン製剤）の併用が検討されます。腟の乾燥・性交痛には保湿剤や局所エストロゲン外用薬で対処でき</Cite>、<Cite src="kegg-enarmon">性欲の亢進を感じる人もいます</Cite>。<Cite src={['jspn-5-pdf', 'komuro-gid']}>発達済みの乳腺はホルモンだけで平らにならず</Cite>（<a href="/surgery/">移行のための手術</a>参照）、<Cite src="pmc-standards-of-care">骨端線閉鎖後に始めた場合、身長も伸びません</Cite>。
+      </p>
+      <p>
+        <Cite src="pmc-standards-of-care"><a href="/glossary/non-binary/">ノンバイナリー</a>を含め、社会的移行なしでの治療検討や、ホルモンなしで乳房切除術のみ選ぶ道もありますが、テストステロンで特定の変化だけを起こす（陰核肥大や声の低音化なしにひげを生やす、体毛を増やさず声だけ低くする等）ことは困難です</Cite>。
+      </p>
+    </section>
+
+    <section aria-labelledby="monitoring">
+      <h2 id="monitoring">定期検査と主なリスク・副作用</h2>
+      <p>
+        <Cite src={['pmc-standards-of-care', 'endocrine-gd-module']}>開始前検査に加え、最初の1年間（または調整中）は約3か月ごと、維持期は年1〜2回の診察と血液検査が推奨されます（採血時期は製剤ごとに指示が異なります）。主にヘマトクリット（またはヘモグロビン）、血中テストステロン、血圧、脂質を確認し</Cite>、<Cite src={['jspn-5-pdf', 'idaten-gender']}>国内では肝・腎機能、電解質、尿酸、血糖・HbA1cを測る施設もあります</Cite>。
+      </p>
+      <ul class="assure-list">
+        <li><strong>多血症（赤血球増多症）</strong>：<Cite src={['pmc-standards-of-care', 'endocrine-gd-module', 'pmc-gender-affirming-youth', 'jspn-5-pdf']}>赤血球が増えすぎる多血症は静脈・動脈の<a href="/glossary/thromboembolism/">血栓症</a>と関連するため、定期採血で追跡し、過度な上昇時は投与法や間隔を調整します</Cite>。</li>
+        <li><strong>血圧・脂質と持病</strong>：<Cite src={['pmc-standards-of-care', 'jspn-5-pdf']}>HDL低下・LDL上昇・血圧上昇・体重増加が起こりえ、喫煙・肥満・糖尿病・高血圧で心血管リスクが重なります。重度の高血圧、睡眠時無呼吸症候群、既存の多血症は開始前の評価・治療を要します</Cite>。</li>
+        <li><strong>にきびと男性型脱毛症（AGA）</strong>：<Cite src={['pmc-gender-affirming-youth', 'idaten-gender']}>にきびは半年以内に増えやすく皮膚科治療を併用できます（重症用イソトレチノインは避妊条件等を処方医に要確認）</Cite>。<Cite src={['pmc-standards-of-care', 'pmc-gender-affirming-youth']}>AGAへの<a href="/glossary/finasteride/">フィナステリド</a>等の5α還元酵素阻害薬は陰核や体毛の変化も抑える可能性があり、18歳未満での承認・十分な安全性データはありません</Cite>。</li>
+        <li><strong>骨密度とがん検診</strong>：<Cite src={['jspn-5-pdf', 'pmc-standards-of-care', 'endocrine-gd-module']}>両側の卵巣を摘出したあとは減量できることがありますが、性ホルモン補充を完全にやめると<a href="/glossary/bone-mineral-density/">骨密度</a>が低下して<a href="/glossary/osteoporosis/">骨粗鬆症</a>リスクが高まるため、継続補充とリスク因子がある場合の骨密度検査（DXA法）が推奨されます</Cite>。<Cite src={['pmc-standards-of-care', 'endocrine-gd-cpg']}>乳がん・卵巣がん・子宮体がん・子宮頸がんが増えるという根拠はいまのところありませんが、長期の研究は不足しています。がん予防だけを目的とした子宮・卵巣の摘出は推奨されていません。乳房切除術のあとも乳腺組織が残ることがあります</Cite>。乳房や子宮頸部の検診は、医師と相談して続けてください。</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="fertility">
+      <h2 id="fertility">避妊・妊娠・妊孕性への影響</h2>
+      <p>
+        <Cite src="pmc-standards-of-care">月経が止まっても排卵抑制は不完全で、無月経中の妊娠報告があるため避妊になりません。妊娠の可能性がある性行為では、パートナーの治療有無を問わず、コンドームや子宮内避妊具（非ホルモン性・レボノルゲストレル放出IUD）、プロゲスチン単剤などを併用します</Cite>。
+      </p>
+      <p>
+        <Cite src={['kegg-enarmon', 'pmc-standards-of-care']}>胎児（女児胎児の外性器の男性化など）への影響のおそれがあり、妊娠中および妊活中は投与禁忌です。妊娠希望時は避妊をやめる前に医師と相談して中止し（最適な休薬期間は未確立）、授乳中も母乳への移行があり推奨されません</Cite>。妊娠の可能性が生じたときは速やかに処方医や産婦人科を受診してください。
+      </p>
+      <p>
+        <Cite src="pmc-standards-of-care">子宮と卵巣が残っている場合、長期使用後に中止して排卵・妊娠に至った報告はありますが、妊孕性への長期影響は未解明で回復の保証はありません</Cite>。<Cite src={['endocrine-gd-cpg', 'j-sfp', 'jsrm-2018']}>開始前に、未受精卵子や受精卵（胚）の凍結保存など妊孕性温存の説明を受けることが推奨されています（卵巣組織の凍結は、国内ではまだ臨床試験段階の方法です）</Cite>。くわしくは<a href="/fertility/">妊孕性と「始める前」の選択</a>を参照してください。
+      </p>
+    </section>
+
+    <nav class="word-chips entry-related" aria-label="関連ページ">
+      <a class="word-chip" href="/hrt-effects/">ホルモン療法で起きること</a>
+      <a class="word-chip" href="/hrt-medications/">薬と自己投薬（フラホル）</a>
+      <a class="word-chip" href="/clinics/hormone-therapy/">ホルモン療法ができる病院</a>
+      <a class="word-chip" href="/fertility/">妊孕性のこと</a>
+      <a class="word-chip" href="/surgery/">移行のための手術</a>
+      <a class="word-chip" href="/cost/">お金のこと・費用の全体像</a>
+    </nav>
+
+    <References route="/masculinizing-hormones/" />
+  </article>
+</BaseLayout>
+
+<style>
+  .table-wrap {
+    overflow-x: auto;
+    max-inline-size: 100%;
+    margin: 18px 0;
+  }
+
+  .table-wrap table {
+    display: table;
+    width: 100%;
+    min-width: 580px;
+    margin: 0;
+  }
+
+  .table-wrap thead th {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 1;
+    white-space: nowrap;
+  }
+
+  .table-wrap tbody th {
+    font-weight: 700;
+    color: var(--ink-heading);
+  }
+</style>
