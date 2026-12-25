@@ -1,0 +1,323 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Cite from '../components/Cite.astro';
+import References from '../components/References.astro';
+
+const feelings = [
+  '生まれたときに決められた自分の性別に、しっくりこない気持ち（違和感）がある',
+  'まわりから「男の子」「女の子」として見られるのがつらい',
+  'ちがう名前や服を使うと安心する',
+  'インターネットでは、ふだんとちがう名前や見た目、性別でいるほうが落ち着く',
+  '書類で性別の欄を選ぶとき、迷ったりいやな気持ちになったりする',
+  'まわりからほめられても、自分のことだと感じにくい',
+  '将来の自分の性別の姿を、うまく思いうかべられない',
+  'この気持ちが何なのか、まだよくわからない',
+];
+
+const nextPages = [
+  { href: '/basics/', title: 'ことばの意味を知る', desc: '基本のことばをまとめたページです。' },
+  { href: '/gender/', title: '性別について知る', desc: '「男か女か」にかぎらない性別の話です。' },
+  { href: '/transition/', title: 'これからできることを知る', desc: '名前、見た目、医療、手続きなどの全体の案内です。' },
+  { href: '/support/', title: 'だれかに相談したい', desc: '無料の電話やチャット、身近な相談先の案内です（このすぐ下にもやさしい日本語の案内があります）。' },
+];
+---
+
+<BaseLayout
+  title="はじめての方へと相談先（やさしい日本語） - とらんすナビ"
+  description="「自分はトランスかもしれないと思ったら」と「相談先」を、やさしい日本語にまとめた案内です。0円でかけられる電話番号やチャットの相談先ものせています。"
+>
+  <article class="article-shell prose">
+    <div class="eyebrow">やさしい日本語</div>
+    <h1>はじめての方へと相談先（やさしい日本語）</h1>
+    <p class="lead">
+      このページは、<a href="/start/">自分はトランスかもしれないと思ったら</a>と<a href="/support/">相談先</a>を、やさしい日本語にまとめた案内です。
+    </p>
+    <p>
+      つらくて今すぐだれかに話したいときは、このページの後半にある「<a href="#consult">だれに相談できるか</a>」を見てください。0円（無料）でかけられる電話番号（<code>0120-279-338</code>など）や、チャット（文字のやりとり）の相談先をのせています。
+    </p>
+    <p>ページの上にある「ふ」のボタンを押すと、漢字にふりがながつきます。</p>
+
+    <section aria-labelledby="maybe-trans">
+      <h2 id="maybe-trans">自分はトランスかもしれないと思ったら</h2>
+      <p>
+        自分の性別について考えはじめたとき、すぐに答えを出す必要はありません。このページには、自分の気持ちを少しずつ整理するためのヒントを集めました。
+      </p>
+
+      <h3>よくある気持ち</h3>
+      <p>自分の性別について考えはじめるとき、次のような気持ちになることがあります。</p>
+      <ul class="assure-list">
+        {feelings.map((item) => <li>{item}</li>)}
+      </ul>
+      <p>
+        <Cite src="jspn-5">生まれたときに決められた性別と、自分が感じている性別がちがうことで起きるつらさは、医療では「<a href="/glossary/gender-dysphoria/">性別違和</a>」（アメリカの診断の基準DSM-5）と呼ばれます</Cite>。<Cite src="jspn-5">世界保健機関（WHO）の基準（ICD-11）では、生まれたときに決められた性別と自分が感じている性別が合っていない状態を「<a href="/glossary/gender-incongruence/">性別不合</a>」と呼びます</Cite>。<Cite src="jspn-guideline">「性別不合」は、こころの病気（精神疾患）の分類から外れています</Cite>。
+      </p>
+      <p>
+        くわしくは<a href="/dysphoria/">性別違和を知る</a>で読めます。<Cite src="transnavi-db">同じような体験を調べたいときは、<a href="https://db.transnavi.jp/ja/" target="_blank" rel="noreferrer">ジェンダー体験事典</a>も使えます</Cite>。
+      </p>
+
+      <h3>自分の気持ちをたしかめるヒント</h3>
+      <p>自分の気持ちを少しずつ知るための問いです。</p>
+      <ul class="assure-list">
+        <li>鏡や、自分が写った写真をさけてしまうことがありますか。</li>
+        <li>体つき、声、毛、胸など、自分のからだに落ち着かなさを感じることがありますか。</li>
+        <li>プール、更衣室（着替えの部屋）、健康診断など、からだを見られる場所が苦手ですか。</li>
+        <li>「くん」「さん」など、性別で分けられる呼ばれ方が気になりますか。</li>
+        <li>どんなときに「ほっとする」と感じますか。どんな自分を思いうかべるとうれしいですか。</li>
+        <li>安心できる場所やインターネットで、使いたい名前や服、髪型を少し試したとき、どう感じますか。</li>
+      </ul>
+      <p>
+        当てはまるものが多くても、ひとつもなくてもかまいません。からだへの違和感が強くない人もいます。途中で気持ちが変わったり、立ち止まったりすることもあります。
+      </p>
+
+      <h3>人によってちがうこと</h3>
+      <p>性別の感じ方や、気づく時期、これからの選び方は人によってちがいます。</p>
+      <ul class="assure-list">
+        <li>
+          <Cite src="jspn-5">思春期（12歳ごろから）に大人のからだへの変化（二次性徴）が始まると、自分が感じている性別とからだの性別のちがいが大きくなり、違和感が強くなることがあります</Cite>。
+        </li>
+        <li>
+          <Cite src="jspn-5">自分が感じている性別はこころのなかの感覚もふくむため、ふだんの生活や服装に表れているとはかぎりません</Cite>。
+        </li>
+        <li>
+          <Cite src="jspn-5">「男」か「女」かのどちらかひとつに当てはまらない性別（<a href="/glossary/non-binary/">ノンバイナリー</a>）を感じる人も少なくありません</Cite>。
+        </li>
+        <li>
+          <Cite src="jspn-5">医療のケアを希望する人は、子どもから大人までいろいろな年齢にいます</Cite>。
+        </li>
+        <li>
+          <Cite src="jspn-5">勉強や仕事ができていて、毎日の生活に大きな困りごとが出ていなくても、病院で性別についての診断を受けられます</Cite>。
+        </li>
+        <li>
+          <Cite src="jspn-5">こころのケアや、<a href="/glossary/gaht/">ホルモン療法</a>、手術などの治療は、全員がすべて受けなければならないものではありません。ホルモン療法や手術は、よく理解したうえで、受けるかどうかや順番を自分で決められます。ただし、年齢などの条件があり、受けられるかどうかは病院の医療チームが判断します。18歳未満の人は、親などの同意も必要です</Cite>。
+        </li>
+        <li>
+          <Cite src={['cao-rikaizoshin-qa', 'mext-2016-pdf']}>自分をどの性別と感じるか（<a href="/glossary/gender-identity/">性同一性</a>・性自認）と、どんな性別の人を好きになるか（<a href="/orientation/">性的指向</a>、<a href="/glossary/heterosexuality/">異性愛</a>など）は、別のことです</Cite>。
+        </li>
+      </ul>
+
+      <h3>ことばを少しずつ知る</h3>
+      <p>
+        「まだわからない」「自分の性別について考えている途中」という状態にも、<a href="/glossary/questioning/">クエスチョニング</a>という名前があります。気になったことばから<a href="/glossary/">用語集</a>で調べられます。
+      </p>
+      <ul class="assure-list assure-list-plain">
+        <li><a href="/glossary/transgender/">トランスジェンダー</a></li>
+        <li><a href="/glossary/gender-dysphoria/">性別違和</a></li>
+        <li><a href="/glossary/gender-identity/">性同一性</a>（自分が自分をどの性別と感じるか。性自認とも呼びます）</li>
+        <li><a href="/glossary/non-binary/">ノンバイナリー</a></li>
+        <li><a href="/glossary/questioning/">クエスチョニング</a>（自分の性別や好きになる性を探している途中のこと）</li>
+        <li><a href="/glossary/coming-out/">カミングアウト</a>（自分の性のことを人に伝えること）</li>
+        <li><Cite src="moj"><a href="/glossary/force-outing/">アウティング</a>（本人が望まないのに、性のことをほかの人に言ってしまうこと）</Cite></li>
+        <li><Cite src="who-icd11"><a href="/glossary/gaht/">ホルモン療法</a>（ホルモンの薬を使ってからだを望む性別に近づける医療）</Cite></li>
+        <li><a href="/glossary/gender-transition/">性別移行</a>（名前、服装、医療、書類の手続きなどを自分に合う形に変えていくこと）</li>
+      </ul>
+
+      <h3>次に読むページ</h3>
+      <ul class="assure-list assure-list-plain">
+        {nextPages.map((item) => (
+          <li><a href={item.href}>{item.title}</a>：{item.desc}</li>
+        ))}
+      </ul>
+      <p class="source-note">
+        このページの問いは、とらんすナビが書いたものです。<Cite src={['gdb-ja-am-i-trans', 'gdb-en-am-i-trans']}>自分の性別について考えるための別の文章は、The Gender Dysphoria Bibleの「<a href="https://bible.transnavi.jp/ja/%E7%A7%81%E3%81%AF%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B9%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%80%E3%83%BC%E3%81%AA%E3%81%AE/" target="_blank" rel="noreferrer">私はトランスジェンダーなの？（日本語訳）</a>」や「<a href="https://genderdysphoria.fyi/en/am-i-trans" target="_blank" rel="noreferrer">英語の原文</a>」（Cassie LaBelle著）でも読めます</Cite>。
+      </p>
+    </section>
+
+    <section aria-labelledby="consult">
+      <h2 id="consult">だれに相談できるか</h2>
+      <p>
+        相談できる先は、電話やチャット、身近な人、学校、役所、支援団体、病院などいろいろあります。話しやすそうなところから選べます。
+      </p>
+
+      <div class="notice hotlines" role="region" aria-labelledby="now-heading">
+        <h3 id="now-heading">つらくて、今すぐ話したいとき（電話）</h3>
+        <p class="resource-section-intro">
+          下の3つの窓口の、<code>0120</code>で始まる電話番号は通話料（電話代）が0円（無料）です。つながらないときは、少し時間をおいてかけ直してください。
+        </p>
+        <ul class="hotline-list">
+          <li class="hotline-item">
+            <div class="hotline-head">
+              <span class="hotline-name">よりそいホットライン</span>
+              <span class="hotline-hours">24時間（外国語は10:00〜22:00）</span>
+            </div>
+            <p class="hotline-detail">
+              電話番号は<Cite src="mhlw"><code>0120-279-338</code></Cite>（<Cite src={['mhlw', 'yorisoi']}>福島県からは<code>0120-279-226</code></Cite>、<Cite src="mhlw"><code>050</code>で始まるIP電話［インターネット回線の電話］からは<code>050-3655-0279</code></Cite>）です。<Cite src={['mhlw', 'yorisoi-n4']}>24時間</Cite>かけてよく（<Cite src="yorisoi-n2">外国語の相談は午前10時から午後10時まで</Cite>）、<Cite src={['yorisoi-n4', 'mhlw']}><code>0120</code>の番号は0円（無料）</Cite>です。<Cite src="yorisoi">最初に案内の声（音声ガイダンス）が流れ、番号を押すと相談員につながります</Cite>。<Cite src="yorisoi-guidance-2026">2026年4月1日から案内の一部が変わっているため、流れる案内をたしかめてから押してください</Cite>。
+            </p>
+            <ul class="assure-list assure-list-plain">
+              <li>
+                <code>1</code>：<Cite src="yorisoi-n1">どんな困りごとや悩みでも相談できる一般のラインです</Cite>。
+              </li>
+              <li>
+                <code>4</code>：<Cite src="yorisoi-n4">性別や好きになる性についての悩みに対応する専門の相談ラインです。自分が当事者かまだよくわからない人も電話でき、本人のほか家族や学校の先生からの相談も受けています。相談員には秘密を守る義務（守秘義務）があります</Cite>。
+              </li>
+              <li>
+                <code>2</code>：<Cite src="yorisoi-n2">日本語で話すのがむずかしいときの外国語の相談ラインです（午前10時から午後10時まで）</Cite>。<Cite src="yorisoi">英語、中国語、韓国・朝鮮語、タイ語、タガログ語、スペイン語、ポルトガル語、ベトナム語、ネパール語、インドネシア語の10言語で相談できます</Cite>（<Cite src="yorisoi-en">時間によって相談できる言語が変わります</Cite>。2026年12月時点）。
+              </li>
+            </ul>
+            <div class="hotline-actions">
+              <a class="hotline-tel" href="tel:0120279338" aria-label="よりそいホットラインに電話する 0120-279-338">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="16" height="16"><path d="M6.6 10.8a15.3 15.3 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1Z"/></svg>
+                0120-279-338
+              </a>
+              <a class="hotline-site" href="https://www.since2011.net/yorisoi/" target="_blank" rel="noreferrer">公式サイト</a>
+            </div>
+          </li>
+
+          <li class="hotline-item">
+            <div class="hotline-head">
+              <span class="hotline-name">#いのちSOS（ライフリンク）</span>
+              <span class="hotline-hours">毎日 9:00〜22:30</span>
+            </div>
+            <p class="hotline-detail">
+              電話番号は<Cite src="mhlw-mamorouyo"><code>0120-061-338</code></Cite>です。<Cite src="lifelink-inochisos">時間は毎日、午前9時から午後10時30分まで（<code>9:00〜22:30</code>）です（2026年12月25日時点）</Cite>。<Cite src="lifelink-inochisos">料金は0円（無料）で、秘密は固く守られます</Cite>。<Cite src="mhlw">「死にたい」「消えたい」「生きることに疲れた」と感じるときの電話相談です</Cite>。
+            </p>
+            <div class="hotline-actions">
+              <a class="hotline-tel" href="tel:0120061338" aria-label="#いのちSOSに電話する 0120-061-338">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="16" height="16"><path d="M6.6 10.8a15.3 15.3 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1Z"/></svg>
+                0120-061-338
+              </a>
+              <a class="hotline-site" href="https://www.lifelink.or.jp/inochisos/" target="_blank" rel="noreferrer">公式サイト</a>
+            </div>
+          </li>
+
+          <li class="hotline-item">
+            <div class="hotline-head">
+              <span class="hotline-name">チャイルドライン</span>
+              <span class="hotline-hours">毎日16:00〜21:00（12/29〜1/3休み）</span>
+            </div>
+            <p class="hotline-detail">
+              電話番号は<Cite src="childline-tel"><code>0120-99-7777</code>（0円・無料）</Cite>です。<Cite src={['mhlw-sns', 'childline-tel']}>時間は毎日<code>16:00〜21:00</code>（午後4時から午後9時まで。12月29日から1月3日までは休み）です</Cite>。<Cite src="mhlw">18歳までの子どもがかける電話です</Cite>。<Cite src="childline-chat">名前は言わなくてよく、秘密は守ります</Cite>。<Cite src="childline-tel">話すのがつらくなったら、途中で電話を切ってもかまいません。一部のスマートフォンやキッズフォン、<code>050</code>で始まるIP電話からはつながらないことがあります。LINE電話などのインターネット電話からはかけられません</Cite>。
+            </p>
+            <div class="hotline-actions">
+              <a class="hotline-tel" href="tel:0120997777" aria-label="チャイルドラインに電話する 0120-99-7777">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="16" height="16"><path d="M6.6 10.8a15.3 15.3 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1Z"/></svg>
+                0120-99-7777
+              </a>
+              <a class="hotline-site" href="https://childline.or.jp/tel" target="_blank" rel="noreferrer">公式サイト</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <h3 id="chat-heading">電話より文字で話したいとき（チャット相談）</h3>
+      <p>電話より文字で話したいときは、次のチャット相談があります。</p>
+      <div tabindex="0" role="region" aria-labelledby="chat-heading">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">窓口</th>
+              <th scope="col">時間・使い方</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">
+                厚生労働省 <a href="https://www.mhlw.go.jp/mamorouyokokoro/soudan/sns/" target="_blank" rel="noreferrer">SNS相談（まもろうよ こころ）</a>
+              </th>
+              <td>
+                <Cite src="mhlw-sns">LINEやチャットで相談できる窓口を選べます。そのひとつの「あなたのいばしょ」は24時間365日、年齢や性別に関係なく無料・匿名（名前を言わないこと）で使えます</Cite>。
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">
+                よりそいホットライン <a href="https://form.comarigoto.jp/sexual_minority" target="_blank" rel="noreferrer">セクシュアルマイノリティ専門チャット相談</a>
+              </th>
+              <td>
+                <Cite src="comarigoto-sexual-minority">毎週水曜日の午後4時から午後10時まで（<code>16:00〜22:00</code>）に専用フォームから相談できます</Cite>。
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">
+                <a href="https://childline.or.jp/chat" target="_blank" rel="noreferrer">チャイルドラインのチャット相談</a>
+              </th>
+              <td>
+                <Cite src="childline-chat">18歳までの子どもが、相談員と1対1で文字で話せます。名前は言わなくていいです</Cite>。<Cite src={['childline-chat', 'childline-tel']}>時間は毎週月曜日から土曜日までの午後4時から午後9時まで（<code>16:00〜21:00</code>）と、第4日曜日の午後4時から午後6時30分まで（<code>16:00〜18:30</code>）です（12月29日から1月3日までは休み）</Cite>。
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        <Cite src="lifelink-inochisos">ライフリンクのSNS相談は、2026年12月25日時点で休んでいます</Cite>。<Cite src="gov-online-9110">事件や事故で今すぐ警察に来てほしいときは<code>110</code></Cite>、<Cite src="fdma-119">救急車を呼ぶときは<code>119</code>に電話してください</Cite>。
+      </p>
+    </section>
+
+    <section aria-labelledby="places">
+      <h2 id="places">相談できる相手と場所</h2>
+      <p>身近な人から専門の窓口まで、次の6つの相談先があります。</p>
+      <ol class="step-list">
+        <li class="step-item">
+          <span class="step-num" aria-hidden="true">1</span>
+          <div class="step-body">
+            <h3>安心して話せる友だち</h3>
+            <p>信頼できる友だちなら、ことばに出してみるだけでも気持ちが整理しやすくなることがあります。どこまで話すかは自分で決めていいです。</p>
+          </div>
+        </li>
+        <li class="step-item">
+          <span class="step-num" aria-hidden="true">2</span>
+          <div class="step-body">
+            <h3>学校の先生・スクールカウンセラー</h3>
+            <p>
+              <Cite src="mext-2016-pdf">学校には、担任の先生、保健室の先生、スクールカウンセラー（学校でこころの相談ができる専門の人）などがいます</Cite>。<Cite src="mext">文部科学省の通知では、児童や生徒から相談を受けた先生は、まず悩みや不安を聞くこととされています。学校では、先生やスクールカウンセラーがチームで情報を共有することがあります。そのときは、本人や保護者に理由を説明して相談することとされています</Cite>。知られたくない相手がいるときは、話す前に先生に伝えてください。<Cite src="laws-konin-shinrishi">公認心理師の資格を持つカウンセラーには、正当な理由がないかぎり秘密を漏らしてはならない義務が法律で定められています</Cite>。
+            </p>
+          </div>
+        </li>
+        <li class="step-item">
+          <span class="step-num" aria-hidden="true">3</span>
+          <div class="step-body">
+            <h3>住んでいる地域の相談窓口（役所・精神保健福祉センター・法務局）</h3>
+            <p>
+              <Cite src="cao-notalone">住んでいる都道府県や市区町村（自治体）には、困りごとの相談窓口があります。相談窓口には秘密を守るきまり（守秘義務）があり、本人の同意（「いいです」と言うこと）がないかぎり、話した内容がほかの人に知られることはありません</Cite>。<Cite src="mext-2016-pdf">2016年の文部科学省の資料によると、都道府県などの精神保健福祉センターでも性別の悩みの相談を受けています</Cite>。<Cite src="moj">差別や、自分が望まないのに性のことをほかの人に言われること（<a href="/glossary/force-outing/">アウティング</a>）で困ったときは、近くの法務局に相談できます</Cite>。
+            </p>
+          </div>
+        </li>
+        <li class="step-item">
+          <span class="step-num" aria-hidden="true">4</span>
+          <div class="step-body">
+            <h3>支援団体・当事者のグループ</h3>
+            <p>
+              <Cite src="jspn-5">同じような経験がある人たちのグループでは、本人や保護者が参加して悩みを分かち合えます</Cite>。団体や相談先の一覧は<a href="/resources/">関連サイト</a>から探せます。
+            </p>
+            <a class="step-link" href="/resources/">関連サイトを見る →</a>
+          </div>
+        </li>
+        <li class="step-item">
+          <span class="step-num" aria-hidden="true">5</span>
+          <div class="step-body">
+            <h3>病院・クリニック（医療機関）</h3>
+            <p>
+              <Cite src="jspn-5">こころのケアもからだの治療も、すべて受けなければならないものではありません。年齢などの条件もあるので、受けたい治療があるときは、医師と相談しながら決めます</Cite>。病院を調べたいときは、<a href="/clinics/">医療機関の一覧</a>から探せます。
+            </p>
+            <a class="step-link" href="/clinics/">医療機関の一覧を見る →</a>
+          </div>
+        </li>
+        <li class="step-item">
+          <span class="step-num" aria-hidden="true">6</span>
+          <div class="step-body">
+            <h3>家族に話す前に考えること</h3>
+            <p>
+              家族は一番近くにいる相手ですが、どう受け止めるか予想しにくいこともあります。<Cite src="jspn-5">家族に伝えたときにどのような状況になるかを具体的に考え、今の状況で伝えるかどうかもふくめて無理のない時期や伝え方を選べます</Cite>。まわりの人に読んでほしい案内は<a href="/allies/">周囲の人へ</a>にあります。
+            </p>
+            <a class="step-link" href="/allies/">周囲の人へ →</a>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="notice" aria-labelledby="no-obligation">
+      <h2 id="no-obligation">無理に話さなくていいです</h2>
+      <p>
+        安全でないと感じる相手に、無理に話す必要はありません。自分の性のことを人に伝えること（<a href="/glossary/coming-out/">カミングアウト</a>）は義務ではありません。話すかどうか、だれに・いつ話すかは、すべてあなたが選べます。
+      </p>
+    </section>
+
+    <nav class="word-chips entry-related" aria-label="関係があるページ">
+      <a class="word-chip" href="/start/">はじめての方へ</a>
+      <a class="word-chip" href="/coming-out/">カミングアウト入門</a>
+      <a class="word-chip" href="/allies/">周囲の人へ</a>
+      <a class="word-chip" href="/safety/">安全とこころ</a>
+      <a class="word-chip" href="/resources/">関連サイト</a>
+    </nav>
+
+    <References route="/easy/" />
+  </article>
+</BaseLayout>

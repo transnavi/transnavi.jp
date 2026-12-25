@@ -1,4 +1,32 @@
 # Which references (and in what order = display number) appear on each page.
+/easy/:
+  - jspn-5
+  - jspn-guideline
+  - transnavi-db
+  - cao-rikaizoshin-qa
+  - mext-2016-pdf
+  - moj
+  - who-icd11
+  - gdb-ja-am-i-trans
+  - gdb-en-am-i-trans
+  - mhlw
+  - yorisoi
+  - yorisoi-n4
+  - yorisoi-n2
+  - yorisoi-guidance-2026
+  - yorisoi-n1
+  - yorisoi-en
+  - mhlw-mamorouyo
+  - lifelink-inochisos
+  - childline-tel
+  - mhlw-sns
+  - childline-chat
+  - comarigoto-sexual-minority
+  - fdma-119
+  - mext
+  - laws-konin-shinrishi
+  - cao-notalone
+  - gov-online-9110
 /work/:
   - no-harassment-sogi
   - mhlw-diversity
