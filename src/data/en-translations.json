@@ -5705,6 +5705,7 @@
   "取り込み時の不具合（「建設中」の表示、誤字、HTMLタグの残り、直接的すぎる表現）を整え、冒頭に医師への相談をうながす注意書きを加えました。": "We fixed issues from the import (an \"under construction\" notice, typos, leftover HTML tags, and overly blunt wording) and added a note at the top encouraging readers to consult a doctor.",
   "取手市": "Toride City",
   "取手市 / 〒300-1512 茨城県取手市藤代1076": "Toride City / 〒300-1512 1076 Fujishiro, Toride, Ibaraki",
+  "手引き（PDF）": "Guide (PDF)",
   "手引きページ": "Guide pages",
   "手術 / 確認済み": "Surgery / verified",
   "手術 / 要確認": "Surgery / confirmation required",
