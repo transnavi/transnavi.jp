@@ -882,3 +882,159 @@ harima-koseki-yearly:
   title: 年別戸籍診断書数（2005〜2026年）
   type: web
   url: https://annojo.hatenablog.com/entry/2026/12/24/020416
+laws-koseki:
+  lang: ja
+  publisher: デジタル庁e-Gov法令検索
+  title: 戸籍法（昭和22年法律第224号）
+  type: web
+  url: https://laws.e-gov.go.jp/law/322AC0000000224/
+laws-kaji:
+  lang: ja
+  publisher: デジタル庁e-Gov法令検索
+  title: 家事事件手続法（平成23年法律第52号）
+  type: web
+  url: https://laws.e-gov.go.jp/law/423AC0000000052/
+laws-minsohiyo:
+  lang: ja
+  publisher: デジタル庁e-Gov法令検索
+  title: 民事訴訟費用等に関する法律（昭和46年法律第40号）
+  type: web
+  url: https://laws.e-gov.go.jp/law/346AC0000000040/
+courts-kaji-qa:
+  lang: ja
+  publisher: 裁判所（最高裁判所）
+  title: 裁判手続 家事事件Q&A
+  type: web
+  url: https://www.courts.go.jp/saiban/qa/qa_kazi/index.html
+moj-furigana:
+  lang: ja
+  publisher: 法務省
+  title: 戸籍にフリガナが記載されます
+  type: web
+  url: https://www.moj.go.jp/MINJI/furigana/index.html
+courts-furigana:
+  lang: ja
+  publisher: 裁判所（最高裁判所）
+  title: 名の振り仮名の変更許可（家事事件の手続案内）
+  type: web
+  url: https://www.courts.go.jp/saiban/syurui/syurui_kazi/kazi_25_13/index.html
+moj-koseki:
+  lang: ja
+  publisher: 法務省
+  title: 戸籍
+  type: web
+  url: https://www.moj.go.jp/MINJI/koseki.html
+tokyo-kasai-name:
+  lang: ja
+  publisher: 東京家庭裁判所
+  title: 名の変更許可
+  type: web
+  url: https://www.courts.go.jp/tokyo-f/vc-files/tokyo-f/01NEW/kaji/23_nanohenkou_s.pdf
+courts-kasai-list:
+  lang: ja
+  publisher: 裁判所（最高裁判所）
+  title: 申立書提出先一覧（家庭裁判所）
+  type: web
+  url: https://www.courts.go.jp/saiban/tetuzuki/kasai/index.html
+courts-kaji-guide:
+  lang: ja
+  publisher: 裁判所（最高裁判所）
+  title: 家事手続案内
+  type: web
+  url: https://www.courts.go.jp/saiban/syurui/syurui_kazi/kazi_02-01/index.html
+courts-kaji:
+  lang: ja
+  publisher: 裁判所（最高裁判所）
+  title: 家事事件
+  type: web
+  url: https://www.courts.go.jp/saiban/syurui/syurui_kazi/index.html
+courts-betsu1:
+  lang: ja
+  publisher: 裁判所（最高裁判所）
+  title: 審判手続一般
+  type: web
+  url: https://www.courts.go.jp/saiban/syurui/syurui_kazi/kazi_02/index.html
+courts-name-form:
+  lang: ja
+  publisher: 裁判所（最高裁判所）
+  title: 名の変更許可の申立書
+  type: web
+  url: https://www.courts.go.jp/saiban/syosiki/syosiki_kazisinpan/syosiki_01_20/index.html
+moj-koseki-r6:
+  lang: ja
+  publisher: 法務省
+  title: 戸籍法の一部を改正する法律について（令和6年3月1日施行）
+  type: web
+  url: https://www.moj.go.jp/MINJI/minji04_00082.html
+mitaka-name-faq:
+  lang: ja
+  publisher: 三鷹市
+  title: よくある質問と回答：名前を変えたい場合
+  type: web
+  url: https://www.city.mitaka.lg.jp/c_faq/062/062292.html
+courts-betsu1-form:
+  lang: ja
+  publisher: 裁判所（最高裁判所）
+  title: 家事審判申立書（別表第一）
+  type: web
+  url: https://www.courts.go.jp/vc-files/courts/file2/2019_betsu1shinpan_m.pdf
+tokyo-kasai-saiban:
+  lang: ja
+  publisher: 東京家庭裁判所
+  title: 裁判手続を利用する方へ
+  type: web
+  url: https://www.courts.go.jp/tokyo-f/saiban/index.html
+courts-denshinoufu:
+  lang: ja
+  publisher: 裁判所（最高裁判所）
+  title: 保管金の電子納付について
+  type: web
+  url: https://www.courts.go.jp/saiban/online/denshinouhu/index.html
+mcclinic-name-change:
+  lang: ja
+  publisher: 自由が丘MCクリニック
+  title: 性同一性障害gidの改名について
+  type: web
+  url: https://www.gid-mcclinic.com/process/name-change/
+harima-gid:
+  lang: ja
+  publisher: はりまメンタルクリニック
+  title: 性別違和 性別不合について
+  type: web
+  url: https://www.harimamental.com/gender-identity-disorder/
+courts-koukoku:
+  lang: ja
+  publisher: 裁判所（最高裁判所）
+  title: 即時抗告
+  type: web
+  url: https://www.courts.go.jp/saiban/syurui/syurui_kazi/kazi_05_2/index.html
+ota-name:
+  lang: ja
+  publisher: 大田区
+  title: 氏や名の変更について
+  type: web
+  url: https://www.city.ota.tokyo.jp/faq/bunya/koseki_j/about_koseki/uzinohenko.html
+takamatsu-name:
+  lang: ja
+  publisher: 高松市
+  title: 氏名の変更届
+  type: web
+  url: https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/shomei/koseki/shimin20250806.html
+kashiwazaki-name:
+  lang: ja
+  publisher: 柏崎市
+  title: "氏名は変更できますか?届け出には何が必要ですか?"
+  type: web
+  url: https://www.city.kashiwazaki.lg.jp/soshikiichiran/shiminseikatsubu/shiminka/3/faq/8/2744.html
+osaka-name:
+  lang: ja
+  publisher: 大阪市
+  title: 名の変更届
+  type: web
+  url: https://www.city.osaka.lg.jp/shimin/page/0000369894.html
+minami-koseki:
+  lang: ja
+  publisher: 美波町
+  title: 戸籍届出
+  type: web
+  url: https://www.town.minami.lg.jp/docs/467.html

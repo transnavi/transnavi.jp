@@ -52,9 +52,90 @@ const faqLd = {
     <section aria-labelledby="rename">
       <h2 id="rename">名前の変更（改名）</h2>
       <p>
-        改名は、<strong>家庭裁判所</strong>に「名の変更許可」を申し立てて行います。<Cite src="courts-2">許可には「正当な事由」が必要で、トランスの場合は、<a href="/glossary/gender-dysphoria/">性別違和</a>や、その名前を通称として使ってきた実績などが考慮されることがあります</Cite>。
+        <Cite src={['laws-koseki', 'courts-kaji-qa']}>戸籍の名（下の名前）を変えるには、<strong>家庭裁判所</strong>で「名の変更許可」を得たあと、市区町村役場に届け出ます</Cite>。<Cite src="courts-2">許可の要件である「正当な事由」は、名を変えないと社会生活に支障を来す場合を指し、個人的な趣味や感情、信仰上の希望だけでは足りないとされています</Cite>。<Cite src={['courts-kaji-qa', 'mcclinic-name-change']}>改名は戸籍の性別変更とは別の手続きで、性別を変えていなくても申し立てられます</Cite>。
       </p>
-      <p>戸籍の性別を変えなくても、改名だけを行うことはできます。</p>
+      <p>
+        <Cite src="moj-furigana">2025年5月26日の改正戸籍法施行で戸籍に氏名の振り仮名が加わり</Cite>、<Cite src={['laws-koseki', 'courts-2']}>名を変えるときは読み方が同じでも「名の振り仮名」の変更許可もあわせて必要になりました</Cite>（<Cite src="laws-koseki">文字の読み方として一般に認められているものに限られます</Cite>）。<Cite src="laws-koseki">文字はそのままで読み方だけを変える場合は「名の振り仮名の変更許可」を申し立てます</Cite>が、<Cite src="courts-furigana">施行から1年以内に届出がなく本籍地の市区町村長が記載した振り仮名に限り、一度だけ家庭裁判所の許可なしで役場へ変更を届け出られます（可否は役場で確認できます）</Cite>。
+      </p>
+
+      <h3 id="rename-who">申し立てられる人</h3>
+      <ul class="assure-list assure-list-plain">
+        <li><strong>国籍</strong>：<Cite src="moj-koseki">戸籍は日本国民について編製される制度のため、日本国籍のある人が対象です</Cite>（外国籍の人の法的な手続きは<a href="/transition/#foreigners">日本で暮らす外国籍の人へ</a>）。</li>
+        <li><strong>15歳以上</strong>：<Cite src={['courts-2', 'laws-kaji']}>未成年でも、法定代理人によらず本人が単独で申し立てられます</Cite>。</li>
+        <li><strong>15歳未満</strong>：<Cite src="courts-2">法定代理人が申し立てます</Cite>。<Cite src={['courts-2', 'courts-kaji-qa']}>父母の共同親権にある場合は原則として父母が連名で申し立て、私的な合意だけで一方の親に委ねることはできません</Cite>。<Cite src="courts-kaji-qa">提出は郵送でもでき、窓口へ父母がそろって行く必要はありませんが、提出後に双方への照会や来庁を求められることがあります</Cite>。<Cite src={['courts-kaji-qa', 'courts-2']}>他方の同意が得られないときは、家庭裁判所で「親権行使者の指定」の調停・審判を受ければ単独で申し立てられます</Cite>。</li>
+      </ul>
+
+      <h3 id="rename-step1">ステップ1：書類・資料と費用を準備する</h3>
+      <div class="prose">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">用意するもの</th>
+              <th scope="col">内容・注意点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>名の変更許可の申立書（1通）</td>
+              <td><Cite src={['tokyo-kasai-name', 'courts-name-form']}>書式と記入例は裁判所サイトに掲載されています</Cite>。</td>
+            </tr>
+            <tr>
+              <td>申立人の戸籍謄本（全部事項証明書・1通）</td>
+              <td><Cite src={['courts-2', 'tokyo-kasai-name']}>東京家裁では発行後3か月以内</Cite>。<Cite src="moj-koseki-r6">「広域交付」（2024年3月開始）により、本人や父母などが顔写真付き身分証を持参すれば最寄りの市区町村窓口でも取得できます（郵送・代理人は不可）</Cite>。</td>
+            </tr>
+            <tr>
+              <td>変更の理由を証する資料</td>
+              <td><Cite src="courts-2">通称名の使用実績を示す資料など（申立時または事情を聴かれる日に提出・提示）</Cite>。<Cite src="tokyo-kasai-name">東京家裁の案内ではA4判の原寸コピーを提出して原本は期日に持参し、マイナンバー記載箇所は黒塗りします</Cite>。</td>
+            </tr>
+            <tr>
+              <td>親権行使者の指定を証する書面</td>
+              <td><Cite src="courts-2">15歳未満で、裁判手続により親権行使者が指定されている場合のみ（審判書謄本と確定証明書、または調停調書謄本）</Cite>。</td>
+            </tr>
+            <tr>
+              <td>収入印紙800円分</td>
+              <td><Cite src={['mitaka-name-faq', 'laws-minsohiyo', 'courts-betsu1-form']}>手数料として申立書に貼付します（押印・消印はしない）</Cite>。</td>
+            </tr>
+            <tr>
+              <td>連絡用の郵便切手（または保管金）</td>
+              <td><Cite src={['courts-2', 'tokyo-kasai-name']}>金額・券種は裁判所ごとに異なります（例：東京家裁の2024年10月版案内では500円×2枚・110円×7枚の計1,770円分）</Cite>。<Cite src={['courts-2', 'courts-denshinoufu']}>利用者登録のうえPay-easy対応のネットバンキングやATMで電子納付もできます</Cite>。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        <Cite src="tokyo-kasai-saiban">庁舎内で印紙や切手を販売していない裁判所もあるため、事前に郵便局などで購入しておきます</Cite>（全体の費用は<a href="/cost/">お金のこと・費用の全体像</a>へ）。
+      </p>
+      <p>
+        <Cite src={['harima-gid', 'mcclinic-name-change']}><a href="/glossary/gender-dysphoria/">性別違和</a>・<a href="/glossary/gender-incongruence/">性別不合</a>を診る精神科やジェンダー外来（<a href="/clinics/">医療機関</a>）では、診察後に改名用の<a href="/glossary/diagnosis-certificate/">診断書</a>を作成しているところがあります</Cite>。<Cite src="mcclinic-name-change">ただ、診断書があっても通称名の資料がないとすぐには認められない事例があるため、通称名宛ての郵便物や公共料金の名義資料などもあわせて用意しておくと進めやすいと医療機関から案内されています</Cite>（通称名の使い方は<a href="/everyday/">日常の場面</a>・<a href="/school/">学校でのこと</a>・<a href="/work/">働くこと</a>へ）。
+      </p>
+
+      <h3 id="rename-step2">ステップ2：住所地の家庭裁判所に申し立てる</h3>
+      <p>
+        <Cite src={['tokyo-kasai-name', 'laws-kaji', 'courts-kasai-list']}>申立先は住所地を管轄する家庭裁判所で、裁判所サイトの「申立書提出先一覧（家庭裁判所）」で確認できます</Cite>。<Cite src="courts-kaji-guide">各家裁の「家事手続案内」（1件おおむね20分以内）では手順や費用・添付書類の説明を受けられます（法律相談や身上相談には応じられません）</Cite>。<Cite src={['courts-kaji', 'courts-kaji-qa']}>家事事件は2026年12月時点でオンライン申立ての対象外のため（2028年6月までに対象となる予定）、窓口への持参か郵送で提出します</Cite>。
+      </p>
+
+      <h3 id="rename-step3">ステップ3：照会・審問と審判</h3>
+      <p>
+        <Cite src="courts-kaji">家事審判は非公開です</Cite>。<Cite src={['courts-betsu1', 'courts-kaji-qa', 'courts-name-form', 'courts-2']}>提出後は必要に応じて書面照会や追加書類の提出依頼、参与員による聴取、裁判官による審問（直接事情を聴く手続き）を経て</Cite>、<Cite src={['courts-betsu1', 'laws-kaji']}>審判が出され告知されます（審判前は取下げも可能）</Cite>。
+      </p>
+      <p>
+        <Cite src="courts-name-form">照会や呼出しには必ず応じてください</Cite>。<Cite src="laws-kaji">期日に連続2回出頭しないときや陳述せず退席したときは、取下げとみなされるおそれがあります</Cite>。<Cite src="courts-kaji-qa">遠方で出向くのが難しい場合など、裁判所が相当と認めるときはウェブ会議で期日手続を受けられます</Cite>。
+      </p>
+
+      <h3 id="rename-step4">ステップ4：許可後に市区町村役場へ「名の変更届」を出す</h3>
+      <p>
+        <Cite src={['laws-koseki', 'ota-name', 'takamatsu-name']}>許可が出たら、本人の本籍地または届出人の所在地（住所地など）の市区町村役場に「名の変更届」を出します。受理されると届出の日から効力が生じ、戸籍の名と名の振り仮名が変わります</Cite>。<Cite src={['laws-koseki', 'takamatsu-name', 'courts-kaji-qa']}>届出人は15歳以上なら本人、15歳未満は法定代理人です（共同親権の場合は届出も父母の双方が行うのが原則です）</Cite>。具体的な扱いは届出先の役場に確認してください。
+      </p>
+      <ul class="assure-list assure-list-plain">
+        <li><strong>提出書類</strong>：<Cite src={['laws-koseki', 'takamatsu-name', 'osaka-name']}>署名した名の変更届書（窓口で入手、または自治体サイトからA4白紙に印刷）</Cite>と、<Cite src={['ota-name', 'kashiwazaki-name']}>名の変更許可審判書謄本</Cite>です。<Cite src={['laws-kaji', 'kashiwazaki-name']}>「確定証明書」は不要</Cite>で、<Cite src="moj-koseki-r6">本籍地以外の役場へ出す場合も戸籍謄本の添付は原則不要です</Cite>。</li>
+        <li><strong>本人確認・提出方法</strong>：<Cite src={['kashiwazaki-name', 'minami-koseki']}>窓口ではマイナンバーカードや運転免許証などの提示を求められることがありますが、手元にない場合も申し出て届け出られます</Cite>。<Cite src={['osaka-name', 'takamatsu-name']}>時間外窓口（宿日直など）や郵送でも出せ、後日開庁日に審査のうえ受理が決まります</Cite>。</li>
+        <li><strong>期限・反映日数</strong>：<Cite src="takamatsu-name">届出期限はありませんが、2025年5月26日前の審判書など変更後の名の振り仮名がない審判書では受理されないため、あらためて名と名の振り仮名の変更許可を得る必要があります</Cite>。<Cite src="takamatsu-name">住民票や戸籍への反映には日数がかかります（例：高松市では10日程度）</Cite>。その後の名義変更は下の「<a href="#after">変更したあとにすること</a>」へ。</li>
+      </ul>
+
+      <h3 id="rename-appeal">却下された場合（即時抗告）</h3>
+      <p>
+        <Cite src={['laws-kaji', 'courts-koukoku', 'courts-betsu1']}>「却下」の審判が出た場合、告知を受けた日の翌日から2週間以内なら、高等裁判所に再審理を求める「即時抗告」ができます（過ぎると却下が確定します）</Cite>。<Cite src={['courts-koukoku', 'laws-minsohiyo']}>元の家庭裁判所に、抗告状1通、理由を証する証拠書類、収入印紙1,200円分、郵便切手（または保管金）を提出します</Cite>。進め方は弁護士や専門団体（<a href="/support/">相談先</a>・<a href="/resources/">関連サイト</a>）に相談できます。
+      </p>
     </section>
 
     <section aria-labelledby="gender">
