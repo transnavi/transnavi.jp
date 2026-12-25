@@ -1607,5 +1607,231 @@
       "lang": "ja",
       "id": "tokyorainbowpride"
     }
+  ],
+  "/nonbinary/": [
+    {
+      "title": "新たな履歴書の様式例（性別欄は任意記載）",
+      "url": "https://www.mhlw.go.jp/content/11601000/000769679.pdf",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-rirekisho"
+    },
+    {
+      "title": "多様な人材が活躍できる職場環境に関する企業の事例集",
+      "url": "https://www.mhlw.go.jp/content/000630004.pdf",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-workplace-cases"
+    },
+    {
+      "title": "職員のための性自認及び性的指向に関するハンドブック",
+      "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/2278_r1handbook",
+      "publisher": "東京都総務局人権部",
+      "lang": "ja",
+      "id": "tokyo-sogi-handbook"
+    },
+    {
+      "title": "東京大学における性的指向と性自認の多様性に関する行動ガイドライン",
+      "url": "https://www.u-tokyo.ac.jp/content/400286863.pdf",
+      "publisher": "東京大学",
+      "lang": "ja",
+      "id": "utokyo-sogi-guideline"
+    },
+    {
+      "title": "性別の取扱いの変更（家事事件の手続案内）",
+      "url": "https://www.courts.go.jp/saiban/syurui/syurui_kazi/kazi_06_23/index.html",
+      "publisher": "裁判所（最高裁判所）",
+      "lang": "ja",
+      "id": "courts"
+    },
+    {
+      "title": "次期個人番号カードタスクフォース 最終とりまとめ",
+      "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/58b82d5b-338d-4f5b-be7e-7b771135e2c3/0d7a6b39/20240318_meeting_mynumber-card-renewal_outline_06.pdf",
+      "publisher": "デジタル庁",
+      "lang": "ja",
+      "id": "digital-myna-tf"
+    },
+    {
+      "title": "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るためのデジタル社会形成基本法等の一部を改正する法律",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240607046.htm",
+      "publisher": "衆議院",
+      "lang": "ja",
+      "id": "shugiin-act46-2024"
+    },
+    {
+      "title": "マイナンバーカードの健康保険証利用（マイナ保険証）について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_08277.html",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-myna-hokensho"
+    },
+    {
+      "title": "マイナンバーカードの健康保険証利用についてよくある質問",
+      "url": "https://www.mhlw.go.jp/stf/newpage_40406.html",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-myna-faq"
+    },
+    {
+      "title": "資格確認書について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_45470.html",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-shikaku"
+    },
+    {
+      "title": "こんな時、パスポートQ&A",
+      "url": "https://www.mofa.go.jp/mofaj/toko/passport/pass_4.html",
+      "publisher": "外務省",
+      "lang": "ja",
+      "id": "mofa-passport-qa"
+    },
+    {
+      "title": "日本国内及び国外でパスポートに関する申請手続きに通常必要な書類",
+      "url": "https://www.mofa.go.jp/mofaj/toko/passport/pass_5.html",
+      "publisher": "外務省",
+      "lang": "ja",
+      "id": "mofa-passport-docs"
+    },
+    {
+      "title": "性同一性障害や性的指向・性自認に係る、児童生徒に対するきめ細かな対応等の実施について（教職員向け）",
+      "url": "https://www.mext.go.jp/b_menu/houdou/28/04/__icsFiles/afieldfile/2016/04/01/1369211_01.pdf",
+      "publisher": "文部科学省",
+      "lang": "ja",
+      "id": "mext-2016-pdf"
+    },
+    {
+      "title": "性別不合に関する診断と治療のガイドライン（第5版）",
+      "url": "https://www.jspn.or.jp/uploads/uploads/files/activity/gid_guideline_no6_20251119.pdf",
+      "publisher": "日本精神神経学会・日本GI（性別不合）学会",
+      "lang": "ja",
+      "id": "jspn-guideline-5-pdf"
+    },
+    {
+      "title": "大学等における性的指向・性自認の多様な在り方の理解増進に向けて",
+      "url": "https://www.jasso.go.jp/gakusei/about/publication/lgbt_shiryo.html",
+      "publisher": "独立行政法人日本学生支援機構",
+      "lang": "ja",
+      "id": "jasso-sogi"
+    },
+    {
+      "title": "発行物・啓発ツール",
+      "url": "https://www.waseda.jp/inst/gscenter/guide/document/",
+      "publisher": "早稲田大学ジェンダー・セクシュアリティ・センター",
+      "lang": "ja",
+      "id": "waseda-gscenter-docs"
+    },
+    {
+      "title": "職場におけるパワーハラスメント対策等",
+      "url": "https://www.mhlw.go.jp/content/11900000/001338359.pdf",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-5"
+    },
+    {
+      "title": "性的指向・ジェンダーアイデンティティ（性自認）を理由とする偏見や差別をなくしましょう",
+      "url": "https://www.moj.go.jp/JINKEN/jinken04_00126.html",
+      "publisher": "法務省（人権擁護局）",
+      "lang": "ja",
+      "id": "moj"
+    },
+    {
+      "title": "名の変更許可（家事事件の手続案内）",
+      "url": "https://www.courts.go.jp/saiban/syurui/syurui_kazi/kazi_06_20/index.html",
+      "publisher": "裁判所（最高裁判所）",
+      "lang": "ja",
+      "id": "courts-2"
+    },
+    {
+      "title": "性別違和、性別不合（性同一性障害）",
+      "url": "https://www.harimamental.com/gender/",
+      "publisher": "はりまメンタルクリニック",
+      "lang": "ja",
+      "id": "harima-gender"
+    },
+    {
+      "title": "旅券手数料の改定",
+      "url": "https://www.mofa.go.jp/mofaj/files/100976346.pdf",
+      "publisher": "外務省",
+      "lang": "ja",
+      "id": "mofa-passport-fee"
+    },
+    {
+      "title": "旅券（パスポート）用写真についてのお知らせ",
+      "url": "https://www.mofa.go.jp/mofaj/files/100171389.pdf",
+      "publisher": "外務省",
+      "lang": "ja",
+      "id": "mofa-passport-photo"
+    },
+    {
+      "title": "Standards of Care for the Health of Transgender and Gender Diverse People, Version 8 (WPATH SOC-8)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9553112/",
+      "publisher": "World Professional Association for Transgender Health (WPATH) / International Journal of Transgender Health",
+      "lang": "en",
+      "id": "pmc-standards-of-care"
+    },
+    {
+      "title": "性別不合に関する診断と治療のガイドライン（第5版）",
+      "url": "https://www.jspn.or.jp/modules/advocacy/index.php?content_id=23",
+      "publisher": "日本精神神経学会（JSPN）",
+      "lang": "ja",
+      "id": "jspn-guideline"
+    },
+    {
+      "title": "No.1122 医療費控除の対象となる医療費",
+      "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1122.htm",
+      "publisher": "国税庁",
+      "lang": "ja",
+      "id": "nta-medical-deduction"
+    },
+    {
+      "title": "TG+NBの会とは",
+      "url": "https://tgnb.tokyo/",
+      "publisher": "TG+NBの会",
+      "lang": "ja",
+      "id": "tgnb-tokyo"
+    },
+    {
+      "title": "label X",
+      "url": "https://ftxmtx-x-gender.com/",
+      "publisher": "label X",
+      "lang": "ja",
+      "id": "label-x"
+    },
+    {
+      "title": "団体紹介",
+      "url": "https://24zzz-lgbt.com/about/",
+      "publisher": "一般社団法人にじーず",
+      "lang": "ja",
+      "id": "nijizu-about"
+    },
+    {
+      "title": "にじーず",
+      "url": "https://24zzz-lgbt.com/",
+      "publisher": "一般社団法人にじーず",
+      "lang": "ja",
+      "id": "nijizu-home"
+    },
+    {
+      "title": "GSセンターとは",
+      "url": "https://www.waseda.jp/inst/gscenter/",
+      "publisher": "早稲田大学ジェンダー・セクシュアリティ・センター",
+      "lang": "ja",
+      "id": "waseda-gscenter"
+    },
+    {
+      "title": "電話相談窓口（よりそいホットライン）｜まもろうよ こころ",
+      "url": "https://www.mhlw.go.jp/mamorouyokokoro/soudan/tel/",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw"
+    },
+    {
+      "title": "ジェンダー医療センター",
+      "url": "https://www.hosp.tohoku.ac.jp/departments/d3339/",
+      "publisher": "東北大学病院",
+      "lang": "ja",
+      "id": "tohoku-gender"
+    }
   ]
 }

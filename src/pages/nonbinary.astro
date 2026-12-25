@@ -1,0 +1,221 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Cite from '../components/Cite.astro';
+import References from '../components/References.astro';
+---
+
+<BaseLayout
+  title="ノンバイナリー・Xジェンダーの暮らしと手続き - とらんすナビ"
+  description="日本でノンバイナリーやXジェンダーとして暮らすなかで関わる履歴書・公的身分証、学校・職場の手続き、改名・服装・証明写真、身体治療の選び方と費用、居場所の案内。"
+>
+  <article class="article-shell prose">
+    <div class="eyebrow">知る</div>
+    <h1>ノンバイナリー・Xジェンダーの暮らしと手続き</h1>
+    <p class="page-disclaimer">
+      制度と金額は2026年12月時点の情報です。実際の手続きや医療の判断は、各窓口や医師に確認してください。
+    </p>
+    <p class="lead">
+      日本で<a href="/glossary/non-binary/">ノンバイナリー</a>やXジェンダーとして暮らすなかで関わる手続きや選択肢を、具体的な手順と費用から整理します。用語は<a href="/glossary/">用語集</a>を参照してください。
+    </p>
+
+    <section aria-labelledby="forms">
+      <h2 id="forms">履歴書・申請書の性別欄</h2>
+      <ul class="assure-list">
+        <li>
+          <strong>応募書類</strong>：<Cite src="mhlw-rirekisho">厚生労働省の履歴書様式例では性別欄が任意記載で、空欄のまま提出できます。様式例に法的拘束力はありませんが、別様式を使う企業にも就職差別につながる項目を含めないよう留意が求められ</Cite>、<Cite src="mhlw-workplace-cases">エントリーシートに性別欄を設けない企業もあります</Cite>。
+        </li>
+        <li>
+          <strong>自治体窓口</strong>：<Cite src="tokyo-sogi-handbook">東京都の職員向けハンドブックは、不要な性別欄を点検し、設ける場合も自由記述や「回答しない」の選択肢を示す例を挙げています</Cite>。
+        </li>
+        <li>
+          <strong>大学の書類</strong>：<Cite src="utokyo-sogi-guideline">学内書類の性別記入をなくす例がある一方、入試・入学手続きでは戸籍・住民票上の性別が取得され、奨学金申請、通学証明、省庁インターン、学生向け傷害保険金請求など学外団体の指定様式では記載を求められる場合があります</Cite>。
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="id-docs">
+      <h2 id="id-docs">戸籍と公的な身分証</h2>
+      <p>
+        <Cite src="courts">戸籍上の性別の変更を扱う特例法は、別の性別であるとの持続的な確信を持ち、身体的・社会的に他の性別に適合しようとする人を対象に家庭裁判所が審判する制度です。生殖機能を永続的に欠くことを求める要件は、2023年10月25日の最高裁大法廷決定で違憲・無効とされました</Cite>（<a href="/legal-change/">戸籍と名前の変更</a>）。
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">書類</th>
+            <th scope="col">性別・氏名の記載</th>
+            <th scope="col">手続きと確認先</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>住民票記載事項証明書・印鑑登録証明書</strong></td>
+            <td>
+              <Cite src={['utokyo-sogi-guideline', 'tokyo-sogi-handbook']}>住民票には法律上の性別が記載されますが、2016年12月の総務省通知で性別記載のない証明書の発行が認められています</Cite>。
+            </td>
+            <td>
+              <Cite src="tokyo-sogi-handbook">マイナンバー提出の代替書類とする職場もあり、提出先に確認して市区町村窓口で請求できます</Cite>。
+            </td>
+          </tr>
+          <tr>
+            <td><strong>マイナンバーカード</strong></td>
+            <td>
+              <Cite src="digital-myna-tf">現行カードは券面に氏名・生年月日・住所・性別・顔写真を記載します</Cite>。<Cite src={['digital-myna-tf', 'shugiin-act46-2024']}>2024年6月公布の改正法で、次期カードは性別をICチップ記録のみとし券面記載をなくす規定が成立しました</Cite>。
+            </td>
+            <td>
+              <Cite src="shugiin-act46-2024">公布から5年以内の政令で定める日に施行されます（発行済みカードは従前の扱いです）</Cite>。
+            </td>
+          </tr>
+          <tr>
+            <td><strong>マイナ保険証・資格確認書</strong></td>
+            <td>
+              <Cite src={['mhlw-myna-hokensho', 'mhlw-myna-faq']}>従来の健康保険証は2025年12月1日に満了し</Cite>、<Cite src={['mhlw-myna-faq', 'mhlw-shikaku']}>以後はマイナ保険証か、マイナ保険証を持たない人に申請不要・無償で届く資格確認書（有効期限5年以内）を提示します</Cite>。
+            </td>
+            <td>
+              <Cite src="mhlw-myna-faq">マイナ保険証も保険者への申請で利用登録を解除し資格確認書を受け取れます</Cite>。<Cite src={['tokyo-sogi-handbook', 'mhlw-shikaku']}>通称名などの表記は医療保険者に確認します</Cite>。
+            </td>
+          </tr>
+          <tr>
+            <td><strong>パスポート（旅券）</strong></td>
+            <td>
+              <Cite src="mofa-passport-qa">戸籍にもとづき、戸籍上の氏名で発給されます</Cite>。
+            </td>
+            <td>
+              <Cite src="mofa-passport-docs">新規の申請や、戸籍の氏名・性別などが変わったときの申請には戸籍謄本が必要です（オンライン申請は戸籍電子証明書の連携で原本省略可）。変更のない切替申請では不要です</Cite>。
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="school-work">
+      <h2 id="school-work">学校と職場での手続き</h2>
+      <p>
+        小・中・高校での相談先は<a href="/school/">学校でのこと</a>にあります。<Cite src="mext-2016-pdf">文部科学省資料（2016年4月）は、診断がなくても、医療機関との相談の状況や本人・保護者の意向を踏まえた支援が可能とし</Cite>、<Cite src="jspn-guideline-5-pdf">『性別不合に関する診断と治療のガイドライン（第5版）』も、学校の対応判断に診断は本来不要で、カミングアウトや明示的な性別移行をしなくても不要な性別区分の見直しや選び直しの自由が重要としています</Cite>。
+      </p>
+      <p>
+        <Cite src="jasso-sogi">大学等向けには日本学生支援機構（JASSO）の資料があり</Cite>、各校の方針は<a href="/guidelines/">SOGIガイドライン</a>から探せます。<Cite src="utokyo-sogi-guideline">東京大学のガイドライン（2026年4月策定）では、入学当初からの通称名使用（学生証を含み再発行手数料免除）、学位記・成績証明書・在学証明書の性別記載なし、2026年度からの学務システム参照画面での性別欄非表示予定、オールジェンダー更衣室、健康診断の「フリー枠」を定めています</Cite>。<Cite src="waseda-gscenter-docs">早稲田大学のように「だれでもトイレ」の設備マップを公開する例もあります</Cite>。
+      </p>
+      <p>
+        <Cite src="utokyo-sogi-guideline">職場では労働者名簿の法定事項に氏名・性別があるため人事への届出は必要ですが</Cite>、<Cite src="mhlw-workplace-cases">社員の目に触れる書類の性別欄を白塗りにする例</Cite>や、<Cite src="tokyo-sogi-handbook">通称名使用</Cite>、<Cite src={['mhlw-workplace-cases', 'tokyo-sogi-handbook']}>男女区別のない服装規定や希望する制服・作業服の着用を認める職場もあります</Cite>（<a href="/everyday/">日常の場面</a>・<a href="/work/">働くこと</a>）。
+      </p>
+      <p>
+        <Cite src="mhlw-5">労働施策総合推進法と指針により、<a href="/glossary/sogi/">SOGI</a>に関する侮辱的な言動、<a href="/glossary/force-outing/">アウティング</a>、カミングアウトの禁止・強要はパワハラ防止措置の対象です。2026年10月1日からは顧客・取引先等からのカスタマーハラスメント（SOGIに関する侮辱・暴露・開示の強要や禁止を含む）と、求職者・インターン・教育実習や看護実習等の実習生へのセクハラ防止措置も事業主に義務化されました</Cite>。社外では<Cite src="mhlw-workplace-cases">労働局等の総合労働相談コーナー</Cite>や<Cite src="moj">法務局</Cite>に相談できます。
+      </p>
+    </section>
+
+    <section aria-labelledby="name-appearance">
+      <h2 id="name-appearance">通称名・改名と服装・証明写真</h2>
+      <p>
+        呼称は<a href="/pronouns/">一人称と呼ばれ方</a>で扱っています。<Cite src={['courts-2', 'harima-gender']}>戸籍の名（下の名前）は、性別を変えずに単独で変更を申し立てられます</Cite>（<a href="/legal-change/">戸籍と名前の変更</a>）。
+      </p>
+      <ul class="assure-list assure-list-plain">
+        <li>
+          <strong>申立先・申立人</strong>：<Cite src="courts-2">住所地の家庭裁判所に申し立てます（15歳以上は本人、15歳未満は法定代理人で、共同親権は原則父母連名です）</Cite>。
+        </li>
+        <li>
+          <strong>費用</strong>：<Cite src="courts-2">収入印紙800円分と連絡用の郵便切手（または保管金の電子納付）です</Cite>。
+        </li>
+        <li>
+          <strong>要件・書類</strong>：<Cite src="courts-2">社会生活上の支障という「正当な事由」が必要で、申立書・戸籍謄本に、通称名の永年使用資料（審問日等に提示を求める場合あり）</Cite>や<Cite src="harima-gender"><a href="/glossary/gender-dysphoria/">性別違和</a>・<a href="/glossary/gender-incongruence/">性別不合</a>の診断書</Cite>などを添えます。
+        </li>
+        <li>
+          <strong>振り仮名</strong>：<Cite src="courts-2">漢字のみを変えて同じ読みを続ける場合も、名と振り仮名の両方の変更許可が必要です</Cite>。
+        </li>
+      </ul>
+      <p>
+        <Cite src="mofa-passport-docs">改名後に有効な旅券を持つ人は、変更後の戸籍謄本（オンライン申請は原本省略可）で再申請します</Cite>。
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">旅券の区分（2026年7月1日以降申請分）</th>
+            <th scope="col">電子申請</th>
+            <th scope="col">窓口申請</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><Cite src="mofa-passport-qa">18歳以上（10年旅券のみ）</Cite></td>
+            <td><Cite src="mofa-passport-fee">8,900円</Cite></td>
+            <td><Cite src="mofa-passport-fee">9,300円</Cite></td>
+          </tr>
+          <tr>
+            <td><Cite src="mofa-passport-docs">18歳以上（変更前の満了日を引き継ぐ残存有効期間同一旅券）</Cite></td>
+            <td><Cite src="mofa-passport-fee">5,400円</Cite></td>
+            <td><Cite src="mofa-passport-fee">5,800円</Cite></td>
+          </tr>
+          <tr>
+            <td><Cite src="mofa-passport-fee">18歳未満（5年旅券のみ）</Cite></td>
+            <td><Cite src="mofa-passport-fee">4,400円</Cite></td>
+            <td><Cite src="mofa-passport-fee">4,800円</Cite></td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        バインダー等の安全基準は<a href="/presentation/">見た目と、毎日のこと</a>にあります。<Cite src="utokyo-sogi-guideline">大学の授業や式典に多様なアイデンティティにもとづく服装で参加できると明記する例があり</Cite>、<Cite src="mhlw-5">職場でも合理的な理由なく一方の性にのみ苦痛を強いる服装ルールは男女雇用機会均等法の趣旨に反し望ましくないと示されています</Cite>。<Cite src="mofa-passport-photo">パスポート写真（外務省2025年3月規格：6か月以内・正面・無帽・無背景・輪郭露出）では、タートルネックやフードで輪郭が隠れるもの、ウィッグ等で実際の容姿や雰囲気が変わるもの、目元に前髪やつけまつげ・まつげエクステ（影を含む）がかかるものは不適当とされます</Cite>。
+      </p>
+    </section>
+
+    <section aria-labelledby="medical">
+      <h2 id="medical">身体治療の選び方と費用</h2>
+      <p>
+        <Cite src="jspn-guideline-5-pdf">日本の第5版ガイドラインは、<a href="/glossary/gender-binarism/">性別二元論</a>にあてはまらないノンバイナリーの当事者も少なくないと記しています。身体的治療については、十分に理解したうえで、どの治療をどの順番で受けるかを自分で決められるとしています</Cite>。<Cite src="pmc-standards-of-care">WPATH『ケア基準第8版（SOC-8）』第8章も、社会的移行なしでのホルモン療法・手術の検討や、術式の結果に不可欠な場合を除きホルモン療法なしで手術を検討することを推奨しています</Cite>。
+      </p>
+      <p>
+        <Cite src="jspn-guideline-5-pdf">第5版ガイドラインでは、<a href="/glossary/afab/">出生時に女性を割り当てられた人（AFAB）</a>がホルモン療法なしで<a href="/glossary/mastectomy/">乳房切除術</a>（18歳以上）のみを受ける選択や、<a href="/glossary/amab/">出生時に男性を割り当てられた人（AMAB）</a>が<a href="/glossary/orchiectomy/">精巣摘除術</a>（18歳以上）を行い経過を見る選択などが示されています</Cite>（詳細は<a href="/hrt-effects/">ホルモン療法</a>・<a href="/surgery/">手術</a>・<a href="/hair-removal/">脱毛</a>・<a href="/voice/">声の練習</a>へ）。<Cite src="jspn-guideline-5-pdf">同ガイドラインでは診断を精神科医1名で行い、適応の意見書を2名（精神科医2名、または精神科医1名と公認心理師・臨床心理士1名）が作成して医療チーム（手術は適応判定会議）で検討します</Cite>。<Cite src={['courts', 'jspn-guideline-5-pdf']}>戸籍の性別変更の申立てには2人以上の医師の診断書が必要で、同ガイドラインは日本GI学会認定医またはそれに準じた精神科医2名の診断の一致を求めています</Cite>（自由診療との違いは<a href="/transition/">性別移行</a>、受診先は<a href="/clinics/">医療機関</a>へ）。
+      </p>
+      <ul class="assure-list">
+        <li>
+          <strong>変化の切り分け</strong>：<Cite src="pmc-standards-of-care">『SOC-8』によれば、AMABのエストロゲン療法では乳房発達の可能性を避けられず、AFABのテストステロン療法でひげを求める場合は陰核肥大が避けられず、不可逆的な声の低下も伴いやすいとされます</Cite>。
+        </li>
+        <li>
+          <strong>健康管理と妊孕性</strong>：<Cite src="pmc-standards-of-care">低用量のホルモン療法は影響が十分に記録されていないため、循環器と骨の経過観察を検討するよう勧められています</Cite>。<Cite src="jspn-guideline-5-pdf">精巣・卵巣の摘出後について、第5版ガイドラインは薬を減らせるとしつつ、骨粗鬆症などを考慮して生涯続けるべきとしており</Cite>、<Cite src="pmc-standards-of-care">補充しない場合は『SOC-8』が循環器・筋骨格系への影響やカルシウム・ビタミンD補給等を医師と検討するよう求めています。開始前に<a href="/fertility/">妊孕性</a>と温存も確認します</Cite>。
+        </li>
+      </ul>
+      <p>
+        <Cite src="jspn-guideline">性別適合手術は2018年から保険適用が認められている一方、ホルモン療法は自費です</Cite>。<Cite src="tohoku-gender">実際に保険の対象になるのは、認定施設で受ける乳房切除術で、手術前にホルモン療法を受けていない場合だけだと東北大学病院は案内しています</Cite>（くわしくは<a href="/cost/">費用の全体像</a>へ）。<Cite src="nta-medical-deduction">医療費控除では診療・治療費や治療に必要な医薬品代、通院費が対象となるため</Cite>、領収書を保管して税務署で確認します。
+      </p>
+    </section>
+
+    <section aria-labelledby="places">
+      <h2 id="places">同じ立場の人と出会える場</h2>
+      <ul class="assure-list">
+        <li>
+          <strong>TG+NBの会</strong>：<Cite src="tgnb-tokyo">トランスジェンダーとノンバイナリーの自助グループで、性別違和のある人など（18歳以上、高校在学中は不可）を対象に、毎月第3土曜14時〜16時に大宮会場とオンライン同時中継で開いています。参加には予約が必要です</Cite>。
+        </li>
+        <li>
+          <strong>label X</strong>：<Cite src="label-x">Xジェンダー（中性・無性・両性・不定性など）や性別違和のセルフヘルプ団体で、ウェブで2013・2014年の講演会の記録を公開しています（サイトのお知らせの最終更新は2023年2月）</Cite>。
+        </li>
+        <li>
+          <strong>一般社団法人にじーず</strong>：<Cite src={['nijizu-about', 'nijizu-home']}>10代〜23歳のLGBT（かもしれない人を含む）向けオープンデーを、全国拠点とスマートフォン・PCで参加できるオンラインで定期開催しています</Cite>。
+        </li>
+        <li>
+          <strong>学内の居場所</strong>：<Cite src="waseda-gscenter">早稲田大学のGSセンター</Cite>や<Cite src="utokyo-sogi-guideline">東京大学のセイファースペース</Cite>のように学内拠点を設ける大学もあります。
+        </li>
+      </ul>
+      <p>
+        地域団体やサークルは<a href="/resources/">関連サイト</a>のタグ（「ノンバイナリー」「当事者会」「居場所」など）や地域で絞り込め、<a href="/map/">地図で探す</a>でも確認できます。<Cite src="mhlw">無料電話相談には24時間の「よりそいホットライン」（0120-279-338、福島県は0120-279-226、音声ガイダンスで専門対応を選択可）や18歳までの「チャイルドライン」（0120-99-7777、毎日16時〜21時、12月29日〜1月3日休止）</Cite>があり、ほかは<a href="/support/">相談先</a>にあります。
+      </p>
+    </section>
+
+    <nav class="word-chips entry-related" aria-label="関連ページ">
+      <a class="word-chip" href="/everyday/">日常の場面</a>
+      <a class="word-chip" href="/legal-change/">戸籍と名前の変更</a>
+      <a class="word-chip" href="/work/">働くこと・職場でのこと</a>
+      <a class="word-chip" href="/school/">学校でのこと</a>
+      <a class="word-chip" href="/pronouns/">一人称と呼ばれ方</a>
+      <a class="word-chip" href="/hrt-effects/">ホルモン療法で起きること</a>
+      <a class="word-chip" href="/surgery/">移行のための手術</a>
+      <a class="word-chip" href="/cost/">お金のこと・費用の全体像</a>
+      <a class="word-chip" href="/support/">相談先</a>
+    </nav>
+    <References route="/nonbinary/" />
+  </article>
+</BaseLayout>
+
+<style>
+  /* keep row headings from collapsing to one character per line on phones */
+  tbody td:first-child {
+    min-inline-size: 6.5em;
+  }
+</style>

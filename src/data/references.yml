@@ -882,3 +882,143 @@ harima-koseki-yearly:
   title: 年別戸籍診断書数（2005〜2026年）
   type: web
   url: https://annojo.hatenablog.com/entry/2026/12/24/020416
+mhlw-workplace-cases:
+  lang: ja
+  publisher: 厚生労働省
+  title: 多様な人材が活躍できる職場環境に関する企業の事例集
+  type: web
+  url: https://www.mhlw.go.jp/content/000630004.pdf
+tokyo-sogi-handbook:
+  lang: ja
+  publisher: 東京都総務局人権部
+  title: 職員のための性自認及び性的指向に関するハンドブック
+  type: web
+  url: https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/2278_r1handbook
+utokyo-sogi-guideline:
+  lang: ja
+  publisher: 東京大学
+  title: 東京大学における性的指向と性自認の多様性に関する行動ガイドライン
+  type: web
+  url: https://www.u-tokyo.ac.jp/content/400286863.pdf
+digital-myna-tf:
+  lang: ja
+  publisher: デジタル庁
+  title: 次期個人番号カードタスクフォース 最終とりまとめ
+  type: web
+  url: >-
+    https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/58b82d5b-338d-4f5b-be7e-7b771135e2c3/0d7a6b39/20240318_meeting_mynumber-card-renewal_outline_06.pdf
+shugiin-act46-2024:
+  lang: ja
+  publisher: 衆議院
+  title: >-
+    情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るためのデジタル社会形成基本法等の一部を改正する法律
+  type: web
+  url: https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240607046.htm
+mhlw-myna-hokensho:
+  lang: ja
+  publisher: 厚生労働省
+  title: マイナンバーカードの健康保険証利用（マイナ保険証）について
+  type: web
+  url: https://www.mhlw.go.jp/stf/newpage_08277.html
+mhlw-myna-faq:
+  lang: ja
+  publisher: 厚生労働省
+  title: マイナンバーカードの健康保険証利用についてよくある質問
+  type: web
+  url: https://www.mhlw.go.jp/stf/newpage_40406.html
+mhlw-shikaku:
+  lang: ja
+  publisher: 厚生労働省
+  title: 資格確認書について
+  type: web
+  url: https://www.mhlw.go.jp/stf/newpage_45470.html
+mofa-passport-qa:
+  lang: ja
+  publisher: 外務省
+  title: こんな時、パスポートQ&A
+  type: web
+  url: https://www.mofa.go.jp/mofaj/toko/passport/pass_4.html
+mofa-passport-docs:
+  lang: ja
+  publisher: 外務省
+  title: 日本国内及び国外でパスポートに関する申請手続きに通常必要な書類
+  type: web
+  url: https://www.mofa.go.jp/mofaj/toko/passport/pass_5.html
+mext-2016-pdf:
+  lang: ja
+  publisher: 文部科学省
+  title: 性同一性障害や性的指向・性自認に係る、児童生徒に対するきめ細かな対応等の実施について（教職員向け）
+  type: web
+  url: https://www.mext.go.jp/b_menu/houdou/28/04/__icsFiles/afieldfile/2016/04/01/1369211_01.pdf
+jspn-guideline-5-pdf:
+  lang: ja
+  publisher: 日本精神神経学会・日本GI（性別不合）学会
+  title: 性別不合に関する診断と治療のガイドライン（第5版）
+  type: web
+  url: https://www.jspn.or.jp/uploads/uploads/files/activity/gid_guideline_no6_20251119.pdf
+jasso-sogi:
+  lang: ja
+  publisher: 独立行政法人日本学生支援機構
+  title: 大学等における性的指向・性自認の多様な在り方の理解増進に向けて
+  type: web
+  url: https://www.jasso.go.jp/gakusei/about/publication/lgbt_shiryo.html
+waseda-gscenter-docs:
+  lang: ja
+  publisher: 早稲田大学ジェンダー・セクシュアリティ・センター
+  title: 発行物・啓発ツール
+  type: web
+  url: https://www.waseda.jp/inst/gscenter/guide/document/
+harima-gender:
+  lang: ja
+  publisher: はりまメンタルクリニック
+  title: 性別違和、性別不合（性同一性障害）
+  type: web
+  url: https://www.harimamental.com/gender/
+mofa-passport-fee:
+  lang: ja
+  publisher: 外務省
+  title: 旅券手数料の改定
+  type: web
+  url: https://www.mofa.go.jp/mofaj/files/100976346.pdf
+mofa-passport-photo:
+  lang: ja
+  publisher: 外務省
+  title: 旅券（パスポート）用写真についてのお知らせ
+  type: web
+  url: https://www.mofa.go.jp/mofaj/files/100171389.pdf
+tgnb-tokyo:
+  lang: ja
+  publisher: TG+NBの会
+  title: TG+NBの会とは
+  type: web
+  url: https://tgnb.tokyo/
+label-x:
+  lang: ja
+  publisher: label X
+  title: label X
+  type: web
+  url: https://ftxmtx-x-gender.com/
+nijizu-about:
+  lang: ja
+  publisher: 一般社団法人にじーず
+  title: 団体紹介
+  type: web
+  url: https://24zzz-lgbt.com/about/
+nijizu-home:
+  lang: ja
+  publisher: 一般社団法人にじーず
+  title: にじーず
+  type: web
+  url: https://24zzz-lgbt.com/
+waseda-gscenter:
+  lang: ja
+  publisher: 早稲田大学ジェンダー・セクシュアリティ・センター
+  title: GSセンターとは
+  type: web
+  url: https://www.waseda.jp/inst/gscenter/
+tohoku-gender:
+  lang: ja
+  publisher: 東北大学病院
+  title: ジェンダー医療センター
+  type: web
+  url: https://www.hosp.tohoku.ac.jp/departments/d3339/
