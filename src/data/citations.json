@@ -386,6 +386,370 @@
       "publisher": "厚生労働省",
       "lang": "ja",
       "id": "no-harassment-sogi"
+    },
+    {
+      "title": "iPhoneでプライベートブラウズを有効にする／解除する",
+      "url": "https://support.apple.com/ja-jp/HT203036",
+      "publisher": "Appleサポート",
+      "lang": "ja",
+      "id": "apple-private-browsing"
+    },
+    {
+      "title": "iPadでプライベートブラウズのオン／オフを切り替える",
+      "url": "https://support.apple.com/ja-jp/111769",
+      "publisher": "Appleサポート",
+      "lang": "ja",
+      "id": "apple-ipad-private"
+    },
+    {
+      "title": "シークレットモードでブラウジングする",
+      "url": "https://support.google.com/chrome/answer/95464?hl=ja",
+      "publisher": "Google Chromeヘルプ",
+      "lang": "ja",
+      "id": "chrome-incognito"
+    },
+    {
+      "title": "Microsoft Edgeのプライバシーに関するホワイトペーパー",
+      "url": "https://learn.microsoft.com/ja-jp/microsoft-edge/privacy-whitepaper/",
+      "publisher": "Microsoft Learn",
+      "lang": "ja",
+      "id": "edge-privacy"
+    },
+    {
+      "title": "Chromeの閲覧履歴を確認、削除する",
+      "url": "https://support.google.com/chrome/answer/95589?hl=ja",
+      "publisher": "Google Chromeヘルプ",
+      "lang": "ja",
+      "id": "chrome-history"
+    },
+    {
+      "title": "ゲストとしてChromeを使用する",
+      "url": "https://support.google.com/chrome/answer/6130773?hl=ja",
+      "publisher": "Google Chromeヘルプ",
+      "lang": "ja",
+      "id": "chrome-guest"
+    },
+    {
+      "title": "iPhoneでSafariの閲覧履歴、キャッシュ、Cookieを消去する",
+      "url": "https://support.apple.com/ja-jp/105082",
+      "publisher": "Appleサポート",
+      "lang": "ja",
+      "id": "apple-safari-history"
+    },
+    {
+      "title": "アクティビティを削除する",
+      "url": "https://support.google.com/accounts/answer/465?hl=ja",
+      "publisher": "Googleアカウントヘルプ",
+      "lang": "ja",
+      "id": "google-myactivity"
+    },
+    {
+      "title": "プライバシーの設定（LINEヤフープライバシーセンター）",
+      "url": "https://privacy.lycorp.co.jp/ja/setting/",
+      "publisher": "LINEヤフー株式会社",
+      "lang": "ja",
+      "id": "lycorp-setting"
+    },
+    {
+      "title": "ユニバーサルクリップボードを使ってAppleデバイス間でコピー＆ペーストする",
+      "url": "https://support.apple.com/ja-jp/HT209460",
+      "publisher": "Appleサポート",
+      "lang": "ja",
+      "id": "apple-universal-clipboard"
+    },
+    {
+      "title": "iPhoneやiPadで通知機能を使う",
+      "url": "https://support.apple.com/ja-jp/108781",
+      "publisher": "Appleサポート",
+      "lang": "ja",
+      "id": "apple-notifications"
+    },
+    {
+      "title": "Androidで通知を管理する",
+      "url": "https://support.google.com/android/answer/9079661?hl=ja",
+      "publisher": "Androidヘルプ",
+      "lang": "ja",
+      "id": "android-notifications"
+    },
+    {
+      "title": "iCloud写真を設定・使用する",
+      "url": "https://support.apple.com/ja-jp/108782",
+      "publisher": "Appleサポート",
+      "lang": "ja",
+      "id": "apple-icloud-photos"
+    },
+    {
+      "title": "iPhoneやiPadでファミリー共有を設定する方法",
+      "url": "https://support.apple.com/ja-jp/108380",
+      "publisher": "Appleサポート",
+      "lang": "ja",
+      "id": "apple-family-sharing"
+    },
+    {
+      "title": "ペアレンタルコントロールを設定してお子様のiPhoneやiPadを管理する",
+      "url": "https://support.apple.com/ja-jp/105121",
+      "publisher": "Appleサポート",
+      "lang": "ja",
+      "id": "apple-parental-controls"
+    },
+    {
+      "title": "App Storeの購入済みコンテンツのリストでアプリを表示／非表示にする",
+      "url": "https://support.apple.com/ja-jp/108091",
+      "publisher": "Appleサポート",
+      "lang": "ja",
+      "id": "apple-hide-purchases"
+    },
+    {
+      "title": "ファミリー共有グループで位置情報を共有する",
+      "url": "https://support.apple.com/ja-jp/105107",
+      "publisher": "Appleサポート",
+      "lang": "ja",
+      "id": "apple-findmy-family"
+    },
+    {
+      "title": "Share your location in Find My on iPhone",
+      "url": "https://support.apple.com/ja-jp/105122",
+      "publisher": "Appleサポート",
+      "lang": "en",
+      "id": "apple-findmy-stop"
+    },
+    {
+      "title": "個人情報安全性チェックを使用する（個人の安全ユーザガイド）",
+      "url": "https://support.apple.com/ja-jp/guide/personal-safety/ips2aad835e1/web",
+      "publisher": "Appleサポート",
+      "lang": "ja",
+      "id": "apple-safety-check"
+    },
+    {
+      "title": "個人情報安全性チェックに関するFAQ（個人の安全ユーザガイド）",
+      "url": "https://support.apple.com/ja-jp/guide/personal-safety/ips5f85e089f/1.0/web/1.0",
+      "publisher": "Appleサポート",
+      "lang": "ja",
+      "id": "apple-safety-check-faq"
+    },
+    {
+      "title": "ファミリーリンクでのアカウント管理について",
+      "url": "https://support.google.com/families/answer/7101025?hl=ja",
+      "publisher": "Googleファミリーリンクヘルプ",
+      "lang": "ja",
+      "id": "google-familylink"
+    },
+    {
+      "title": "お子様のデバイスの位置情報を管理する",
+      "url": "https://support.google.com/families/answer/7103413?hl=ja",
+      "publisher": "Googleファミリーリンクヘルプ",
+      "lang": "ja",
+      "id": "google-familylink-location"
+    },
+    {
+      "title": "Googleマップで現在地を共有する",
+      "url": "https://support.google.com/maps/answer/7326816?hl=ja",
+      "publisher": "Googleマップヘルプ",
+      "lang": "ja",
+      "id": "google-maps-location"
+    },
+    {
+      "title": "iPhoneまたはiPadでiCloud共有写真ライブラリを使う方法",
+      "url": "https://support.apple.com/ja-jp/118229",
+      "publisher": "Appleサポート",
+      "lang": "ja",
+      "id": "apple-shared-library"
+    },
+    {
+      "title": "iPhone、iPad、Mac、Apple Vision Proで非表示アルバムに写真を隠す",
+      "url": "https://support.apple.com/ja-jp/104987",
+      "publisher": "Appleサポート",
+      "lang": "ja",
+      "id": "apple-hide-photos"
+    },
+    {
+      "title": "iPhoneやiPadで写真を削除する",
+      "url": "https://support.apple.com/ja-jp/104967",
+      "publisher": "Appleサポート",
+      "lang": "ja",
+      "id": "apple-delete-photos"
+    },
+    {
+      "title": "パートナーとGoogleフォトライブラリを共有する",
+      "url": "https://support.google.com/photos/answer/7378858?hl=ja",
+      "publisher": "Googleフォトヘルプ",
+      "lang": "ja",
+      "id": "google-photos-partner"
+    },
+    {
+      "title": "機密性の高い写真や動画をGoogleフォトのロックされたフォルダで保護する",
+      "url": "https://support.google.com/photos/answer/10694388?hl=ja",
+      "publisher": "Googleフォトヘルプ",
+      "lang": "ja",
+      "id": "google-photos-locked"
+    },
+    {
+      "title": "写真や動画を削除、復元する",
+      "url": "https://support.google.com/photos/answer/6128858?hl=ja",
+      "publisher": "Googleフォトヘルプ",
+      "lang": "ja",
+      "id": "google-photos-trash"
+    },
+    {
+      "title": "LINEヤフープライバシーポリシー",
+      "url": "https://www.lycorp.co.jp/ja/company/privacypolicy/",
+      "publisher": "LINEヤフー株式会社",
+      "lang": "ja",
+      "id": "lycorp-privacy"
+    },
+    {
+      "title": "パーソナルデータの取得（LINEヤフープライバシーセンター）",
+      "url": "https://privacy.lycorp.co.jp/ja/acquisition/",
+      "publisher": "LINEヤフー株式会社",
+      "lang": "ja",
+      "id": "lycorp-acquisition"
+    },
+    {
+      "title": "悩みがある方・困っている方へ（まもろうよこころ）",
+      "url": "https://www.mhlw.go.jp/mamorouyokokoro/",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-mamorouyo"
+    },
+    {
+      "title": "SNS相談（まもろうよこころ）",
+      "url": "https://www.mhlw.go.jp/mamorouyokokoro/soudan/sns/",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-soudan-sns"
+    },
+    {
+      "title": "マイナンバーカードの健康保険証利用（マイナ保険証）について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_08277.html",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-myna-hokensho"
+    },
+    {
+      "title": "マイナンバーカードの健康保険証利用についてよくある質問",
+      "url": "https://www.mhlw.go.jp/stf/newpage_40406.html",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-faq"
+    },
+    {
+      "title": "資格確認書について（マイナ保険証を使わない場合の受診方法）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_45470.html",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-sikaku"
+    },
+    {
+      "title": "スマートフォンのマイナ保険証利用について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_60802.html",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-smartphone-myna"
+    },
+    {
+      "title": "No.1119医療費控除に関する手続について",
+      "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1119.htm",
+      "publisher": "国税庁",
+      "lang": "ja",
+      "id": "nta-medical-notice"
+    },
+    {
+      "title": "医療費通知情報とはどのような情報ですか。",
+      "url": "https://faq.myna.go.jp/faq/show/4911?site_domain=default",
+      "publisher": "デジタル庁（マイナポータルよくあるご質問）",
+      "lang": "ja",
+      "id": "myna-faq-4911"
+    },
+    {
+      "title": "医療費のお知らせをお送りします",
+      "url": "https://www.city.nerima.tokyo.jp/kurashi/nenkinhoken/kokuminkenkohoken/iryohitekiseikajigyo/iryouhinoosirase.html",
+      "publisher": "練馬区",
+      "lang": "ja",
+      "id": "nerima-kokuho"
+    },
+    {
+      "title": "医療費のお知らせの一斉発送は終了しました",
+      "url": "https://www.kyoukaikenpo.or.jp/event/g5-cat591/",
+      "publisher": "全国健康保険協会（協会けんぽ）",
+      "lang": "ja",
+      "id": "kyoukaikenpo-notice"
+    },
+    {
+      "title": "医療費通知情報は家族分も閲覧できますか。",
+      "url": "https://faq.myna.go.jp/faq/show/5114?site_domain=default",
+      "publisher": "デジタル庁（マイナポータルよくあるご質問）",
+      "lang": "ja",
+      "id": "myna-faq-5114"
+    },
+    {
+      "title": "01代理人を新規登録する",
+      "url": "https://img.myna.go.jp/manual/03-07/0116.html",
+      "publisher": "デジタル庁（マイナポータル操作マニュアル）",
+      "lang": "ja",
+      "id": "myna-agent-manual"
+    },
+    {
+      "title": "マイナポータルでわたしの情報の閲覧が可能な代理人設定を行っているＤＶ加害者にわたしの情報を閲覧されないようにするには",
+      "url": "https://faq.myna.go.jp/faq/show/7516?site_domain=default",
+      "publisher": "デジタル庁（マイナポータルよくあるご質問）",
+      "lang": "ja",
+      "id": "myna-faq-7516"
+    },
+    {
+      "title": "郵便局留・郵便私書箱",
+      "url": "https://www.post.japanpost.jp/service/sisho/",
+      "publisher": "日本郵便",
+      "lang": "ja",
+      "id": "japanpost-kyokudome"
+    },
+    {
+      "title": "営業所受け取りサービス",
+      "url": "https://www.kuronekoyamato.co.jp/ytc/customer/send/services/tc-receive/",
+      "publisher": "ヤマト運輸",
+      "lang": "ja",
+      "id": "yamato-center"
+    },
+    {
+      "title": "e受取アシスト（ゆうパックの受け取りを便利にするサービス）",
+      "url": "https://www.post.japanpost.jp/service/e_assist/",
+      "publisher": "日本郵便",
+      "lang": "ja",
+      "id": "japanpost-eassist"
+    },
+    {
+      "title": "Chromebookが職場または学校で管理されているか確認する",
+      "url": "https://support.google.com/chromebook/answer/1331549?hl=ja",
+      "publisher": "Chromebookヘルプ",
+      "lang": "ja",
+      "id": "chromebook-managed"
+    },
+    {
+      "title": "監視対象のiPhone、iPad、Mac、Apple Vision Proをお使いの場合",
+      "url": "https://support.apple.com/ja-jp/HT202837",
+      "publisher": "Appleサポート",
+      "lang": "ja",
+      "id": "apple-supervised"
+    },
+    {
+      "title": "Chromeブラウザが管理対象かどうかを確認する",
+      "url": "https://support.google.com/chrome/answer/9281740?hl=ja",
+      "publisher": "Google Chromeヘルプ",
+      "lang": "ja",
+      "id": "chrome-managed"
+    },
+    {
+      "title": "Microsoft Edge Browser Policy Documentation（InPrivateModeAvailability）",
+      "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-policies/inprivatemodeavailability",
+      "publisher": "Microsoft Learn",
+      "lang": "ja",
+      "id": "edge-inprivate-policy"
+    },
+    {
+      "title": "管理者は誰ですか？",
+      "url": "https://support.google.com/accounts/answer/6208960?hl=ja",
+      "publisher": "Googleアカウントヘルプ",
+      "lang": "ja",
+      "id": "google-admin"
     }
   ],
   "/school/": [

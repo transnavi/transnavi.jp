@@ -61,6 +61,58 @@
   - ncbi-expecting-rejection-understanding
   - mhlw
   - no-harassment-sogi
+  - apple-private-browsing
+  - apple-ipad-private
+  - chrome-incognito
+  - edge-privacy
+  - chrome-history
+  - chrome-guest
+  - apple-safari-history
+  - google-myactivity
+  - lycorp-setting
+  - apple-universal-clipboard
+  - apple-notifications
+  - android-notifications
+  - apple-icloud-photos
+  - apple-family-sharing
+  - apple-parental-controls
+  - apple-hide-purchases
+  - apple-findmy-family
+  - apple-findmy-stop
+  - apple-safety-check
+  - apple-safety-check-faq
+  - google-familylink
+  - google-familylink-location
+  - google-maps-location
+  - apple-shared-library
+  - apple-hide-photos
+  - apple-delete-photos
+  - google-photos-partner
+  - google-photos-locked
+  - google-photos-trash
+  - lycorp-privacy
+  - lycorp-acquisition
+  - mhlw-mamorouyo
+  - mhlw-soudan-sns
+  - mhlw-myna-hokensho
+  - mhlw-faq
+  - mhlw-sikaku
+  - mhlw-smartphone-myna
+  - nta-medical-notice
+  - myna-faq-4911
+  - nerima-kokuho
+  - kyoukaikenpo-notice
+  - myna-faq-5114
+  - myna-agent-manual
+  - myna-faq-7516
+  - japanpost-kyokudome
+  - yamato-center
+  - japanpost-eassist
+  - chromebook-managed
+  - apple-supervised
+  - chrome-managed
+  - edge-inprivate-policy
+  - google-admin
 /school/:
   - mext
   - mext-2016
