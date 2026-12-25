@@ -1,0 +1,298 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Cite from '../components/Cite.astro';
+import References from '../components/References.astro';
+---
+
+<BaseLayout
+  title="胸の手術（乳房切除・胸オペ） - とらんすナビ"
+  description="胸の手術（乳房切除術・胸オペ・トップサージェリー）の術式と選び方、診断書と受診ルート、健康保険の適用条件、費用と公的制度、術後の経過や合併症、安全なバインディングまでをまとめています。"
+>
+  <article class="article-shell">
+    <div class="eyebrow">知る</div>
+    <h1>胸の手術（乳房切除・胸オペ）</h1>
+    <p class="page-disclaimer">
+      情報提供のみを目的としたページです。術式・費用・保険の扱いは施設や時期で変わるため、実際の判断は医師や各窓口に確認してください。
+    </p>
+    <p class="lead">
+      <Cite src={['minamic-ftom', 'yamanashi-prs-gid']}>胸の手術は、乳腺と必要に応じて皮下脂肪や余剰皮膚を除き、平らで男性的な胸の輪郭に整える手術です</Cite>。<Cite src={['yamanashi-prs-gid', 'pmc-double-incision-mastectomy']}>医学的には<a href="/glossary/mastectomy/">乳房切除術</a>や胸壁男性化手術、日常的には「胸オペ」「トップサージェリー」と呼ばれます</Cite>。<Cite src="jspn-5">男性ホルモンでは乳腺がほとんど縮小しないため、胸のふくらみをなくしたいときに選ばれます</Cite>。
+    </p>
+    <p>
+      <Cite src="jspn-5"><a href="/glossary/gaht/">ホルモン療法</a>より先にも、胸の手術単独でも受けられます</Cite>。<Cite src="minamic-ftom">摘出した乳腺は豊胸手術でも元に戻せません</Cite>。<Cite src="mcclinic-risk">乳腺はホルモンを分泌せず、わきのリンパ節も取らないため、ホルモンバランスの乱れや腕の腫れは起きません</Cite>（全体像は<a href="/surgery/">移行のための手術</a>、病院一覧は<a href="/clinics/surgery/">手術ができる病院</a>へ）。
+    </p>
+
+    <section aria-labelledby="methods">
+      <h2 id="methods">術式と選び方</h2>
+      <p>
+        <Cite src="mcclinic-method">硬い乳腺は脂肪吸引では吸えないため、切開して摘出します</Cite>。<Cite src={['mcclinic-method', 'pmc-monstrey-ftm-srs', 'mcclinic-overview', 'mcclinic-breast-small']}>胸の大きさ・下垂・皮膚の弾力をもとに、傷の長さと1回で平らにするかの希望を医師と相談して決めます（大きめでも弾力があり下垂が少なければ傷の小さい方法も候補になります）</Cite>。
+      </p>
+
+      <div tabindex="0" role="region" aria-labelledby="methods-table-caption" class="table-wrapper">
+        <table>
+          <caption id="methods-table-caption">主な術式の比較</caption>
+          <thead>
+            <tr>
+              <th scope="col">術式</th>
+              <th scope="col">向いている胸</th>
+              <th scope="col">切開と乳頭の扱い</th>
+              <th scope="col">傷あと・特徴</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">乳輪下半周切開（U字切開）</th>
+              <td data-label="向いている胸"><Cite src={['pmc-monstrey-ftm-srs', 'gyotoku-gender-center']}>下垂がなく弾力がある胸（主に小さめ）</Cite></td>
+              <td data-label="切開と乳頭の扱い"><Cite src={['mcclinic-breast-small', 'theclinic-ftm']}>乳輪下半分の縁を切り乳腺を摘出（脂肪吸引併用も）</Cite></td>
+              <td data-label="傷あと・特徴"><Cite src={['mcclinic-breast-small', 'mcclinic-complications']}>傷が乳輪の縁におさまり目立ちにくい。乳頭壊死がほぼ起きない</Cite></td>
+            </tr>
+            <tr>
+              <th scope="row">乳輪全周切開（O字・ドーナツ）</th>
+              <td data-label="向いている胸"><Cite src="pmc-monstrey-ftm-srs">皮膚の余りが中程度（Bカップ前後）、または弾力が弱い小さめの胸</Cite></td>
+              <td data-label="切開と乳頭の扱い"><Cite src={['theclinic-ftm', 'mcclinic-ptosis-severe']}>乳輪周囲を円形に切って余剰皮膚も除き、巾着状に縫い縮める</Cite></td>
+              <td data-label="傷あと・特徴"><Cite src={['mcclinic-breast-small', 'mcclinic-ptosis-severe', 'mcclinic-paper4']}>傷は乳輪周囲だが白い傷や放射状のしわが出やすく二次修正が比較的多い</Cite></td>
+            </tr>
+            <tr>
+              <th scope="row">乳房下溝の横切開（ダブルインシジョン）</th>
+              <td data-label="向いている胸"><Cite src={['mcclinic-ptosis-severe', 'pmc-double-incision-mastectomy']}>中〜大きめ、下垂やたるみが強い胸</Cite></td>
+              <td data-label="切開と乳頭の扱い"><Cite src={['mcclinic-ptosis-severe', 'pmc-monstrey-ftm-srs', 'pmc-double-incision-mastectomy']}>乳房下溝などに沿って横に切り乳腺と皮膚を切除。乳頭は縮小し遊離移植などで移動</Cite></td>
+              <td data-label="傷あと・特徴"><Cite src={['mcclinic-ptosis-severe', 'pmc-monstrey-ftm-srs']}>1回で平らにしやすいが横長の傷が残る。乳頭の血流低下や色素・感覚変化のリスクがある</Cite></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>
+        <Cite src={['mcclinic-clinic', 'minamic-ftom']}>中等度の下垂で乳輪を動かさず余剰皮膚だけ切る方法や、逆T字切開などもあります</Cite>。<Cite src={['mcclinic-method', 'mcclinic-ptosis-severe']}>費用と期間は増えますが壊死予防や傷の短縮のため2回に分ける選択肢や、乳頭を残さない仕上げも相談できます</Cite>。
+      </p>
+    </section>
+
+    <section aria-labelledby="process">
+      <h2 id="process">受診の流れと術前の準備</h2>
+      <p>学会ガイドラインに沿う病院と、自由診療の民間クリニックの2ルートがあります（比較は<a href="/transition/">性別移行を知る</a>へ）。</p>
+
+      <h3>ガイドラインに沿うルート（認定施設・大学病院など）</h3>
+      <p>
+        <Cite src="jspn-5">2024年8月改訂のガイドライン第5版では18歳以上が対象です。精神科医1名で性別不合を診断し、2名の意見書（精神科医2名、または精神科医1名と公認心理師・臨床心理士1名）をもとにジェンダー委員会が適応を判定します。意見書か委員会の精神科医のうち1名以上は日本GI学会認定医である必要があり、ガイドラインに沿ってすでにホルモン療法を受けている人は、乳房切除術についての意見書を改めて1通以上（1通だけなら精神科医のもの）用意します</Cite>。
+      </p>
+      <p>
+        <Cite src={['yamanashi-prs-gid', 'kyorin-prs-gid']}>院内に専門精神科医がいない病院（山梨大・行徳総合・杏林大など）は通常の<a href="/glossary/diagnosis-certificate/">診断書</a>だけでは予約できず、外部委員会の承認証明書と紹介状が必要です（待機は2026年12月時点で杏林大が約6か月、山梨大が1年1か月）</Cite>。
+      </p>
+
+      <h3>自由診療の民間クリニックと術前準備</h3>
+      <p>
+        <Cite src={['mcclinic-process', 'mcclinic-overview']}>民間クリニックには、外部の診断書・紹介状なしで院内の診察と同意により受けられる施設や、<a href="/glossary/non-binary/">ノンバイナリー</a>・Xジェンダーの人に対応する施設があります</Cite>。<Cite src="mcclinic-overview">ガイドラインの対象年齢（18歳以上）より若い中学3年生頃から、親権者の承諾を条件に手術する施設もあります</Cite>。<Cite src="mcclinic-process">民間保険の手術給付金は術前の診断が条件になる場合があるため予約前に確認します</Cite>。
+      </p>
+      <p>
+        <Cite src={['kyorin-prs-gid', 'nagumo-price', 'mcclinic-process', 'mcclinic-question']}>術前は血液検査や麻酔科診察を受け、常用薬を申告します。バファリンなど血を固まりにくくする薬は、医師の指示で一時中止します</Cite>。<Cite src={['kyorin-prs-gid', 'mcclinic-process', 'yamanashi-prs-gid']}><a href="/glossary/testosterone/">テストステロン</a>は2〜4週間前（ネビドは3か月前）、低用量ピルなどは1か月前までの休薬を指示する病院があります</Cite>。<Cite src={['mcclinic-question', 'pmc-standards-of-care']}>WPATHのSOC-8は、周術期に性ホルモンを続けても静脈血栓塞栓症は増えないとしており、一律の中断は必要ないと考える施設もあります</Cite>。休薬するかどうかは執刀医の指示に従ってください。<Cite src={['mcclinic-process', 'mcclinic-complications']}>喫煙（加熱式を含む）は乳頭壊死などの、飲酒は再出血の危険を高めます。お酒とたばこは手術1週間前から抜糸まで控え、禁煙はできれば8週間前から始めます</Cite>。
+      </p>
+    </section>
+
+    <section aria-labelledby="insurance">
+      <h2 id="insurance">健康保険の条件と費用</h2>
+      <p>
+        <Cite src={['jspn-5', 'mhlw-shinryo-k475', 'mhlw-shisetsu-kijun-2018']}>2018年4月から公的医療保険の対象になりましたが</Cite>、適用には次の3条件をすべて満たす必要があります。
+      </p>
+      <ul class="assure-list">
+        <li><strong>日本GI学会の認定施設で受けること</strong>：<Cite src={['mhlw-shisetsu-kijun-2018', 'mhlw-chuikyo-2018', 'gi-soc']}>学会が公表している認定施設は全国10施設です（2026年12月時点：岡山大・光生・山梨大・名古屋大・札幌医大・富山大・沖縄県立中部・行徳総合・札幌中央・東京医療センター）。保険で行うには施設基準の届出も必要なため、受け入れの有無を各施設に確認します</Cite>。<Cite src={['kyorin-prs-gid', 'tohoku-gender-center']}>未認定の大学病院（東北大・杏林大など）は自費です</Cite>。</li>
+        <li><Cite src={['jspn-5', 'yamanashi-prs-gid']}><strong>ガイドラインに沿う18歳以上の診断と承認証明書があること</strong></Cite>。</li>
+        <li><strong>ホルモン療法の履歴がないこと</strong>：<Cite src={['jspn-5', 'mhlw-gigi-2018-03-30', 'kyorin-prs-gid', 'gyotoku-gender-center']}>ホルモン製剤は未承認で自費のため、混合診療の禁止により現在・過去の投与歴や個人輸入歴があると全施設で自費になります</Cite>。</li>
+      </ul>
+      <p>
+        <Cite src={['yamanashi-prs-gid', 'gyotoku-gender-center', 'tohoku-gender-center']}>生殖機能をなくす手術の保険適用は自粛中ですが、ホルモン未治療の乳房切除術は山梨大や行徳総合などで保険診療が行われています</Cite>。<Cite src="nagoya-urology-gid">認定施設でも身体的治療をすべて自費とする病院（名古屋大学、2024年1月時点）もあるため、ホルモン開始前に確認します</Cite>。
+      </p>
+
+      <h3>費用の目安と公的制度</h3>
+      <ul class="assure-list assure-list-plain">
+        <li><strong>保険適用（7泊8日前後の入院込み）</strong>：<Cite src={['yamanashi-prs-gid', 'gyotoku-gender-center']}>3割負担で約20万〜30万円（個室代別）</Cite>。<Cite src={['yamanashi-prs-gid', 'mhlw-high-cost', 'kyoukaikenpo-kougaku']}>マイナ保険証か限度額適用認定証で<strong>高額療養費制度</strong>の月額上限（2026年8月〜2027年7月の診療分、70歳未満で総額100万円時、年収約370万〜510万円は約9.3万円、標準報酬月額26万円以下は6万1,500円、住民税非課税は3万6,900円）に抑えられます。2027年8月からは所得区分が細かくなります</Cite>。<Cite src={['kyoukaikenpo-kougaku', 'gyotoku-gender-center', 'tohoku-gender-center']}>食事・個室代や意見書・判定料は対象外です</Cite>。</li>
+        <li><strong>自費・病院（7泊8日前後の入院込み、2026年12月時点）</strong>：<Cite src="gyotoku-gender-center">行徳総合病院74万8,000円（BMI28以上は20万円加算）</Cite>、<Cite src="yamanashi-prs-gid">山梨大学約70万〜80万円（検査2万5,000円別）</Cite>、<Cite src="kyorin-prs-gid">杏林大学約90万円（検査3万3,000円別）</Cite>。</li>
+        <li><strong>自費・日帰りクリニック</strong>：<Cite src={['mcclinic-question', 'nagumo-price', 'nagumo-gidcenter-price']}>下半周切開など68万〜74万2,500円、皮膚切除や乳頭移植を伴う術式77万〜107万8,000円の例があります。麻酔代や血液検査代が含まれるかは施設ごとに確認します</Cite>。<Cite src="theclinic-ftm">脂肪吸引などを併用する美容外科では77万〜220万円台に麻酔代等が加わる例もあります</Cite>。</li>
+      </ul>
+      <p>
+        <Cite src={['mcclinic-question', 'gyotoku-gender-center', 'nagoya-urology-gid', 'mcclinic-process']}>自費手術後の合併症処置も保険外になる施設が多いため、緊急処置や病理検査の追加費用、遠方の交通・宿泊費（2泊以上）も確認します</Cite>。<Cite src={['nta-medical-deduction', 'nta-1120']}><strong>医療費控除</strong>では、年間の医療費から保険金等と10万円（所得200万円未満は5%）を引いた額を確定申告で控除できます</Cite>。<Cite src="mcclinic-tax">胸の手術は治療目的の医療費として控除できると案内するクリニックがあります</Cite>が、国税庁の案内に乳房切除術についての記載はありません。領収書を保管し、対象になるかを税務署で確認してください（<a href="/cost/">お金のこと</a>も参照）。
+      </p>
+    </section>
+
+    <section aria-labelledby="schedule">
+      <h2 id="schedule">入院・日帰りと仕事・学校への復帰</h2>
+      <p>
+        <Cite src={['yamanashi-prs-gid', 'kyorin-prs-gid', 'gyotoku-gender-center']}>病院では<strong>7泊8日前後の入院</strong>が標準です</Cite>。<Cite src={['mcclinic-clinic', 'mcclinic-question', 'mcclinic-process']}>民間クリニックは<strong>日帰り</strong>（手術約3時間・滞在約6時間の例）が多く、遠方や飛行機での受診はドレーン抜去翌日以降に帰れるよう近隣に<strong>2泊以上</strong>泊まります</Cite>。
+      </p>
+      <p>
+        <Cite src={['mcclinic-process', 'mcclinic-overview', 'mcclinic-after-question']}>復帰の目安は、デスクワークが術後3日〜1週間、立ち仕事・力仕事が抜糸後の<strong>1週間〜10日以降</strong>（重い荷物は体に引き寄せて持つ）</Cite>、<Cite src={['mcclinic-deep-faq', 'mcclinic-overview']}>軽いストレッチが3週目頃、筋トレや球技が<strong>1か月以降</strong>です</Cite>。<Cite src={['kyoukaikenpo-shoubyou', 'mcclinic-process']}>勤務先の健康保険では連続3日休んだ後、4日目以降の無給日に<strong>傷病手当金</strong>が出る場合があり（自費でも労務不能証明で対象になりえますが美容目的は対象外のため要事前確認）、休業証明書は医療機関で頼めます</Cite>（<a href="/work/">働くこと・職場でのこと</a>参照）。
+      </p>
+    </section>
+
+    <section aria-labelledby="recovery">
+      <h2 id="recovery">術後の経過と傷あとのケア</h2>
+      <ul class="assure-list">
+        <li><strong>当日〜翌日・ドレーン</strong>：<Cite src={['mcclinic-complications', 'mcclinic-deep-faq']}>再出血予防に安静にし、仰向けで上半身を少し高くして寝ます</Cite>。<Cite src={['mcclinic-drain', 'pmc-double-incision-mastectomy', 'theclinic-ftm', 'mcclinic-after-question']}>排液管（<strong>ドレーン</strong>）は日帰りでは<strong>翌日〜翌々日</strong>に抜く施設が多く（使わない術式もあります）、痛みは内服薬で抑えられ抜去後に軽くなります</Cite>。</li>
+        <li><strong>圧迫固定</strong>：<Cite src={['mcclinic-drain', 'pmc-double-incision-mastectomy', 'pmc-monstrey-ftm-srs', 'mcclinic-complications']}>血腫や水たまり予防に直後から<strong>バストバンド等</strong>を着け、ドレーン抜去後48時間は外さず計<strong>3〜6週間前後</strong>（血腫等は約2週間延長）自己判断で外さず続けます</Cite>。</li>
+        <li><strong>シャワー・抜糸・入浴</strong>：<Cite src={['mcclinic-after-question', 'mcclinic-overview', 'mcclinic-risk']}>下半身シャワーは翌日、全身はドレーン抜去翌日から傷を濡らさず可能です。消毒液は使わず水分を拭いてテープで保護し、<strong>1週間〜10日目</strong>の抜糸翌日から入浴できます。回復まで腕を高く上げないよう控えます</Cite>。</li>
+        <li><strong>傷あと</strong>：<Cite src={['mcclinic-overview', 'pmc-double-incision-mastectomy']}>赤みや硬さは<strong>6か月〜1年（横切開は12〜24か月）</strong>で落ち着きます</Cite>。<Cite src={['jsprs-keloid', 'pmc-double-incision-mastectomy']}>胸の中央はケロイドができやすい場所です。傷が盛り上がる<strong>肥厚性瘢痕</strong>や、まわりに広がる<strong>ケロイド</strong>になったときは、テープやシリコーンシートでの圧迫、ステロイド外用・注射などで治療します</Cite>。<Cite src={['pmc-double-incision-mastectomy', 'nagumo-price']}>乳頭の色抜けには術後6か月以降の医療用タトゥー（両側11万円の例）もあります</Cite>。</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="risks">
+      <h2 id="risks">合併症・修正手術・乳がんリスク</h2>
+      <ul class="assure-list assure-list-plain">
+        <li><strong>血腫（皮下出血）</strong>：<Cite src="mcclinic-complications">多くは当日に片側が強く張って痛むかドレーン出血が急増します。壊死や感染を防ぐため、すぐ執刀医へ連絡し緊急処置を受けます</Cite>。</li>
+        <li><strong>漿液腫（セローマ）・感染・創離開</strong>：<Cite src={['mcclinic-complications', 'mcclinic-aftercare', 'pmc-double-incision-mastectomy']}>1週間以降に液がたまる漿液腫は穿刺排液と圧迫で改善し、感染や傷の開きは抗菌薬や再縫合で治療します</Cite>。</li>
+        <li><strong>乳頭壊死・感覚低下・輪郭の差</strong>：<Cite src={['mcclinic-complications', 'mcclinic-process', 'mcclinic-overview', 'nagumo-gidcenter-opway']}>全周切開・遊離移植・喫煙者では部分壊死や色抜けのリスクが高まります（下半周切開ではまれ）。感覚は6か月〜2年で回復しますが70〜80%にとどまることもあります</Cite>。<Cite src={['mcclinic-complications', 'pmc-double-incision-mastectomy']}>胸郭の左右差や、横切開の両端の盛り上がり（<strong>ドッグイヤー</strong>、高BMIや切除量が多い人で起きやすい）が目立つこともあります</Cite>。</li>
+      </ul>
+      <p>
+        <Cite src={['mcclinic-paper4', 'pmc-monstrey-ftm-srs', 'pmc-double-incision-mastectomy', 'nagumo-gidcenter-opway', 'theclinic-ftm', 'nagumo-gidcenter-price', 'gyotoku-gender-center']}>たるみやドッグイヤー切除、乳頭縮小などの二次修正は海外報告で約8〜25%、乳輪の全周を切る方法では約55%という報告もあり、多くは<strong>術後6か月以降</strong>に行います（1年無料保証や、皮膚切除26万4,000円・乳頭縮小9万〜23万1,000円など施設で異なります）</Cite>。<Cite src={['mcclinic-breast-cancer', 'pmc-monstrey-ftm-srs', 'jjsa-androgen-breast-cancer', 'pmc-standards-of-care', 'mcclinic-question']}>陥没防止で乳頭直下にわずかな乳腺を残すため<a href="/glossary/breast-cancer/">乳がん</a>リスクは残り、継続観察が推奨されます。術前のしこりは病理検査、術後のしこりや家族歴はMRI検査などを相談します</Cite>。
+      </p>
+    </section>
+
+    <section aria-labelledby="checklist">
+      <h2 id="checklist">カウンセリングで確認したいこと</h2>
+      <ul class="assure-list assure-list-plain">
+        <li><Cite src={['mcclinic-method', 'pmc-monstrey-ftm-srs']}>候補の術式と、傷・乳頭の位置や大きさ</Cite></li>
+        <li><Cite src={['jspn-5', 'mcclinic-clinic', 'mcclinic-process']}>執刀医の資格、麻酔科医の有無、緊急入院対応と宿泊日数</Cite></li>
+        <li><Cite src={['yamanashi-prs-gid', 'mcclinic-process']}>必要書類、保険適用の可否、薬の休薬と再開時期</Cite></li>
+        <li><Cite src={['gyotoku-gender-center', 'nagumo-price', 'mcclinic-question', 'mcclinic-complications', 'pmc-double-incision-mastectomy', 'theclinic-ftm', 'nagumo-gidcenter-price']}>検査・加算を含む総額、当日の血腫の夜間連絡先と処置費、修正の保証と料金</Cite></li>
+        <li><Cite src={['mcclinic-drain', 'mcclinic-overview', 'pmc-double-incision-mastectomy', 'pmc-monstrey-ftm-srs', 'mcclinic-process']}>ドレーン抜去・抜糸・通院回数、圧迫期間、休む日数</Cite></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="binding">
+      <h2 id="binding">安全なバインディング（手術前・手術を選ばないとき）</h2>
+      <p>
+        <Cite src={['pointofpride-binding', 'pmc-understanding-the-health', 'pmc-monstrey-ftm-srs', 'mcclinic-binder-relation', 'pmc-double-incision-mastectomy']}>専用の<strong>バインダー（ナベシャツ）</strong>やスポーツブラを使います。長期の強い圧迫は背中の痛み・息苦しさや皮膚の下垂を招き、小さい傷の術式を選びにくくなります（少し上向きにおさえるほうが下垂しにくいとされます）</Cite>。
+      </p>
+      <p>
+        <Cite src={['pointofpride-binding', 'mcclinic-binder-side-effect']}>包帯・ガムテープ・ラップは使わず、迷ったら大きいサイズを選びます。<strong>1日8時間未満</strong>で休む日をつくり、就寝・運動時や痛み・かぶれ時は外します。購入が難しい人へ無償でバインダーを送る海外の団体（Point of Pride）もあります。日本に送れるかは申込時に確認してください</Cite>（<a href="/presentation/#binding">見た目と、毎日のこと</a>・<a href="/library/nonbinary-wiki/binding/">バインディングの安全</a>・<a href="/support/">相談先</a>参照）。
+      </p>
+    </section>
+
+    <nav class="word-chips entry-related" aria-label="関連ページ">
+      <a class="word-chip" href="/surgery/">移行のための手術</a>
+      <a class="word-chip" href="/clinics/surgery/">手術ができる病院をさがす</a>
+      <a class="word-chip" href="/transition/">性別移行を知る</a>
+      <a class="word-chip" href="/cost/">お金のこと・費用の全体像</a>
+      <a class="word-chip" href="/presentation/">見た目と、毎日のこと</a>
+      <a class="word-chip" href="/work/">働くこと・職場でのこと</a>
+      <a class="word-chip" href="/support/">相談先</a>
+    </nav>
+    <References route="/chest-surgery/" />
+  </article>
+</BaseLayout>
+
+<style>
+  .table-wrapper {
+    overflow-x: auto;
+    max-inline-size: 100%;
+    margin-block: 18px;
+    container-type: inline-size;
+  }
+
+  .table-wrapper table {
+    inline-size: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-block-start: 1px solid var(--line);
+    border-inline-start: 1px solid var(--line);
+    font-size: 0.9rem;
+    line-height: 1.55;
+  }
+
+  .table-wrapper caption {
+    caption-side: top;
+    text-align: left;
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: var(--ink-heading);
+    margin-block-end: 8px;
+  }
+
+  .table-wrapper th,
+  .table-wrapper td {
+    border-inline-end: 1px solid var(--line);
+    border-block-end: 1px solid var(--line);
+    padding: 8px 11px;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  .table-wrapper thead {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 1;
+  }
+
+  .table-wrapper thead th {
+    background: linear-gradient(var(--accent-soft), var(--accent-soft)), var(--surface, #fff);
+    color: var(--ink-heading);
+    font-weight: 700;
+  }
+
+  .table-wrapper tbody th {
+    position: sticky;
+    inset-inline-start: 0;
+    background: var(--surface, #fff);
+    font-weight: 700;
+    color: var(--ink-heading);
+    inline-size: 22%;
+  }
+
+  .table-wrapper tbody tr:nth-child(even) td,
+  .table-wrapper tbody tr:nth-child(even) th {
+    background: var(--paper-strong);
+  }
+
+  @container (width < 560px) {
+    .table-wrapper table,
+    .table-wrapper caption,
+    .table-wrapper thead,
+    .table-wrapper tbody,
+    .table-wrapper tr,
+    .table-wrapper th,
+    .table-wrapper td {
+      display: block;
+      inline-size: auto;
+    }
+
+    .table-wrapper table {
+      border: 0;
+    }
+
+    .table-wrapper thead {
+      display: none;
+    }
+
+    .table-wrapper tr {
+      margin-block-end: 14px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow: clip;
+    }
+
+    .table-wrapper tr:last-child {
+      margin-block-end: 0;
+    }
+
+    .table-wrapper th,
+    .table-wrapper td {
+      border-inline-end: 0;
+    }
+
+    .table-wrapper tr td:last-child {
+      border-block-end: 0;
+    }
+
+    .table-wrapper tbody th {
+      position: sticky;
+      inset-block-start: 0;
+      inset-inline-start: auto;
+      inline-size: auto;
+      z-index: 2;
+      background: linear-gradient(var(--accent-soft), var(--accent-soft)), var(--surface, #fff);
+    }
+
+    .table-wrapper td::before {
+      content: attr(data-label) '：';
+      font-weight: 700;
+      color: var(--ink-heading);
+    }
+  }
+</style>

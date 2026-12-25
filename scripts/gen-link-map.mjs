@@ -27,6 +27,7 @@ const NODES = {
   '/presentation/': { label: '見た目', group: 'medical' },
   '/hair-removal/': { label: '脱毛', group: 'medical' },
   '/surgery/': { label: '手術', group: 'medical' },
+  '/chest-surgery/': { label: '胸の手術', group: 'medical' },
   '/cost/': { label: '費用', group: 'medical' },
   '/support/': { label: '相談先', group: 'support' },
   '/clinics/': { label: '医療機関', group: 'support' },
