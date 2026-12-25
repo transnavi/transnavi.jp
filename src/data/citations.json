@@ -309,18 +309,60 @@
       "id": "laws-15-111"
     },
     {
-      "title": "特例法第3条第2項に規定する診断書の記載要領について",
-      "url": "https://www.mhlw.go.jp/general/seido/syakai/sei32/",
-      "publisher": "厚生労働省",
+      "title": "家事事件手続法（平成23年法律第52号）",
+      "url": "https://laws.e-gov.go.jp/law/423AC0000000052/",
+      "publisher": "デジタル庁 e-Gov法令検索",
       "lang": "ja",
-      "id": "mhlw-3-2"
+      "id": "laws-kaji"
     },
     {
-      "title": "性別の取扱いの変更要件の一部を無効とした最高裁令和5年10月25日決定について",
-      "url": "https://www.toben.or.jp/know/iinkai/seibyoudou/column/51025.html",
-      "publisher": "東京弁護士会",
+      "title": "議案審議情報 性同一性障害者の性別の取扱いの特例に関する法律の一部を改正する法律案",
+      "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/217/meisai/m217090217065.htm",
+      "publisher": "参議院",
       "lang": "ja",
-      "id": "toben-5-10-25"
+      "id": "sangiin-217-65"
+    },
+    {
+      "title": "第二一七回 衆第六五号 性同一性障害者の性別の取扱いの特例に関する法律の一部を改正する法律案",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g21705065.htm",
+      "publisher": "衆議院",
+      "lang": "ja",
+      "id": "shugiin-217-65"
+    },
+    {
+      "title": "第220回国会 議案の一覧",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/kaiji220.htm",
+      "publisher": "衆議院",
+      "lang": "ja",
+      "id": "shugiin-220-gian"
+    },
+    {
+      "title": "第222回国会 議案の一覧",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/menu.htm",
+      "publisher": "衆議院",
+      "lang": "ja",
+      "id": "shugiin-222-gian"
+    },
+    {
+      "title": "参考様式 診断書（性同一性障害者の性別の取扱いの特例に関する法律第3条第2項）",
+      "url": "https://www.mhlw.go.jp/general/seido/syakai/sei32/dl/youshiki.pdf",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-3-2-youshiki"
+    },
+    {
+      "title": "性同一性障害者の性別の取扱いの特例に関する法律第3条第2項に規定する医師の診断書に関する当面の取扱いについて",
+      "url": "https://www.mhlw.go.jp/general/seido/syakai/sei32/dl/kankeidantaimuke.pdf",
+      "publisher": "法務省民事局民事第一課・厚生労働省社会・援護局障害保健福祉部精神・障害保健課",
+      "lang": "ja",
+      "id": "mhlw-moj-2023-12-12"
+    },
+    {
+      "title": "性同一性障害特例法3条1項5号規定の合憲性",
+      "url": "https://www.lawlibrary.jp/pdf/z18817009-00-012552687_tkc.pdf",
+      "publisher": "宇多鼓次朗 / TKCローライブラリー 新・判例解説Watch（憲法No.255）",
+      "lang": "ja",
+      "id": "tkc-uda-5gou"
     },
     {
       "title": "性別不合に関する診断と治療のガイドライン（第5版）",
@@ -328,6 +370,48 @@
       "publisher": "日本精神神経学会（JSPN）",
       "lang": "ja",
       "id": "jspn-guideline"
+    },
+    {
+      "title": "性別不合に関する診断と治療のガイドライン（第5版）",
+      "url": "https://www.jspn.or.jp/uploads/uploads/files/activity/gid_guideline_no6_20251119.pdf",
+      "publisher": "日本精神神経学会・日本GI（性別不合）学会",
+      "lang": "ja",
+      "id": "jspn-guideline-5"
+    },
+    {
+      "title": "性同一性障害者の性別の取扱いの特例に関する法律第3条第2項に規定する医師の診断書の記載要領について",
+      "url": "https://www.mhlw.go.jp/general/seido/syakai/sei32/dl/youryou.pdf",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-3-2-youryou"
+    },
+    {
+      "title": "性同一性障害者特例法3条1項2号の性別変更のための非婚要件の合憲性",
+      "url": "https://www.lawlibrary.jp/pdf/z18817009-00-012152298_tkc.pdf",
+      "publisher": "清野幾久子 / TKCローライブラリー 新・判例解説Watch（憲法No.215）",
+      "lang": "ja",
+      "id": "tkc-seino-hikon"
+    },
+    {
+      "title": "民法（明治29年法律第89号）",
+      "url": "https://laws.e-gov.go.jp/law/129AC0000000089/",
+      "publisher": "デジタル庁 e-Gov法令検索",
+      "lang": "ja",
+      "id": "laws-minpo"
+    },
+    {
+      "title": "未成年の子がいる者による性別変更の可否",
+      "url": "https://www.lawlibrary.jp/pdf/z18817009-00-041312149_tkc.pdf",
+      "publisher": "渡邉泰彦 / TKCローライブラリー 新・判例解説Watch（民法（家族法）No.131）",
+      "lang": "ja",
+      "id": "tkc-watanabe-child"
+    },
+    {
+      "title": "性同一性障害特例法における性別変更のための生殖腺摘出要件の合憲性",
+      "url": "https://www.lawlibrary.jp/pdf/z18817009-00-012292431_tkc.pdf",
+      "publisher": "森本直子 / TKCローライブラリー 新・判例解説Watch（憲法No.229）",
+      "lang": "ja",
+      "id": "tkc-morimoto-4gou"
     },
     {
       "title": "外観手術なしで性別変更認める 広島高裁、男性から女性",
@@ -344,6 +428,55 @@
       "id": "lgbtetc-3042"
     },
     {
+      "title": "ノンバイナリーな性自認に合致した法的性別の取扱いに関する憲法学的試論",
+      "url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/107373/hh076_3-4_319.pdf",
+      "publisher": "松岡千紘 / 阪大法学（大阪大学学術情報庫OUKA）",
+      "lang": "ja",
+      "id": "ouka-matsuoka-nonbinary"
+    },
+    {
+      "title": "性同一性障害者の性別の取扱いの特例に関する法律第三条第二項に規定する医師の診断書の記載事項を定める省令（平成16年厚生労働省令第99号）",
+      "url": "https://laws.e-gov.go.jp/law/416M60000100099/",
+      "publisher": "デジタル庁 e-Gov法令検索",
+      "lang": "ja",
+      "id": "laws-mhlw-99"
+    },
+    {
+      "title": "性別変更のための診断書について",
+      "url": "https://www.gid-mcclinic.com/shindannsyo/",
+      "publisher": "自由が丘MCクリニック",
+      "lang": "ja",
+      "id": "mcclinic-shindansho"
+    },
+    {
+      "title": "特例法第3条第2項に規定する診断書の記載要領について",
+      "url": "https://www.mhlw.go.jp/general/seido/syakai/sei32/",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-3-2"
+    },
+    {
+      "title": "ジェンダー医療センター",
+      "url": "https://www.hosp.tohoku.ac.jp/departments/d3339/",
+      "publisher": "東北大学病院",
+      "lang": "ja",
+      "id": "tohoku-gender"
+    },
+    {
+      "title": "ジェンダー外来（GI）のご案内",
+      "url": "https://www.yokohama-mc.or.jp/gender-care-k.html",
+      "publisher": "横浜メンタルクリニック戸塚",
+      "lang": "ja",
+      "id": "yokohama-mc-gi"
+    },
+    {
+      "title": "初診のご案内",
+      "url": "https://www.yokohama-mc.or.jp/first-k.html",
+      "publisher": "横浜メンタルクリニック戸塚",
+      "lang": "ja",
+      "id": "yokohama-mc-first"
+    },
+    {
       "title": "2026年戸籍変更診断書統計",
       "url": "https://annojo.hatenablog.com/entry/2026/12/24/020048",
       "publisher": "針間克己 / Anno Job Log（はりまメンタルクリニック）、2026-12-24",
@@ -356,6 +489,55 @@
       "publisher": "針間克己 / Anno Job Log（はりまメンタルクリニック）、2026-12-24",
       "lang": "ja",
       "id": "harima-koseki-yearly"
+    },
+    {
+      "title": "地方公共団体の手数料の標準に関する政令（平成12年政令第16号）",
+      "url": "https://laws.e-gov.go.jp/law/412CO0000000016/",
+      "publisher": "デジタル庁 e-Gov法令検索",
+      "lang": "ja",
+      "id": "laws-tesuryo-seirei"
+    },
+    {
+      "title": "戸籍法の一部を改正する法律について（令和6年3月1日施行）",
+      "url": "https://www.moj.go.jp/MINJI/minji04_00082.html",
+      "publisher": "法務省民事局",
+      "lang": "ja",
+      "id": "moj-koseki-kouiki"
+    },
+    {
+      "title": "民事訴訟費用等に関する法律（昭和46年法律第40号）",
+      "url": "https://laws.e-gov.go.jp/law/346AC0000000040/",
+      "publisher": "デジタル庁 e-Gov法令検索",
+      "lang": "ja",
+      "id": "laws-minso-hiyou"
+    },
+    {
+      "title": "裁判手続を利用する方へ",
+      "url": "https://www.courts.go.jp/tokyo-f/saiban/index.html",
+      "publisher": "裁判所（東京家庭裁判所）",
+      "lang": "ja",
+      "id": "courts-tokyo-f"
+    },
+    {
+      "title": "保管金の電子納付について",
+      "url": "https://www.courts.go.jp/saiban/online/denshinouhu/index.html",
+      "publisher": "裁判所",
+      "lang": "ja",
+      "id": "courts-denshinoufu"
+    },
+    {
+      "title": "性別の変更（戸籍変更）の手続きの仕方",
+      "url": "https://www.gid-mcclinic.com/process/sex-change/",
+      "publisher": "自由が丘MCクリニック",
+      "lang": "ja",
+      "id": "mcclinic-sex-change"
+    },
+    {
+      "title": "戸籍法（昭和22年法律第224号）",
+      "url": "https://laws.e-gov.go.jp/law/322AC0000000224/",
+      "publisher": "デジタル庁 e-Gov法令検索",
+      "lang": "ja",
+      "id": "laws-koseki"
     }
   ],
   "/safety/": [

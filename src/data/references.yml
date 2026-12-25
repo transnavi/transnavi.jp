@@ -882,3 +882,165 @@ harima-koseki-yearly:
   title: 年別戸籍診断書数（2005〜2026年）
   type: web
   url: https://annojo.hatenablog.com/entry/2026/12/24/020416
+courts-denshinoufu:
+  lang: ja
+  publisher: 裁判所
+  title: 保管金の電子納付について
+  type: web
+  url: https://www.courts.go.jp/saiban/online/denshinouhu/index.html
+courts-tokyo-f:
+  lang: ja
+  publisher: 裁判所（東京家庭裁判所）
+  title: 裁判手続を利用する方へ
+  type: web
+  url: https://www.courts.go.jp/tokyo-f/saiban/index.html
+laws-minpo:
+  lang: ja
+  publisher: デジタル庁 e-Gov法令検索
+  title: 民法（明治29年法律第89号）
+  type: web
+  url: https://laws.e-gov.go.jp/law/129AC0000000089/
+laws-mhlw-99:
+  lang: ja
+  publisher: デジタル庁 e-Gov法令検索
+  title: 性同一性障害者の性別の取扱いの特例に関する法律第三条第二項に規定する医師の診断書の記載事項を定める省令（平成16年厚生労働省令第99号）
+  type: web
+  url: https://laws.e-gov.go.jp/law/416M60000100099/
+laws-tesuryo-seirei:
+  lang: ja
+  publisher: デジタル庁 e-Gov法令検索
+  title: 地方公共団体の手数料の標準に関する政令（平成12年政令第16号）
+  type: web
+  url: https://laws.e-gov.go.jp/law/412CO0000000016/
+laws-kaji:
+  lang: ja
+  publisher: デジタル庁 e-Gov法令検索
+  title: 家事事件手続法（平成23年法律第52号）
+  type: web
+  url: https://laws.e-gov.go.jp/law/423AC0000000052/
+laws-minso-hiyou:
+  lang: ja
+  publisher: デジタル庁 e-Gov法令検索
+  title: 民事訴訟費用等に関する法律（昭和46年法律第40号）
+  type: web
+  url: https://laws.e-gov.go.jp/law/346AC0000000040/
+laws-koseki:
+  lang: ja
+  publisher: デジタル庁 e-Gov法令検索
+  title: 戸籍法（昭和22年法律第224号）
+  type: web
+  url: https://laws.e-gov.go.jp/law/322AC0000000224/
+shugiin-217-65:
+  lang: ja
+  publisher: 衆議院
+  title: 第二一七回 衆第六五号 性同一性障害者の性別の取扱いの特例に関する法律の一部を改正する法律案
+  type: web
+  url: https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g21705065.htm
+sangiin-217-65:
+  lang: ja
+  publisher: 参議院
+  title: 議案審議情報 性同一性障害者の性別の取扱いの特例に関する法律の一部を改正する法律案
+  type: web
+  url: https://www.sangiin.go.jp/japanese/joho1/kousei/gian/217/meisai/m217090217065.htm
+shugiin-220-gian:
+  lang: ja
+  publisher: 衆議院
+  title: 第220回国会 議案の一覧
+  type: web
+  url: https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/kaiji220.htm
+shugiin-222-gian:
+  lang: ja
+  publisher: 衆議院
+  title: 第222回国会 議案の一覧
+  type: web
+  url: https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/menu.htm
+tkc-seino-hikon:
+  lang: ja
+  publisher: 清野幾久子 / TKCローライブラリー 新・判例解説Watch（憲法No.215）
+  title: 性同一性障害者特例法3条1項2号の性別変更のための非婚要件の合憲性
+  type: article
+  url: https://www.lawlibrary.jp/pdf/z18817009-00-012152298_tkc.pdf
+tkc-watanabe-child:
+  lang: ja
+  publisher: 渡邉泰彦 / TKCローライブラリー 新・判例解説Watch（民法（家族法）No.131）
+  title: 未成年の子がいる者による性別変更の可否
+  type: article
+  url: https://www.lawlibrary.jp/pdf/z18817009-00-041312149_tkc.pdf
+tkc-morimoto-4gou:
+  lang: ja
+  publisher: 森本直子 / TKCローライブラリー 新・判例解説Watch（憲法No.229）
+  title: 性同一性障害特例法における性別変更のための生殖腺摘出要件の合憲性
+  type: article
+  url: https://www.lawlibrary.jp/pdf/z18817009-00-012292431_tkc.pdf
+tkc-uda-5gou:
+  lang: ja
+  publisher: 宇多鼓次朗 / TKCローライブラリー 新・判例解説Watch（憲法No.255）
+  title: 性同一性障害特例法3条1項5号規定の合憲性
+  type: article
+  url: https://www.lawlibrary.jp/pdf/z18817009-00-012552687_tkc.pdf
+ouka-matsuoka-nonbinary:
+  lang: ja
+  publisher: 松岡千紘 / 阪大法学（大阪大学学術情報庫OUKA）
+  title: ノンバイナリーな性自認に合致した法的性別の取扱いに関する憲法学的試論
+  type: article
+  url: https://ir.library.osaka-u.ac.jp/repo/ouka/all/107373/hh076_3-4_319.pdf
+jspn-guideline-5:
+  lang: ja
+  publisher: 日本精神神経学会・日本GI（性別不合）学会
+  title: 性別不合に関する診断と治療のガイドライン（第5版）
+  type: web
+  url: https://www.jspn.or.jp/uploads/uploads/files/activity/gid_guideline_no6_20251119.pdf
+mhlw-3-2-youryou:
+  lang: ja
+  publisher: 厚生労働省
+  title: 性同一性障害者の性別の取扱いの特例に関する法律第3条第2項に規定する医師の診断書の記載要領について
+  type: web
+  url: https://www.mhlw.go.jp/general/seido/syakai/sei32/dl/youryou.pdf
+mhlw-3-2-youshiki:
+  lang: ja
+  publisher: 厚生労働省
+  title: 参考様式 診断書（性同一性障害者の性別の取扱いの特例に関する法律第3条第2項）
+  type: web
+  url: https://www.mhlw.go.jp/general/seido/syakai/sei32/dl/youshiki.pdf
+mhlw-moj-2023-12-12:
+  lang: ja
+  publisher: 法務省民事局民事第一課・厚生労働省社会・援護局障害保健福祉部精神・障害保健課
+  title: 性同一性障害者の性別の取扱いの特例に関する法律第3条第2項に規定する医師の診断書に関する当面の取扱いについて
+  type: web
+  url: https://www.mhlw.go.jp/general/seido/syakai/sei32/dl/kankeidantaimuke.pdf
+yokohama-mc-gi:
+  lang: ja
+  publisher: 横浜メンタルクリニック戸塚
+  title: ジェンダー外来（GI）のご案内
+  type: web
+  url: https://www.yokohama-mc.or.jp/gender-care-k.html
+yokohama-mc-first:
+  lang: ja
+  publisher: 横浜メンタルクリニック戸塚
+  title: 初診のご案内
+  type: web
+  url: https://www.yokohama-mc.or.jp/first-k.html
+tohoku-gender:
+  lang: ja
+  publisher: 東北大学病院
+  title: ジェンダー医療センター
+  type: web
+  url: https://www.hosp.tohoku.ac.jp/departments/d3339/
+mcclinic-shindansho:
+  lang: ja
+  publisher: 自由が丘MCクリニック
+  title: 性別変更のための診断書について
+  type: web
+  url: https://www.gid-mcclinic.com/shindannsyo/
+mcclinic-sex-change:
+  lang: ja
+  publisher: 自由が丘MCクリニック
+  title: 性別の変更（戸籍変更）の手続きの仕方
+  type: web
+  url: https://www.gid-mcclinic.com/process/sex-change/
+moj-koseki-kouiki:
+  lang: ja
+  publisher: 法務省民事局
+  title: 戸籍法の一部を改正する法律について（令和6年3月1日施行）
+  type: web
+  url: https://www.moj.go.jp/MINJI/minji04_00082.html
