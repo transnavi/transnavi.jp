@@ -1,0 +1,302 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Cite from '../components/Cite.astro';
+import References from '../components/References.astro';
+---
+
+<BaseLayout
+  title="ジェンダー医療とオンライン診療 - とらんすナビ"
+  description="オンライン診療で受けられるジェンダー医療の範囲、受診に必要な機器と本人確認、初診や処方の制限、対面での血液検査・診察が必要な場面、地元の医療機関との組み合わせ方をまとめています。"
+>
+  <article class="article-shell prose">
+    <div class="eyebrow">知る</div>
+    <h1>ジェンダー医療とオンライン診療</h1>
+    <p class="page-disclaimer">
+      情報提供を目的としたページです（2026年12月時点）。法令や各施設の対応・費用は変わることがあるため、受診や処方の判断は担当医に確認してください。
+    </p>
+    <p class="lead">
+      <Cite src={['mhlw-online-patients', 'luna-clinic-online', 'izuo-saiseikai-gender', 'pmc-standards-of-care']}>近くにジェンダー外来がない地域でも、スマートフォンやパソコンのビデオ通話によるオンライン診療で、治療方針の相談や再診の処方を受けられる医療機関があります</Cite>。<Cite src={['mhlw-online-care', 'jspn-gi-guideline-5']}>一方で、画面越しでは触診ができず、<a href="/glossary/gaht/">ホルモン療法</a>の開始前後には採血などの対面検査が欠かせません</Cite>。<Cite src="mhlw-online-patients">初診で処方できる薬や日数にも国の基準による制限があります</Cite>。
+    </p>
+
+    <section aria-labelledby="rules-and-prep">
+      <h2 id="rules-and-prep">受診の条件と必要な準備</h2>
+      <p>
+        <Cite src={['mhlw-online-care', 'mhlw-medical-care-act-online-2026', 'mhlw-online-guideline-2026']}>オンライン診療は、2026年4月施行の改正医療法にもとづく基準（自由診療も対象）のもと、リアルタイムのビデオ通話で医師が診察や処方を行う診療です</Cite>。<Cite src={['mhlw-online-explanation-checklist', 'mhlw-online-patient-checklist']}>メールやチャット、写真・録画動画だけで診察を完結させることは認められていません</Cite>。
+      </p>
+      <ul class="assure-list">
+        <li>
+          <strong>機器と本人確認書類：</strong><Cite src={['mhlw-online-patients', 'mhlw-online-guideline-2026']}>ビデオ通話ができるスマートフォンやパソコンを用意します。初診ではマイナンバーカード、運転免許証、パスポートなどの顔写真付き身分証を提示し、ない場合は資格確認書など2種類以上の書類で確認を受けます</Cite>。
+        </li>
+        <li>
+          <strong>受診する場所と同席・録音：</strong><Cite src={['mhlw-online-patient-checklist', 'mhlw-online-guideline-2026', 'mhlw-medical-care-act-online-2026']}>自宅や職場の個室、または医療法上の「オンライン診療受診施設」など、清潔・安全でプライバシーが保たれる空間で受診します</Cite>。<Cite src="mhlw-online-patient-checklist">運転中の車内や、周囲に人がいる喫茶店などでの受診は控えるよう求められています。家族を含む同席や通話の録音・録画には、事前に医師の同意が必要です</Cite>。
+        </li>
+        <li>
+          <strong>家族に知られずに受診するとき：</strong>声が漏れない個室と時間帯を確保し、予約前に発送と支払い方法（<Cite src="mhlw-online-patients">クレジットカード、銀行振込、窓口払いなど</Cite>）を確かめます。<Cite src="ebisutg-self-injection">レターパックライトで院内発送する例</Cite>や、<Cite src="mhlw-pharmacy-delivery">院外処方で駅・コンビニ等の宅配ロッカーを受け取りに使える場合があります</Cite>。
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="first-visit">
+      <h2 id="first-visit">初診のルールと、診断書・外来の扱い</h2>
+      <p>
+        <Cite src="mhlw-online-guideline-2026">国の指針（2026年4月改訂）では、初診からのオンライン診療は原則「かかりつけの医師」が行います。かかりつけ以外で初診から実施できるのは、紹介状・健診結果・お薬手帳・PHR等で医学的情報を事前把握できる場合か、診察前のビデオ通話「診療前相談」（診断・処方は含まず、費用や対面受診の可能性が事前案内される）で双方が合意した場合です</Cite>。
+      </p>
+      <p>
+        <Cite src="mhlw-online-psychotherapy-guideline">精神科のオンライン精神療法（2025年12月指針）も日常的な対面診療との組み合わせが基本で、初診からの実施は行政の訪問指導と連携し診察時に保健師等が同席する場面に限られます</Cite>。
+      </p>
+
+      <h3 id="documents">提出先ごとの診断書・意見書</h3>
+      <div tabindex="0" role="region" aria-labelledby="documents-caption" class="online-table-wrap">
+        <table class="online-table" style="--label-2: '求められる書類と扱い';">
+          <caption id="documents-caption" class="sr-only">提出先ごとの診断書・意見書の扱い</caption>
+          <thead>
+            <tr>
+              <th scope="col">場面・提出先</th>
+              <th scope="col">求められる書類と扱い</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">子どもの学校生活</th>
+              <td>
+                <Cite src="jspn-gi-guideline-5">日本精神神経学会・日本GI（<a href="/glossary/gender-incongruence/">性別不合</a>）学会のガイドライン（第5版）では、学校の判断に本来診断は不要で、柔軟な対応が求められています</Cite>（<a href="/school/">学校でのこと</a>・<a href="/guidelines/">SOGIガイドライン</a>へ）。
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">ガイドラインに沿う身体的治療</th>
+              <td>
+                <Cite src="jspn-gi-guideline-5">意見書2通が必要です（少なくとも1通は原則診断に関わった精神科医、他の1通は公認心理師・臨床心理士の代行可）</Cite>。
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">戸籍の性別変更（家庭裁判所）</th>
+              <td>
+                <Cite src={['courts', 'mhlw-3-2']}>特例法の申立てには所定の事項を記載した医師2人以上の<a href="/glossary/diagnosis-certificate/">診断書</a>が必要で</Cite>、<Cite src="jspn-gi-guideline-5">学会ガイドラインでは精神科医2名の診断の一致を求めています</Cite>（<a href="/legal-change/">戸籍と名前の変更</a>へ）。
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 id="clinic-patterns">医療機関ごとのオンライン対応の範囲</h3>
+      <p>各施設の公開案内でも、初診から受けられる範囲は分かれています。</p>
+      <ul class="assure-list">
+        <li>
+          <strong>対面受診歴がある人の再診に限定：</strong><Cite src="miyanomori-lc-online">受診歴があり医師が許可した人のみ予約できる外来</Cite>や、<Cite src="izuo-saiseikai-gender">初診は対面（60分以内11,000円）とし、遠方や身体的理由で来院が難しい再診のみ対面と同じ料金（5,500円）でオンライン対応する病院</Cite>。
+        </li>
+        <li>
+          <strong>初診から治療方針・妊孕性を相談し紹介状を作成：</strong><Cite src="luna-clinic-online">「GI診断のためのカウンセリングではない」と明記し、初診から治療方針や妊活の相談を受け、紹介状を追加費用なしで作成する外来（オンライン注射は再診のみ）</Cite>。
+        </li>
+        <li>
+          <strong>自由診療で診察・薬剤発送：</strong><Cite src={['ebisutg-self-injection', 'ebisutg-cost']}>ビデオ通話での診察と、メールで届く同意書へのデジタル署名を経てホルモン剤や自己注射キットを発送するクリニック</Cite>。<Cite src="mhlw-online-guideline-2026">ただし、初診で基礎疾患などの情報を把握できない場合、国の指針では8日分以上を処方できません</Cite>。
+        </li>
+        <li>
+          <strong>特定条件での性別変更用診断書：</strong><Cite src="miyakawa-clinic">男性ホルモン治療と乳腺切除を終えたFTMを対象に、子宮・卵巣を温存したままの性別変更診断書の作成に活用する外来</Cite>。
+        </li>
+      </ul>
+      <p>
+        <Cite src="jspn-gi-guideline-5">未成年のホルモン療法や二次性徴抑制療法（<a href="/puberty-blockers/">思春期ブロッカー</a>）には、法定代理人の同意（親権者が2名なら2名とも）が必要です</Cite>。
+      </p>
+    </section>
+
+    <section aria-labelledby="prescriptions">
+      <h2 id="prescriptions">処方の制限と、薬・注射針の扱い</h2>
+      <p>
+        <Cite src={['mhlw-online-patients', 'mhlw-online-patient-checklist', 'mhlw-online-guideline-2026']}>初診のオンライン診療では、①麻薬や睡眠薬・抗不安薬などの向精神薬、②基礎疾患等の情報がない患者への特に安全管理が必要な薬（精神神経用剤、糖尿病用剤など）、③同じく情報がない患者への8日分以上の処方が禁止されています</Cite>。<Cite src={['mhlw-online-caution-drugs', 'pmc-standards-of-care']}>厚生労働省の注意薬一覧には「全てのホルモン製剤」と「利尿剤」（<a href="/glossary/antiandrogen/">抗アンドロゲン薬</a>として使われる<a href="/glossary/spironolactone/">スピロノラクトン</a>を含む分類）も挙げられており、検査値や既往歴が不明な初診では処方が見送られることがあります</Cite>。
+      </p>
+      <p>
+        <Cite src="jspn-gi-guideline-5">日本では性別不合に対するホルモン療法薬はいずれも薬機法上の承認がなく保険外となるため、自由診療で行われます</Cite>（<a href="/cost/">費用の全体像</a>・<a href="/hrt-medications/">薬と自己投薬</a>へ）。<Cite src={['mhlw-online-patient-checklist', 'pmc-standards-of-care']}>飲み合わせの確認のため、市販薬や個人輸入（<a href="/glossary/diy-hrt/">自己投薬</a>）を含め使用中の薬は診察時に伝えてください</Cite>。
+      </p>
+      <p>
+        <Cite src={['mhlw-online-medication-guidance', 'mhlw-online-patients']}>薬はオンラインまたは対面の服薬指導を経て薬局で受け取るか、医療機関から配送を受けます</Cite>。<Cite src="ebisutg-cost">診察料・薬代のほか1注文に送料430円と事務手数料2,320円（計2,750円）がかかる例もあります</Cite>。<Cite src="nta-medical-deduction">診療・治療の対価と治療に必要な医薬品の購入費は医療費控除の対象になる</Cite>ため、内訳のある領収書を保管し、個別費用の扱いは税務署へ確認してください。
+      </p>
+      <p>
+        <Cite src={['ebisutg-self-injection', 'ebisutg-cost']}>自己注射を指導して注射薬と注射器を配送する外来もあります</Cite>。<Cite src="env-home-medical-waste">使用済みの針はB型・C型肝炎やHIVの感染リスクがあるため、耐貫通性の硬い容器に入れ、医療機関へ持ち込むか地域協定にもとづく薬局・医療機関で回収してもらう方法が最も望ましいとされています</Cite>。開始前に回収先と自治体のルールを確認してください。
+      </p>
+    </section>
+
+    <section aria-labelledby="in-person-and-labs">
+      <h2 id="in-person-and-labs">対面での受診と血液検査が必要な場面</h2>
+      <p>
+        <Cite src={['jspn-gi-guideline-5', 'pmc-standards-of-care']}>ホルモン療法には静脈<a href="/glossary/thromboembolism/">血栓塞栓症</a>、心血管疾患、<a href="/glossary/liver-function/">肝機能</a>障害、胆石、多血症、脂質・電解質異常などのリスクがあり、開始前後の定期検査が必要です</Cite>。<Cite src={['pmc-standards-of-care', 'bumc-practical-guidelines-for']}>国際指針（WPATH『<a href="/glossary/standards-of-care/">ケア基準</a>』SOC-8等）では、開始前、開始後1年や用量調整中は約3か月ごと、維持期も年1〜2回の診察と採血が推奨されています</Cite>（変化は<a href="/hrt-effects/">ホルモン療法で起きること</a>へ）。
+      </p>
+
+      <div tabindex="0" role="region" aria-labelledby="labs-caption" class="online-table-wrap">
+        <table class="online-table" style="--label-2: '主な測定項目';">
+          <caption id="labs-caption" class="sr-only">ホルモン療法の血液検査で確認する主な項目</caption>
+          <thead>
+            <tr>
+              <th scope="col">区分・使う薬</th>
+              <th scope="col">主な測定項目</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">共通項目</th>
+              <td><Cite src={['jspn-gi-guideline-5', 'bumc-practical-guidelines-for', 'pmc-standards-of-care']}>血中ホルモン値（エストラジオール、<a href="/glossary/testosterone/">テストステロン</a>）、肝機能、脂質など</Cite></td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="/glossary/estrogen/">エストロゲン</a>使用時</th>
+              <td><Cite src="jspn-gi-guideline-5">血液凝固能、血中<a href="/glossary/prolactin/">プロラクチン</a></Cite></td>
+            </tr>
+            <tr>
+              <th scope="row">スピロノラクトン使用時</th>
+              <td><Cite src="pmc-standards-of-care">血清カリウム値などの電解質、腎機能</Cite></td>
+            </tr>
+            <tr>
+              <th scope="row">テストステロン使用時</th>
+              <td><Cite src={['pmc-standards-of-care', 'bumc-practical-guidelines-for']}>多血症（赤血球の増えすぎ）を調べるヘマトクリット値またはヘモグロビン値</Cite></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>採血のほか、次の処置や検査にも対面の受診が必要です。</p>
+      <ul class="assure-list assure-list-plain">
+        <li><Cite src={['jspn-gi-guideline-5', 'luna-clinic-online', 'pmc-standards-of-care']}>妊孕性の低下や不可逆的な精巣萎縮・造精機能喪失に備える、投与開始前の精子・卵子の採取と凍結保存</Cite>（<a href="/fertility/">妊孕性と「始める前」の選択</a>へ）</li>
+        <li><Cite src="pmc-standards-of-care">テストステロン開始前後などの血圧測定</Cite>と、<Cite src="jspn-gi-guideline-5">二次性徴抑制療法が6か月以上に及ぶ場合の<a href="/glossary/bone-mineral-density/">骨密度</a>の評価</Cite></li>
+        <li><Cite src="bumc-practical-guidelines-for">乳房・子宮頸部・<a href="/glossary/prostate/">前立腺</a>など現在ある臓器に応じたがん検診</Cite>、<Cite src="jspn-gi-guideline-5">診断過程での婦人科・泌尿器科の診察</Cite></li>
+        <li><Cite src={['jspn-gi-guideline-5', 'pmc-standards-of-care']}>自己注射をしない場合の筋肉注射、<a href="/glossary/mastectomy/">乳房切除術</a>・<a href="/glossary/gas/">性別適合手術</a>の術前検査・手術・術後診察</Cite></li>
+      </ul>
+      <p class="callout">
+        <Cite src={['mhlw-online-guideline-2026', 'mhlw-online-patients']}>急病・急変時は直接の対面診療が原則です</Cite>。<Cite src={['pmda-public-manuals', 'pmda-thrombosis-manual']}>PMDAのマニュアルが挙げる血栓症の初期症状（<strong>手足のまひやしびれ、しゃべりにくい、胸の痛み、呼吸困難、足の急激な痛みや腫れ</strong>）が出たときは、オンライン予約を待たず、ただちに近くの医療機関や救急外来を受診してください</Cite>。
+      </p>
+    </section>
+
+    <section aria-labelledby="vetting">
+      <h2 id="vetting">医療機関を見極める基準</h2>
+      <p>国のオンライン診療基準・指針と医療広告規制の解説書（第6版）にもとづき、予約前に確認できる基準は次の4点です。</p>
+      <ul class="assure-list">
+        <li>
+          <strong>医師の資格・指針遵守の公表：</strong><Cite src="mhlw-online-guideline-2026">担当医の氏名・資格（厚生労働省「医師等資格確認検索」でも照合可）と、指針を守って実施している旨の公表を確認します</Cite>。<Cite src="mhlw-nabii">全国の登録情報は「医療情報ネット（ナビイ）」でも検索できます</Cite>。
+        </li>
+        <li>
+          <strong>ビデオ通話診察と広告表示：</strong><Cite src={['mhlw-online-explanation-checklist', 'mhlw-online-patient-checklist']}>ビデオ通話なしの処方・発送は認められません</Cite>。<Cite src={['mhlw-online-explanation-checklist', 'mhlw-online-guideline-2026']}>TeamsやLINE等の汎用通話では第三者の紛れ込み防止のため医療機関側から発信します</Cite>。<Cite src="mhlw-medical-ad-cases-6">処方を保証する表示は誇大広告にあたり、「医師の判断によりお薬を処方できない場合があります」等の記載が求められます</Cite>。
+        </li>
+        <li>
+          <strong>検査計画と急変時の受診先：</strong><Cite src={['mhlw-online-explanation-checklist', 'mhlw-online-guideline-2026']}>継続診療では、対面診療・検査の頻度や急変時の対応先を含む「診療計画」を定める義務があります</Cite>。定期検査や受診先の案内がないまま長期処方を続ける施設は避けてください。
+        </li>
+        <li>
+          <strong>費用の総額と未承認薬・救済制度の説明：</strong><Cite src={['mhlw-medical-ad-cases-6', 'pmda-adr-relief']}>追加費用を含む標準的な総額と主な副作用に加え、国内未承認薬や適応外使用では入手経路や、重い副作用が出た際に国の「医薬品副作用被害救済制度」の対象外となる旨が明記されているか確かめます</Cite>。
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="local-combination">
+      <h2 id="local-combination">地元の医療機関との組み合わせ方</h2>
+      <p>
+        <Cite src="jspn-gi-guideline-5">学会ガイドライン（第5版）は、地域の事情などで近隣の非専門医がホルモン投与を行う場合も、専門医の診察を定期的に受けるよう求めています</Cite>。遠方の外来と地元の医院を組み合わせる主な方法は3通りです。
+      </p>
+      <ul class="assure-list">
+        <li>
+          <strong>初診と節目の検査は専門外来、普段の再診はオンライン：</strong><Cite src={['izuo-saiseikai-gender', 'miyanomori-lc-online']}>初回は対面で診察を受け、オンライン診療は受診歴のある人の再診として使う方法です</Cite>。<Cite src="ebisutg-cost">貼り薬や塗り薬を配送する施設もあります</Cite>。<Cite src="pmc-standards-of-care">維持期の受診と採血は年1〜2回が目安です</Cite>。
+        </li>
+        <li>
+          <strong>処方はオンライン、採血・血圧測定は地元の医院：</strong>担当医から検査項目のメモや紹介状を受け取り、近くの内科・婦人科・泌尿器科で検査します。<Cite src={['mhlw-online-guideline-2026', 'mhlw-online-clinic-checklist', 'mhlw-online-explanation-checklist', 'mhlw-online-patient-checklist']}>結果をオンラインで示す際はセキュリティリスクのあるURLや二次元バーコード、許可のないファイル送信を控え、画面共有やカメラ越しの提示など医療機関の指示に従います</Cite>。
+        </li>
+        <li>
+          <strong>紹介状をもとに地元で注射・採血、経過評価は専門医：</strong><Cite src={['luna-clinic-online', 'jspn-gi-guideline-5']}>専門外来で診察を受け、オンライン相談枠などで紹介状を書いてもらい、地元の産婦人科・泌尿器科・内科で注射と採血を受けながら、専門医の診察も定期的に受ける方法です</Cite>。<Cite src="mhlw-online-guideline-2026">地元の主治医の診察室で同席しながら遠隔地の専門医のオンライン診察を受ける「D to P with D」の枠組みもあります</Cite>。
+        </li>
+      </ul>
+      <p>
+        連携先を探すときは、<a href="/clinics/">医療機関</a>や<a href="/clinics/hormone-therapy/">ホルモン療法ができる病院</a>で調べるほか、予約前に「他院ジェンダー外来の紹介状をもとに定期採血やホルモン注射をお願いできるか」と電話で確認すると確実です。全体像は<a href="/transition/">性別移行を知る</a>も参照してください。
+      </p>
+    </section>
+
+    <nav class="word-chips entry-related" aria-label="関連ページ">
+      <a class="word-chip" href="/clinics/hormone-therapy/">ホルモン療法ができる病院</a>
+      <a class="word-chip" href="/hrt-medications/">薬と自己投薬（フラホル）</a>
+      <a class="word-chip" href="/hrt-effects/">ホルモン療法で起きること</a>
+      <a class="word-chip" href="/fertility/">妊孕性と「始める前」の選択</a>
+      <a class="word-chip" href="/cost/">お金のこと・費用の全体像</a>
+      <a class="word-chip" href="/clinics/">医療機関を探す</a>
+      <a class="word-chip" href="/support/">相談先</a>
+    </nav>
+    <References route="/online-care/" />
+  </article>
+</BaseLayout>
+
+<style>
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .online-table-wrap {
+    overflow: auto;
+    max-inline-size: 100%;
+    container-type: inline-size;
+    margin-block: 16px;
+  }
+
+  .prose .online-table {
+    display: table;
+    inline-size: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin: 0;
+  }
+
+  .prose .online-table thead {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 1;
+  }
+
+  .prose .online-table tbody th {
+    position: sticky;
+    inset-inline-start: 0;
+    inline-size: 13.5rem;
+    background: var(--paper-strong);
+    color: var(--ink-heading);
+    font-weight: 700;
+  }
+
+  @container (width < 520px) {
+    .prose .online-table,
+    .prose .online-table tbody,
+    .prose .online-table tr,
+    .prose .online-table th,
+    .prose .online-table td {
+      display: block;
+      inline-size: auto;
+    }
+
+    .prose .online-table thead {
+      display: none;
+    }
+
+    .prose .online-table tr {
+      margin-block-end: 12px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .prose .online-table tbody th,
+    .prose .online-table td {
+      border: 0;
+    }
+
+    .prose .online-table tbody th {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 2;
+      background: var(--accent-soft);
+      border-block-end: 1px solid var(--line);
+    }
+
+    .prose .online-table td:nth-child(2)::before {
+      content: var(--label-2) '：';
+      font-weight: 700;
+      color: var(--ink-heading);
+    }
+  }
+</style>

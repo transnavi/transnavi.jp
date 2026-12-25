@@ -1607,5 +1607,210 @@
       "lang": "ja",
       "id": "tokyorainbowpride"
     }
+  ],
+  "/online-care/": [
+    {
+      "title": "オンライン診療について 国民・患者の皆様へ",
+      "url": "https://www.mhlw.go.jp/stf/newpage_38226.html",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-online-patients"
+    },
+    {
+      "title": "オンライン診療について",
+      "url": "https://www.mhlw.go.jp/stf/index_0024_00004.html",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-online-care"
+    },
+    {
+      "title": "医療法等の一部を改正する法律の一部の施行等について（オンライン診療関係）",
+      "url": "https://www.mhlw.go.jp/content/001681277.pdf",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-medical-care-act-online-2026"
+    },
+    {
+      "title": "オンライン診療の適切な実施に関する指針（令和8年4月改訂）",
+      "url": "https://www.mhlw.go.jp/content/001685735.pdf",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-online-guideline-2026"
+    },
+    {
+      "title": "基準等遵守の確認をするためのチェックリスト（医療機関ver.）",
+      "url": "https://www.mhlw.go.jp/content/001681020.pdf",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-online-clinic-checklist"
+    },
+    {
+      "title": "オンライン診療の実施に際し患者に対して説明すべき内容のチェックリスト",
+      "url": "https://www.mhlw.go.jp/content/001681023.pdf",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-online-explanation-checklist"
+    },
+    {
+      "title": "安心・安全にオンライン診療を受けるためのチェックリスト（患者ver.）",
+      "url": "https://www.mhlw.go.jp/content/001681025.pdf",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-online-patient-checklist"
+    },
+    {
+      "title": "調剤された薬剤の薬局からの配送等について",
+      "url": "https://www.mhlw.go.jp/content/000998582.pdf",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-pharmacy-delivery"
+    },
+    {
+      "title": "情報通信機器を用いた精神療法の適切な実施に関する指針（令和7年12月26日）",
+      "url": "https://www.mhlw.go.jp/content/12200000/001628572.pdf",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-online-psychotherapy-guideline"
+    },
+    {
+      "title": "オンライン診療で処方を受けるに当たって注意が必要なお薬一覧",
+      "url": "https://www.mhlw.go.jp/content/10800000/001237754.pdf",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-online-caution-drugs"
+    },
+    {
+      "title": "オンライン服薬指導に関する情報",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/yakkyoku_yakuzai/onlinefukuyaku.html",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-online-medication-guidance"
+    },
+    {
+      "title": "医療機能情報提供制度について",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/teikyouseido/index.html",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-nabii"
+    },
+    {
+      "title": "医療広告規制におけるウェブサイト等の事例解説書（第6版）",
+      "url": "https://www.mhlw.go.jp/content/001683116.pdf",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-medical-ad-cases-6"
+    },
+    {
+      "title": "性別不合に関する診断と治療のガイドライン（第5版）",
+      "url": "https://www.jspn.or.jp/uploads/uploads/files/activity/gid_guideline_no6_20251119.pdf",
+      "publisher": "日本精神神経学会・日本GI（性別不合）学会",
+      "lang": "ja",
+      "id": "jspn-gi-guideline-5"
+    },
+    {
+      "title": "Standards of Care for the Health of Transgender and Gender Diverse People, Version 8 (WPATH SOC-8)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9553112/",
+      "publisher": "World Professional Association for Transgender Health (WPATH) / International Journal of Transgender Health",
+      "lang": "en",
+      "id": "pmc-standards-of-care"
+    },
+    {
+      "title": "Practical Guidelines for Transgender Hormone Treatment",
+      "url": "https://www.bumc.bu.edu/endo/clinics/transgender-medicine/guidelines/",
+      "publisher": "Boston University School of Medicine, Department of Endocrinology",
+      "lang": "en",
+      "id": "bumc-practical-guidelines-for"
+    },
+    {
+      "title": "性別の取扱いの変更（家事事件の手続案内）",
+      "url": "https://www.courts.go.jp/saiban/syurui/syurui_kazi/kazi_06_23/index.html",
+      "publisher": "裁判所（最高裁判所）",
+      "lang": "ja",
+      "id": "courts"
+    },
+    {
+      "title": "特例法第3条第2項に規定する診断書の記載要領について",
+      "url": "https://www.mhlw.go.jp/general/seido/syakai/sei32/",
+      "publisher": "厚生労働省",
+      "lang": "ja",
+      "id": "mhlw-3-2"
+    },
+    {
+      "title": "No.1122 医療費控除の対象となる医療費",
+      "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1122.htm",
+      "publisher": "国税庁",
+      "lang": "ja",
+      "id": "nta-medical-deduction"
+    },
+    {
+      "title": "在宅医療廃棄物の処理に関する取組推進のための手引き",
+      "url": "https://www.env.go.jp/recycle/misc/gl_tmwh/main.pdf",
+      "publisher": "環境省（在宅医療廃棄物の処理の在り方検討会）",
+      "lang": "ja",
+      "id": "env-home-medical-waste"
+    },
+    {
+      "title": "重篤副作用疾患別対応マニュアル（患者・一般の方向け）",
+      "url": "https://www.pmda.go.jp/safety/info-services/drugs/adr-info/manuals-for-public/0001.html",
+      "publisher": "独立行政法人医薬品医療機器総合機構（PMDA）",
+      "lang": "ja",
+      "id": "pmda-public-manuals"
+    },
+    {
+      "title": "重篤副作用疾患別対応マニュアル 血栓症",
+      "url": "https://www.pmda.go.jp/files/000240152.pdf",
+      "publisher": "独立行政法人医薬品医療機器総合機構（PMDA）",
+      "lang": "ja",
+      "id": "pmda-thrombosis-manual"
+    },
+    {
+      "title": "医薬品副作用被害救済制度の給付対象",
+      "url": "https://www.pmda.go.jp/relief-services/adr-sufferers/0011.html",
+      "publisher": "独立行政法人医薬品医療機器総合機構（PMDA）",
+      "lang": "ja",
+      "id": "pmda-adr-relief"
+    },
+    {
+      "title": "オンライン診療",
+      "url": "https://www.luna-clinic.jp/transgender/online/",
+      "publisher": "女性医療クリニックLUNA横浜元町",
+      "lang": "ja",
+      "id": "luna-clinic-online"
+    },
+    {
+      "title": "ジェンダー外来",
+      "url": "https://www.izuo-saiseikai.gr.jp/section/gender.html",
+      "publisher": "大阪府済生会泉尾病院",
+      "lang": "ja",
+      "id": "izuo-saiseikai-gender"
+    },
+    {
+      "title": "オンライン診療",
+      "url": "https://www.miyanomori-lc.com/online/",
+      "publisher": "宮の森レディースクリニック",
+      "lang": "ja",
+      "id": "miyanomori-lc-online"
+    },
+    {
+      "title": "自己注射について",
+      "url": "https://ebisutgclinic.com/self-injection",
+      "publisher": "恵比寿TGクリニック",
+      "lang": "ja",
+      "id": "ebisutg-self-injection"
+    },
+    {
+      "title": "料金",
+      "url": "https://ebisutgclinic.com/cost",
+      "publisher": "恵比寿TGクリニック",
+      "lang": "ja",
+      "id": "ebisutg-cost"
+    },
+    {
+      "title": "宮川クリニック",
+      "url": "https://miyakawaclinic.com/",
+      "publisher": "宮川クリニック",
+      "lang": "ja",
+      "id": "miyakawa-clinic"
+    }
   ]
 }
