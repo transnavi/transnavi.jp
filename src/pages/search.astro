@@ -3,6 +3,15 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 // Popular starting points, shown as tappable chips.
 const examples = ['ホルモン療法', '性別違和', '相談', 'カミングアウト', '改名 戸籍', 'SRS', '声', '脱毛', '思春期ブロッカー'];
+
+const pageTypes = [
+  { value: '', label: 'すべて' },
+  { value: 'page', label: 'ページ' },
+  { value: 'glossary', label: '用語' },
+  { value: 'clinic', label: '医療機関' },
+  { value: 'work', label: '文芸・文献' },
+  { value: 'resource', label: 'リンク' },
+];
 ---
 
 <BaseLayout
@@ -35,6 +44,20 @@ const examples = ['ホルモン療法', '性別違和', '相談', 'カミング�
         ))}
       </div>
     </form>
+
+    <div class="search-type-filters filter-tabs" role="group" aria-label="ページの種類" data-search-types>
+      {pageTypes.map((t) => (
+        <button
+          type="button"
+          class="filter-tab search-type-tab"
+          data-search-type={t.value}
+          aria-pressed={t.value === '' ? 'true' : 'false'}
+        >
+          <span class="search-type-label">{t.label}</span>
+          <span class="search-type-count" data-search-type-count hidden></span>
+        </button>
+      ))}
+    </div>
 
     <p id="search-status" class="search-status" role="status" aria-live="polite"></p>
     <div id="search-results" class="search-results"></div>

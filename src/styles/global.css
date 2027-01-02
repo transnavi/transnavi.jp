@@ -543,6 +543,45 @@ main {
   color: var(--muted);
 }
 
+.search-type-filters {
+  margin: 16px 0 0;
+  gap: 8px;
+}
+
+.search-type-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 38px;
+  padding: 0 14px;
+  font-size: 0.88rem;
+}
+
+@media (pointer: coarse) {
+  .search-type-tab {
+    min-height: 44px;
+  }
+}
+
+.search-type-tab:hover {
+  border-color: var(--line-hover);
+}
+
+.search-type-tab:focus-visible {
+  outline: 2px solid var(--accent-strong, var(--ink-heading));
+  outline-offset: 2px;
+}
+
+.search-type-count {
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.78;
+}
+
+.search-type-tab[data-empty='true']:not([aria-pressed='true']) {
+  opacity: 0.55;
+}
+
 .search-status {
   margin: 18px 0 6px;
   font-size: 0.9rem;
