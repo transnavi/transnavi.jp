@@ -12,9 +12,22 @@ const clinics = JSON.parse(read('src/data/clinics.json'));
 const works = JSON.parse(read('src/data/works.json'));
 const pageTags = JSON.parse(read('src/data/page-tags.json'));
 const references = yaml.load(read('src/data/references.yml'));
-const enTranslations = JSON.parse(read('src/data/en-translations.json'));
-const enOverrides = JSON.parse(read('src/data/en-overrides.json'));
 const citationPages = yaml.load(read('src/data/citation-pages.yml'));
+
+// Scoped English translation files under src/i18n/en/**/*.json.
+function loadEnglishScopes(dir = new URL('../src/i18n/en', import.meta.url)) {
+  const result = [];
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const child = new URL(`${entry.name}${entry.isDirectory() ? '/' : ''}`, new URL(`${dir.href.replace(/\/?$/, '/')}`));
+    if (entry.isDirectory()) result.push(...loadEnglishScopes(child));
+    else if (entry.name.endsWith('.json')) {
+      result.push({ name: child.pathname.split('/src/i18n/en/')[1], entries: JSON.parse(fs.readFileSync(child, 'utf8')) });
+    }
+  }
+  return result;
+}
+const englishScopes = loadEnglishScopes();
+const enTranslations = Object.assign({}, ...englishScopes.map((s) => s.entries));
 
 // Controlled tag vocabulary, extracted from the TAGS literal in tag-taxonomy.ts
 // (the file is TypeScript, so we parse the keys instead of importing it).
@@ -163,11 +176,21 @@ test('overseas clinics carry country + city, and group under their country', () 
   }
 });
 
-// The English catalogue is written by a model, so the invariants a model can
-// break are asserted here rather than found on the page.
+// The English catalogue lives in scoped JSON files under src/i18n/en/.
+test('English scopes have no duplicate keys across files', () => {
+  assert.ok(englishScopes.length >= 10, `expected scoped files under src/i18n/en/, got ${englishScopes.length}`);
+  const seen = new Map();
+  for (const { name, entries } of englishScopes) {
+    for (const key of Object.keys(entries)) {
+      assert.ok(!seen.has(key), `duplicate key in ${name} and ${seen.get(key)}: ${JSON.stringify(key)}`);
+      seen.set(key, name);
+    }
+  }
+});
+
 test('English translations keep the placeholders of their key', () => {
   const placeholders = (value) => (value.match(/\{\d+\}/g) ?? []).sort().join(',');
-  for (const [key, value] of Object.entries({ ...enTranslations, ...enOverrides })) {
+  for (const [key, value] of Object.entries(enTranslations)) {
     assert.equal(placeholders(value), placeholders(key), `placeholders differ: ${JSON.stringify(key)} -> ${JSON.stringify(value)}`);
   }
 });

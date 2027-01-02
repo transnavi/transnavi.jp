@@ -1,0 +1,16 @@
+{
+  "からも探せます。": "can also be used to search.",
+  "のジオコーディングを利用しました。": "geocoding was used.",
+  "のタイルを使っています。住所から座標への変換には": "tiles. For converting addresses to coordinates,",
+  "ピンの位置は、住所をもとにおおよそで表示しています（番地が不明なものは市区町村のおおよその位置です）。大学のサークルは活動キャンパスのおおよその場所、相談窓口は施設の場所を示しています。学生サークルの活動状況や開催日時は年度で変わることがあります。「手術」には、性別適合手術（SRS）や声の手術（VFS）などが含まれ、日本のGI学会認定施設などに加えて、海外（タイ・韓国）でよく知られたSRS病院も含みます。海外で受ける場合の費用・言葉・術後ケア・戸籍変更の書類などの注意は": "Pin locations are shown approximately based on addresses (where the street number is unknown, the approximate location of the municipality is shown). University clubs show the approximate location of their activity campus, and support services show the location of their facility. Student club activity status and meeting dates and times may change from year to year. \"Surgery\" includes gender-affirming surgery (SRS) and voice surgery (VFS), and in addition to GI Society-certified facilities in Japan, also includes well-known SRS hospitals overseas (Thailand, South Korea). For precautions regarding costs, language, postoperative care, and documents for changing the family register when undergoing surgery overseas,",
+  "を確認してください。正確な所在地・活動内容・診療内容は、必ず各施設・団体・窓口の公式情報で確認してください。当サイトは特定の施設をすすめたり順位づけしたりはしません。": "should be checked. Be sure to verify exact addresses, activities, and medical services through the official information of each facility, organization, or contact point. This site does not recommend or rank specific facilities.",
+  "医療機関・団体・イベントの地図": "Map of medical institutions, organizations, and events",
+  "医療機関の一覧": "List of medical facilities",
+  "医療機関を診療区分（ホルモン療法・精神科や診断・手術）の色で表示。性別適合手術（SRS）の病院（日本・タイ・韓国）や声の手術（VFS）、当事者団体・拠点、大学のLGBTQサークル、公的な相談窓口、プライドイベントも地図の上でまとめて探せます。": "Displays medical facilities color-coded by service type (hormone therapy, psychiatry and diagnosis, surgery). You can also find hospitals for gender-affirming surgery (SRS) in Japan, Thailand, and South Korea, voice surgery (VFS), trans-led organizations and spaces, university LGBTQ clubs, public consultation services, and Pride events all on one map.",
+  "医療機関を診療区分ごとの色（ホルモン療法・精神科や診断・手術）で表示し、あわせて当事者団体・拠点、大学のLGBTQサークル、公的な相談窓口、イベントも地図の上でまとめて見られます。「手術」には性別適合手術（SRS）や声の手術（VFS）などが含まれます。気になるピンをタップすると、掲載ページや公式サイトへ進めます。地図は最初は日本を表示しますが、引いて（ズームアウトして）いくと、タイや韓国などのSRS病院も表示されます。": "Medical facilities are color-coded by service type (hormone therapy, psychiatry and diagnosis, surgery), and you can also view trans-led organizations and spaces, university LGBTQ clubs, public consultation services, and events all on one map. \"Surgery\" includes gender-affirming surgery (SRS), voice surgery (VFS), and more. Tap a pin to go to its listing page or official website. The map initially shows Japan, and zooming out displays SRS hospitals in Thailand, South Korea, and other countries.",
+  "国土地理院": "Geospatial Information Authority of Japan",
+  "手術（SRS・声など）": "Surgery (SRS, voice, etc.)",
+  "地図で探す（医療機関・団体・イベント）": "Search by map (medical institutions, organizations, events)",
+  "地図の凡例（診療区分ほか）": "Map legend (medical categories and more)",
+  "地図を表示するには JavaScript が必要です。": "JavaScript is required to display the map."
+}
