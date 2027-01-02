@@ -20,8 +20,36 @@ import { norm, bigrams, expand, prepare, search, addSynonyms } from '/search-cor
     return PREP;
   }
 
+  const KIND_TO_TYPE = {
+    解説: 'page',
+    ホーム: 'page',
+    相談先: 'page',
+    資料: 'page',
+    地図: 'page',
+    用語: 'glossary',
+    用語集: 'glossary',
+    医療機関: 'clinic',
+    文芸作品: 'work',
+    '文芸・文献': 'work',
+    リンク: 'resource',
+    リンク集: 'resource',
+    Guide: 'page',
+    Home: 'page',
+    Support: 'page',
+    Library: 'page',
+    Map: 'page',
+    Glossary: 'glossary',
+    Clinics: 'clinic',
+    'Books and media': 'work',
+    Links: 'resource',
+  };
+
+  const typeOf = (entry) => KIND_TO_TYPE[entry.k] || 'page';
+
+  const MAX_RENDER = 50;
+
   function run(query) {
-    return search(PREP, query);
+    return search(PREP, query, { limit: Infinity });
   }
 
   const esc = (s) =>
@@ -174,21 +202,46 @@ import { norm, bigrams, expand, prepare, search, addSynonyms } from '/search-cor
     return out;
   }
 
-  function render(results, terms, synTerms, els) {
-    if (!results.length) {
-      els.status.textContent = en
-        ? 'No results found. Try another word or a shorter phrase.'
-        : '見つかりませんでした。別のことばや、ひらがな・カタカナを変えて試してみてください。';
+  function render(allResults, activeType, activeLabel, terms, synTerms, els) {
+    const matched = activeType ? allResults.filter(({ e }) => typeOf(e) === activeType) : allResults;
+    if (!matched.length) {
+      if (activeType && allResults.length) {
+        els.status.textContent = en
+          ? `No results in ${activeLabel} (${allResults.length} across all types).`
+          : `「${activeLabel}」では見つかりませんでした（全体で${allResults.length}件）。`;
+      } else {
+        els.status.textContent = en
+          ? 'No results found. Try another word or a shorter phrase.'
+          : '見つかりませんでした。別のことばや、ひらがな・カタカナを変えて試してみてください。';
+      }
       els.results.innerHTML = '';
       return;
     }
+    const results = matched.slice(0, MAX_RENDER);
     const qbg = new Set();
     for (const t of terms) for (const g of bigrams(t)) qbg.add(g);
     // Highlight the query terms AND their synonyms (性自認 → also 性同一性), so a
     // result shows every name of the concept it matched, not only the one typed.
     // Drop 1-char synonyms so a stray abbreviation letter doesn't speckle prose.
     const hlTerms = [...new Set([...terms, ...synTerms.filter((t) => t.length >= 2)])];
-    els.status.textContent = en ? `${results.length} results` : `${results.length} 件`;
+    const capped = matched.length > MAX_RENDER;
+    if (activeType) {
+      if (en) {
+        els.status.textContent = capped
+          ? `Showing top ${MAX_RENDER} of ${matched.length} results in ${activeLabel}`
+          : `${matched.length} of ${allResults.length} results in ${activeLabel}`;
+      } else {
+        els.status.textContent = capped
+          ? `${activeLabel}：${matched.length}件（上位${MAX_RENDER}件を表示）`
+          : `${activeLabel}：${matched.length}件（全${allResults.length}件中）`;
+      }
+    } else if (capped) {
+      els.status.textContent = en
+        ? `Showing top ${MAX_RENDER} of ${matched.length} results`
+        : `${matched.length}件（上位${MAX_RENDER}件を表示）`;
+    } else {
+      els.status.textContent = en ? `${matched.length} results` : `${matched.length}件`;
+    }
     els.results.innerHTML = results
       .map(({ e }) => {
         const ext = e.ext ? ' target="_blank" rel="noreferrer"' : '';
@@ -231,31 +284,111 @@ import { norm, bigrams, expand, prepare, search, addSynonyms } from '/search-cor
     const input = document.getElementById('search-input');
     const results = document.getElementById('search-results');
     const status = document.getElementById('search-status');
+    const typeGroup = document.querySelector('[data-search-types]');
     if (!input || !results || !status) return;
     const els = { results, status };
+    const typeButtons = typeGroup ? [...typeGroup.querySelectorAll('[data-search-type]')] : [];
+    const validTypes = new Set(typeButtons.map((b) => b.dataset.searchType || ''));
 
     const params = new URLSearchParams(location.search);
     const initial = params.get('q') || '';
+    const initialType = params.get('type') || '';
+    let activeType = validTypes.has(initialType) ? initialType : '';
     if (initial) input.value = initial;
 
-    let timer = null;
-    async function update(pushUrl) {
-      const q = input.value;
+    let cachedQuery = null;
+    let cachedAll = [];
+    let cachedTerms = [];
+    let cachedSynTerms = [];
+
+    function syncTypeButtons() {
+      for (const btn of typeButtons) {
+        const val = btn.dataset.searchType || '';
+        btn.setAttribute('aria-pressed', val === activeType ? 'true' : 'false');
+      }
+    }
+
+    function activeTypeLabel() {
+      const btn = typeButtons.find((b) => (b.dataset.searchType || '') === activeType);
+      return btn?.querySelector('.search-type-label')?.textContent?.trim() || activeType;
+    }
+
+    function updateTypeCounts(allResults) {
+      if (!allResults) {
+        for (const btn of typeButtons) {
+          const countEl = btn.querySelector('[data-search-type-count]');
+          if (countEl) {
+            countEl.textContent = '';
+            countEl.hidden = true;
+          }
+          btn.removeAttribute('data-empty');
+        }
+        return;
+      }
+      const counts = {};
+      for (const { e } of allResults) {
+        const t = typeOf(e);
+        counts[t] = (counts[t] || 0) + 1;
+      }
+      for (const btn of typeButtons) {
+        const val = btn.dataset.searchType || '';
+        const n = val ? counts[val] || 0 : allResults.length;
+        const countEl = btn.querySelector('[data-search-type-count]');
+        if (countEl) {
+          countEl.textContent = String(n);
+          countEl.hidden = false;
+        }
+        if (val && n === 0) btn.setAttribute('data-empty', 'true');
+        else btn.removeAttribute('data-empty');
+      }
+    }
+
+    function syncUrl(q) {
       const u = new URL(location.href);
       if (q) u.searchParams.set('q', q);
       else u.searchParams.delete('q');
+      if (activeType) u.searchParams.set('type', activeType);
+      else u.searchParams.delete('type');
       history.replaceState(null, '', u);
+    }
+
+    syncTypeButtons();
+
+    let timer = null;
+    async function update() {
+      const q = input.value;
+      syncUrl(q);
       if (!q.trim()) {
+        cachedQuery = null;
+        cachedAll = [];
+        updateTypeCounts(null);
         status.textContent = '';
         results.innerHTML = '';
         return;
       }
-      status.textContent = en ? 'Searching…' : '検索中…';
-      await load();
-      const rawTerms = q.trim().split(/[\s　]+/).filter(Boolean);
-      const terms = rawTerms.map(norm).filter(Boolean);
-      const synTerms = expand(rawTerms); // query-vocabulary synonyms (already normalised)
-      render(run(q), terms, synTerms, els);
+      if (cachedQuery !== q) {
+        status.textContent = en ? 'Searching…' : '検索中…';
+        await load();
+        const rawTerms = q.trim().split(/[\s　]+/).filter(Boolean);
+        cachedTerms = rawTerms.map(norm).filter(Boolean);
+        cachedSynTerms = expand(rawTerms); // query-vocabulary synonyms (already normalised)
+        cachedAll = run(q);
+        cachedQuery = q;
+      }
+      updateTypeCounts(cachedAll);
+      render(cachedAll, activeType, activeTypeLabel(), cachedTerms, cachedSynTerms, els);
+    }
+
+    if (typeGroup) {
+      typeGroup.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-search-type]');
+        if (!btn) return;
+        const next = btn.dataset.searchType || '';
+        activeType = next && next === activeType ? '' : next;
+        syncTypeButtons();
+        clearTimeout(timer);
+        update();
+      });
     }
 
     input.addEventListener('input', () => {
