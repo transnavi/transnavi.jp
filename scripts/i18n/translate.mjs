@@ -17,7 +17,7 @@ const LANE = process.env.TRANSNAVI_TRANSLATE_LANE ?? 'codex';
 if (!['codex', 'agy', 'command'].includes(LANE)) throw new Error(`TRANSNAVI_TRANSLATE_LANE must be codex, agy or command, not ${LANE}`);
 const COMMAND = process.env.TRANSNAVI_TRANSLATE_COMMAND;
 if (LANE === 'command' && !COMMAND) throw new Error('TRANSNAVI_TRANSLATE_LANE=command needs TRANSNAVI_TRANSLATE_COMMAND');
-const MODEL = process.env.TRANSNAVI_TRANSLATE_MODEL ?? (LANE === 'agy' ? 'gemini-4-neon-medium' : 'gpt-5.6-terra');
+const MODEL = process.env.TRANSNAVI_TRANSLATE_MODEL ?? (LANE === 'agy' ? 'gemini-4-neon-medium' : 'gpt-6-astra');
 const EFFORT = process.env.TRANSNAVI_TRANSLATE_EFFORT ?? 'low';
 
 const SCHEMA = {

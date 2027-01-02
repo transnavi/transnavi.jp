@@ -1,27 +1,28 @@
 // Builds a static English mirror in dist/en from the rendered Japanese site.
-// Translations live in src/data/en-translations.json, so ordinary builds make
-// no network requests. Run with --update after Japanese copy changes.
+// Translations live in scoped JSON files under src/i18n/en/, so ordinary builds
+// make no network requests and PRs only touch the single file for their page.
+// Run `npm run translate:en` after Japanese copy changes.
 import fs from 'node:fs';
 import path from 'node:path';
 import { HTMLElement, TextNode, parse } from 'node-html-parser';
-import { catalogKeyOf, fillTemplate, retemplatize, templatize } from './en-templates.mjs';
-import { translateBatch, translationModel } from './translate-model.mjs';
+import { CATALOG_DIR, assignScopes, loadCatalog, routeToScope, writeScopedCatalog } from './i18n/catalog.mjs';
+import { catalogKeyOf, fillTemplate, retemplatize, templatize } from './i18n/templates.mjs';
+import { translateBatch, translationModel } from './i18n/translate.mjs';
 
 const DIST = 'dist';
 const EN_DIR = path.join(DIST, 'en');
-const CATALOG_FILE = 'src/data/en-translations.json';
-const OVERRIDES_FILE = 'src/data/en-overrides.json';
 const UPDATE = process.argv.includes('--update');
-// Translate every rendered string again, and drop catalogue entries no page
-// renders any more — for when the wording of the prompt or the vocabulary
-// changes, not for ordinary copy edits.
-const RETRANSLATE = process.argv.includes('--retranslate');
+const PRUNE = process.argv.includes('--prune');
+const retranslateArg = process.argv.find((arg) => arg === '--retranslate' || arg.startsWith('--retranslate='));
+const RETRANSLATE = Boolean(retranslateArg);
+const RETRANSLATE_SCOPE = retranslateArg?.includes('=') ? retranslateArg.split('=')[1] : null;
+
 const JAPANESE = /[ぁ-んァ-ヶ一-龠々〆〤]/;
 const SKIP_TEXT = new Set(['SCRIPT', 'STYLE', 'SVG', 'CODE', 'PRE', 'NOSCRIPT', 'TEMPLATE', 'RT', 'RP']);
 const HTML_ATTRS = new Set(['alt', 'aria-label', 'content', 'placeholder', 'title', 'value']);
 
-const catalog = JSON.parse(fs.readFileSync(CATALOG_FILE, 'utf8'));
-const overrides = JSON.parse(fs.readFileSync(OVERRIDES_FILE, 'utf8'));
+const { flat: catalog } = loadCatalog(CATALOG_DIR);
+
 const glossary = JSON.parse(fs.readFileSync('src/data/glossary.json', 'utf8'));
 const glossaryEnglish = Object.fromEntries(glossary.map((entry) => [entry.term, entry.translations.en]));
 const clinics = JSON.parse(fs.readFileSync('src/data/clinics.json', 'utf8'));
@@ -46,11 +47,20 @@ function walk(dir) {
 
 const japaneseHtmlFiles = () => walk(DIST).filter((file) => file.endsWith('.html') && !file.startsWith(`${EN_DIR}${path.sep}`));
 const keyOf = (value) => value.replace(/\s+/g, ' ').trim();
-
 const needsTranslation = (value) => JAPANESE.test(value);
 
+function originalRoute(file) {
+  const relative = path.relative(DIST, file).split(path.sep).join('/');
+  if (relative === 'index.html') return '/';
+  return `/${relative.replace(/index\.html$/, '')}`;
+}
+
+// `data-search` blobs are never translated as monolithic strings; they are
+// rebuilt from the translated DOM after rendering. Works table sort/initial
+// keys stay in Japanese order as well.
 function translatableAttribute(name, value, element = null) {
-  const worksTableValue = element?.closest('[data-works-db]') && ['data-search', 'data-sort-title', 'data-initial'].includes(name);
+  if (name === 'data-search') return false;
+  const worksTableValue = element?.closest('[data-works-db]') && ['data-sort-title', 'data-initial'].includes(name);
   return needsTranslation(value) && !worksTableValue && (HTML_ATTRS.has(name) || name.startsWith('data-'));
 }
 
@@ -83,36 +93,58 @@ function jsonScripts(root) {
   return root.querySelectorAll('script[type="application/json"], script[type="application/ld+json"]');
 }
 
-function collectStrings() {
-  const strings = new Set();
-  const add = (value) => {
-    const key = keyOf(value);
-    const derived = key in glossaryEnglish || clinicNames.has(key) || key in workEnglish || key.startsWith('作者：');
-    if (key && needsTranslation(key) && !(key in overrides) && !derived) strings.add(key);
+function isDerivedKey(key) {
+  return key in glossaryEnglish || clinicNames.has(key) || key in workEnglish || key.startsWith('作者：');
+}
+
+// Collect all translatable strings grouped by their target scope, plus a
+// sample rendered string for every catalog key (for templatized keys).
+function collectScopedStrings() {
+  const scopeKeySets = new Map();
+  const samples = new Map();
+
+  const record = (scope, rawValue) => {
+    const value = keyOf(rawValue);
+    if (!value || !needsTranslation(value) || isDerivedKey(value)) return;
+    // Title / arrow suffixes decompose into their base string in translationOf.
+    if (value.endsWith(' - とらんすナビ')) {
+      record(scope, value.slice(0, -' - とらんすナビ'.length));
+      return;
+    }
+    const key = catalogKeyOf(value);
+    if (!samples.has(key)) samples.set(key, value);
+    let set = scopeKeySets.get(scope);
+    if (!set) {
+      set = new Set();
+      scopeKeySets.set(scope, set);
+    }
+    set.add(key);
   };
 
   for (const file of japaneseHtmlFiles()) {
+    const scope = routeToScope(originalRoute(file));
     const root = parse(fs.readFileSync(file, 'utf8'));
-    visitText(root, (node) => add(node.text));
+    // Elements with data-en supply their own English directly.
+    for (const element of root.querySelectorAll('[data-en]')) element.set_content('');
+    visitText(root, (node) => record(scope, node.text));
     for (const element of root.querySelectorAll('*')) {
       for (const [name, value] of Object.entries(element.attributes)) {
-        if (translatableAttribute(name, value, element)) add(value);
+        if (translatableAttribute(name, value, element)) record(scope, value);
       }
     }
     for (const script of jsonScripts(root)) {
       try {
-        visitJsonStrings(JSON.parse(script.text), add);
+        visitJsonStrings(JSON.parse(script.text), (v) => record(scope, v));
       } catch {
-        // A malformed optional data block remains untouched and is reported by
-        // the page feature that consumes it.
+        // Malformed optional data block stays untouched.
       }
     }
     for (const noscript of root.querySelectorAll('noscript')) {
       const fragment = parse(noscript.text);
-      visitText(fragment, (node) => add(node.text));
+      visitText(fragment, (node) => record(scope, node.text));
       for (const element of fragment.querySelectorAll('*')) {
         for (const [name, value] of Object.entries(element.attributes)) {
-          if (translatableAttribute(name, value, element)) add(value);
+          if (translatableAttribute(name, value, element)) record(scope, value);
         }
       }
     }
@@ -120,36 +152,11 @@ function collectStrings() {
 
   const linkMapFile = path.join(DIST, 'link-map.json');
   if (fs.existsSync(linkMapFile)) {
-    visitJsonStrings(JSON.parse(fs.readFileSync(linkMapFile, 'utf8')), add);
+    visitJsonStrings(JSON.parse(fs.readFileSync(linkMapFile, 'utf8')), (v) => record('common', v));
   }
-  return [...strings].sort((a, b) => a.localeCompare(b, 'ja'));
-}
 
-function polishTranslation(value) {
-  return value
-    .split(/(https?:\/\/[^\s)]+)/)
-    .map((part, index) => {
-      if (index % 2) return part;
-      return part
-        .replace(/(?:Translation|Translator|Transgender|Trans)[ -]?Navi/gi, 'TransNavi')
-        .replace(/Toransu Navi/gi, 'TransNavi')
-        .replace(/\b(?:Furahol|Frahol)\b/gi, 'DIY HRT')
-        .replace(/\bMamorouyo Kokoro\b/g, 'Ministry of Health, Labour and Welfare mental health support portal')
-        .replace(/\bKinki Trance Meeting\b/g, 'Kinki Trans Meeting')
-        .replace(/\bGender Assignment Hormone Therapy\b/gi, 'gender-affirming hormone therapy')
-        .replace(/\bForce Outing\b/gi, 'Outing')
-        .replace(/\b(?:Japanese|Japan) GI \(Gender Nonconform(?:ity|ing)\) Society\b/gi, 'Japan Society of Gender Incongruence')
-        .replace(/\bJapan Society for Gender Nonconformity\b/gi, 'Japan Society of Gender Incongruence')
-        .replace(/\bgender non[- ]?conformity\b/gi, (match) => (/^[A-Z]/.test(match) ? 'Gender incongruence' : 'gender incongruence'))
-        .replace(/\bgender nonconforming(?=\s*(?:\(GI\)|in ICD-11))/gi, (match) => (/^[A-Z]/.test(match) ? 'Gender incongruence' : 'gender incongruence'))
-        .replace(/\bvaginal ostomy(?: surgery)?\b/gi, 'vaginoplasty')
-        .replace(/\bvaginostomy\b/gi, 'vaginoplasty')
-        .replace(/\bgrottoplasty\b/gi, 'glottoplasty')
-        .replace(/``/g, '“')
-        .replace(/''/g, '”');
-    })
-    .join('')
-    .trim();
+  const keyToScope = assignScopes(scopeKeySets);
+  return { samples, keyToScope };
 }
 
 function makeBatches(values, maxCharacters = 6000, maxStrings = 25) {
@@ -170,28 +177,30 @@ function makeBatches(values, maxCharacters = 6000, maxStrings = 25) {
   return batches;
 }
 
-const writeCatalog = () => {
-  const sorted = Object.fromEntries(Object.entries(catalog).sort(([a], [b]) => a.localeCompare(b, 'ja')));
-  fs.writeFileSync(CATALOG_FILE, `${JSON.stringify(sorted, null, 2)}\n`);
-};
-
-async function updateCatalog(samples) {
-  const missing = [...samples.keys()].filter((key) => (RETRANSLATE || !(key in catalog)) && !(key in overrides));
+async function updateCatalog(samples, keyToScope) {
+  const shouldTranslate = (key) => {
+    if (RETRANSLATE) {
+      return !RETRANSLATE_SCOPE || keyToScope.get(key) === RETRANSLATE_SCOPE;
+    }
+    return !catalog.has(key);
+  };
+  const missing = [...samples.keys()].filter(shouldTranslate).sort((a, b) => a.localeCompare(b, 'ja'));
   if (!missing.length) {
-    console.log(`english: translation catalog is current (${samples.size} strings)`);
+    if (PRUNE) {
+      const byScope = writeScopedCatalog(catalog, keyToScope, CATALOG_DIR);
+      console.log(`english: pruned catalog across ${byScope.size} scopes (${samples.size} active strings)`);
+    } else {
+      console.log(`english: translation catalog is current (${samples.size} strings)`);
+    }
     return;
   }
 
-  // Templates are translated through a real rendering of themselves — a model
-  // reads 「154件 ・」 and stumbles over 「{0}件 ・」 — and the placeholders are
-  // put back into the result afterwards.
   const batches = makeBatches(missing.map((key) => samples.get(key)));
   console.log(`english: translating ${missing.length} strings in ${batches.length} batches with ${translationModel()}`);
   const keyOfSample = new Map(missing.map((key) => [samples.get(key), key]));
-  // A run cut short by a quota picks up at the batch it stopped at: batches keep their order
-  // as long as the build has not changed.
   let next = Number(process.env.TRANSNAVI_RESUME_BATCH ?? 0);
   let completed = next;
+
   async function worker() {
     while (next < batches.length) {
       const index = next++;
@@ -201,37 +210,31 @@ async function updateCatalog(samples) {
         const key = keyOfSample.get(source);
         const values = templatize(source)?.values;
         const templated = key === source ? null : retemplatize(translated[i], values ?? []);
-        if (templated) catalog[key] = templated;
-        else catalog[source] = translated[i];
+        if (templated) catalog.set(key, templated);
+        else catalog.set(source, translated[i]);
       });
       completed++;
-      // Written as it goes: a run over the whole catalogue takes an hour, and
-      // a batch that fails for good should not cost the ones already done.
-      writeCatalog();
+      writeScopedCatalog(catalog, keyToScope, CATALOG_DIR);
       if (completed % 10 === 0 || completed === batches.length) {
         console.log(`english: translated ${completed}/${batches.length} batches`);
       }
     }
   }
+
   try {
     await Promise.all(Array.from({ length: Math.min(4, batches.length) }, () => worker()));
   } finally {
-    if (RETRANSLATE && completed === batches.length) {
-      for (const key of Object.keys(catalog)) if (!samples.has(key)) delete catalog[key];
-    }
-    writeCatalog();
-    console.log(`english: wrote ${Object.keys(catalog).length} translations to ${CATALOG_FILE} (${completed}/${batches.length} batches)`);
+    const byScope = writeScopedCatalog(catalog, keyToScope, CATALOG_DIR);
+    console.log(`english: wrote ${samples.size} translations across ${byScope.size} scope files in ${CATALOG_DIR} (${completed}/${batches.length} batches)`);
   }
 }
 
 const translationOf = (value) => {
   const key = keyOf(value);
-  if (key in overrides) return polishTranslation(overrides[key]);
   if (key.endsWith(' - とらんすナビ')) return `${translationOf(key.slice(0, -' - とらんすナビ'.length))} - TransNavi`;
   if (key.endsWith(' →')) {
     const base = key.slice(0, -' →'.length);
-    if (base in overrides) return `${translationOf(base)} →`;
-    if (key in catalog) return polishTranslation(catalog[key]);
+    if (catalog.has(key)) return catalog.get(key);
     return `${translationOf(base)} →`;
   }
   if (key in glossaryEnglish) return glossaryEnglish[key];
@@ -239,10 +242,10 @@ const translationOf = (value) => {
   if (key.startsWith('作者：')) return `Creator: ${key.slice('作者：'.length)}`;
   const templated = templatize(key);
   if (templated) {
-    const stored = overrides[templated.template] ?? catalog[templated.template];
-    if (stored) return polishTranslation(fillTemplate(stored, templated.values));
+    const stored = catalog.get(templated.template);
+    if (stored) return fillTemplate(stored, templated.values);
   }
-  const translated = polishTranslation(catalog[key] ?? key);
+  const translated = catalog.get(key) ?? key;
   if (clinicNames.has(key) && translated !== key) return `${translated} (${key})`;
   return translated;
 };
@@ -251,7 +254,6 @@ const escapeText = (value) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;')
 
 function capitalizeFirstWord(element) {
   let found = false;
-
   function visit(node) {
     if (found) return;
     if (node instanceof TextNode) {
@@ -269,7 +271,6 @@ function capitalizeFirstWord(element) {
     if (!(node instanceof HTMLElement)) return;
     for (const child of node.childNodes) visit(child);
   }
-
   visit(element);
 }
 
@@ -282,15 +283,32 @@ function conciseDescription(value, maximum = 160) {
   return `${candidate.slice(0, end).replace(/[,:;.!?\s]+$/, '')}…`;
 }
 
+function textWithSpaces(element) {
+  const parts = [];
+  visitText(element, (node) => {
+    const text = keyOf(node.text);
+    if (text) parts.push(text);
+  });
+  return keyOf(parts.join(' '));
+}
+
+function rebuildSearchAttributes(root) {
+  for (const item of root.querySelectorAll('[data-filter-item][data-search]')) {
+    if (item.closest('[data-works-db]')) continue;
+    const parts = [
+      textWithSpaces(item),
+      keyOf(item.getAttribute('title') ?? ''),
+      keyOf(item.getAttribute('data-regions') ?? ''),
+      keyOf(item.getAttribute('data-scope') ?? ''),
+      keyOf(item.getAttribute('data-type') ?? ''),
+    ].filter(Boolean);
+    item.setAttribute('data-search', parts.join(' '));
+  }
+}
+
 function polishEnglishInterface(root) {
   root.querySelectorAll('main h1, main h2, main h3, main h4, main h5, main h6').forEach(capitalizeFirstWord);
-
-  for (const link of root.querySelectorAll('a.link-chip[data-filter-item][title]')) {
-    const title = keyOf(link.querySelector('.link-chip-title')?.text ?? '');
-    const description = keyOf(link.getAttribute('title') ?? '');
-    const tags = link.querySelectorAll('.link-chip-tag').map((tag) => keyOf(tag.text)).filter(Boolean);
-    link.setAttribute('data-search', [title, description, ...tags].filter(Boolean).join(' '));
-  }
+  rebuildSearchAttributes(root);
 
   for (const selector of ['meta[name="description"]', 'meta[property="og:description"]', 'meta[name="twitter:description"]']) {
     const meta = root.querySelector(selector);
@@ -311,7 +329,7 @@ function polishEnglishInterface(root) {
 function replaceTextNode(node) {
   const raw = node.text;
   const source = keyOf(raw);
-  const shouldTranslate = needsTranslation(source) || source in overrides;
+  const shouldTranslate = needsTranslation(source) || catalog.has(source);
   const rendered = shouldTranslate ? translationOf(source) : raw.trim();
   const polished = rendered
     .replace(/。/g, '.')
@@ -383,12 +401,6 @@ function translateJson(value, key = '') {
   return value;
 }
 
-function originalRoute(file) {
-  const relative = path.relative(DIST, file).split(path.sep).join('/');
-  if (relative === 'index.html') return '/';
-  return `/${relative.replace(/index\.html$/, '')}`;
-}
-
 function setMeta(root, selector, attribute, value) {
   root.querySelector(selector)?.setAttribute(attribute, value);
 }
@@ -408,9 +420,6 @@ function translateHtml(file) {
     }
   }
 
-  // An element can carry its own English in data-en, for a word the catalogue
-  // cannot get right without knowing where it sits: 中国 is the Chugoku region
-  // on the clinic list and China everywhere else.
   for (const element of root.querySelectorAll('[data-en]')) {
     element.set_content(escapeText(element.getAttribute('data-en')));
     element.removeAttribute('data-en');
@@ -497,15 +506,6 @@ function sectionLabel(route) {
   return 'Guide';
 }
 
-function textWithSpaces(element) {
-  const parts = [];
-  visitText(element, (node) => {
-    const text = keyOf(node.text);
-    if (text) parts.push(text);
-  });
-  return keyOf(parts.join(' '));
-}
-
 function englishSearchSynonyms() {
   const result = {};
   for (const entry of glossary) {
@@ -574,19 +574,14 @@ function extendSitemap() {
   fs.writeFileSync(file, xml);
 }
 
-// One representative rendering per catalogue key: what gets translated, and
-// what the build gate reports when an entry is missing.
-const samples = new Map();
-for (const value of collectStrings()) {
-  const key = catalogKeyOf(value);
-  if (!samples.has(key)) samples.set(key, value);
-}
-if (UPDATE) await updateCatalog(samples);
-const missing = [...samples.keys()].filter((key) => !(key in catalog) && !(key in overrides));
+const { samples, keyToScope } = collectScopedStrings();
+if (UPDATE || PRUNE) await updateCatalog(samples, keyToScope);
+
+const missing = [...samples.keys()].filter((key) => !catalog.has(key));
 if (missing.length) {
   fs.writeFileSync(path.join(DIST, 'en-missing-translations.json'), `${JSON.stringify(missing, null, 2)}\n`);
   console.error(`english: ${missing.length} translations are missing. Run npm run translate:en.`);
-  for (const key of missing) console.error(`  ${JSON.stringify(key)}`);
+  for (const key of missing) console.error(`  [${keyToScope.get(key)}] ${JSON.stringify(key)}`);
   process.exit(1);
 }
 
